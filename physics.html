@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics | ACADEX</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            font-family:Poppins,Arial,sans-serif;
+            background:#f5f7fb;
+            margin:0;
+        }
+
+        .hero{
+            background:linear-gradient(135deg,#1565c0,#42a5f5);
+            color:white;
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        .hero p{
+            font-size:18px;
+        }
+
+        .search-box{
+            width:90%;
+            max-width:600px;
+            margin:30px auto;
+        }
+
+        .search-box input{
+            width:100%;
+            padding:15px;
+            border:none;
+            border-radius:30px;
+            font-size:17px;
+            box-shadow:0 5px 15px rgba(0,0,0,.2);
+        }
+
+        .topics{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:20px;
+            padding:30px;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            padding:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,.1);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h2{
+            color:#1565c0;
+        }
+
+        .card p{
+            color:#555;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            background:#1565c0;
+            color:white;
+            padding:10px 20px;
+            text-decoration:none;
+            border-radius:30px;
+        }
+
+        .progress{
+            margin:40px;
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>⚡ Physics</h1>
+
+    <p>Master SHS Physics with comprehensive notes, illustrations, examples, quizzes and video lessons.</p>
+</section>
+
+<div class="search-box">
+    <input type="text" placeholder="Search Physics topics...">
+</div>
+
+<section class="topics">
+
+<div class="card">
+<h2>Measurement</h2>
+<p>Units, SI units, Scalars and Vectors, Errors and Precision.</p>
+<a href="pmeasure.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Motion</h2>
+<p>Distance, Displacement, Speed, Velocity and Acceleration.</p>
+<a href="motion.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Force</h2>
+<p>Newton's Laws of Motion, Friction and Equilibrium.</p>
+<a href="force.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Work, Energy & Power</h2>
+<p>Potential Energy, Kinetic Energy and Conservation of Energy.</p>
+<a href="energy.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Machines</h2>
+<p>Mechanical Advantage, Velocity Ratio and Efficiency.</p>
+<a href="machines.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Density & Pressure</h2>
+<p>Density, Relative Density, Pressure in Liquids and Gases.</p>
+<a href="pressure.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Heat</h2>
+<p>Temperature, Expansion and Heat Transfer.</p>
+<a href="heat.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Waves</h2>
+<p>Wave Motion, Sound, Reflection and Refraction.</p>
+<a href="waves.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Light</h2>
+<p>Lenses, Mirrors, Optical Instruments and Vision.</p>
+<a href="light.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Electricity</h2>
+<p>Current, Voltage, Resistance and Electrical Circuits.</p>
+<a href="electricity.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Magnetism</h2>
+<p>Magnets, Electromagnets and Electromagnetic Induction.</p>
+<a href="magnetism.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Electronics</h2>
+<p>Diodes, Transistors, Logic Gates and Digital Electronics.</p>
+<a href="electronics.html" class="btn">Study</a>
+</div>
+
+<div class="card">
+<h2>Nuclear Physics</h2>
+<p>Radioactivity, Half-life, Nuclear Energy and Applications.</p>
+<a href="nuclear.html" class="btn">Study</a>
+</div>
+
+
+
+</section>
+
+<div class="progress">
+<h2>📚 Your Physics Journey</h2>
+
+<p>Complete every topic to unlock quizzes and earn achievement badges inside ACADEX.</p>
+</div>
+
+<footer>
+
+<p>© 2026 ACADEX | Physics Learning Centre</p>
+
+</footer>
+
+<script src="physics.js"></script>
+
+</body>
+</html>

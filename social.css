@@ -1,0 +1,285 @@
+// =====================================
+// ACADEX | Social Studies JavaScript
+// =====================================
+
+// Welcome Message
+window.addEventListener("load", () => {
+    console.log("Welcome to ACADEX - Social Studies");
+});
+
+// ==============================
+// SEARCH FUNCTION
+// ==============================
+
+const searchInput = document.querySelector(".search-box input");
+
+if (searchInput) {
+
+    searchInput.addEventListener("keyup", function () {
+
+        const value = this.value.toLowerCase();
+
+        const cards = document.querySelectorAll(".card");
+
+        cards.forEach(card => {
+
+            const text = card.innerText.toLowerCase();
+
+            if (text.includes(value)) {
+                card.style.display = "";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+}
+
+// ==============================
+// CARD ANIMATION
+// ==============================
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+
+        }
+
+    });
+
+});
+
+document.querySelectorAll(".card").forEach(card => {
+
+    card.style.opacity = "0";
+    card.style.transform = "translateY(40px)";
+    card.style.transition = "0.7s ease";
+
+    observer.observe(card);
+
+});
+
+// ==============================
+// STUDY COUNTER
+// ==============================
+
+let studyCount = Number(localStorage.getItem("socialStudyCount")) || 0;
+
+document.querySelectorAll(".btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        studyCount++;
+
+        localStorage.setItem("socialStudyCount", studyCount);
+
+        updateProgress();
+
+    });
+
+});
+
+// ==============================
+// PROGRESS BAR
+// ==============================
+
+function updateProgress() {
+
+    const progress = document.querySelector(".progress");
+
+    if (!progress) return;
+
+    const old = document.querySelector(".progress-wrapper");
+
+    if (old) old.remove();
+
+    const wrapper = document.createElement("div");
+
+    wrapper.className = "progress-wrapper";
+
+    wrapper.style.marginTop = "20px";
+
+    const bar = document.createElement("div");
+
+    bar.style.width = "100%";
+    bar.style.height = "14px";
+    bar.style.background = "#ddd";
+    bar.style.borderRadius = "20px";
+
+    const fill = document.createElement("div");
+
+    fill.style.height = "100%";
+    fill.style.width = Math.min(studyCount * 2, 100) + "%";
+    fill.style.background = "#2e7d32";
+    fill.style.borderRadius = "20px";
+    fill.style.transition = "1s";
+
+    bar.appendChild(fill);
+
+    const text = document.createElement("p");
+
+    text.style.marginTop = "10px";
+    text.innerHTML = `<strong>Topics Studied:</strong> ${studyCount}`;
+
+    wrapper.appendChild(bar);
+    wrapper.appendChild(text);
+
+    progress.appendChild(wrapper);
+
+}
+
+updateProgress();
+
+// ==============================
+// MOTIVATIONAL QUOTES
+// ==============================
+
+const quotes = [
+
+"Education builds responsible citizens.",
+
+"Knowledge is the foundation of national development.",
+
+"Learn today. Lead tomorrow.",
+
+"Citizenship begins with responsibility.",
+
+"Peace starts with understanding.",
+
+"Small actions create great societies.",
+
+"Study hard and make Ghana proud.",
+
+"Always Be Vigilant. — Debug Vigilant"
+
+];
+
+const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+
+const progress = document.querySelector(".progress");
+
+if (progress) {
+
+    const quote = document.createElement("p");
+
+    quote.style.marginTop = "20px";
+    quote.style.color = "#2e7d32";
+    quote.style.fontStyle = "italic";
+
+    quote.innerHTML = "💡 " + randomQuote;
+
+    progress.appendChild(quote);
+
+}
+
+// ==============================
+// BUTTON CLICK EFFECT
+// ==============================
+
+document.querySelectorAll(".btn").forEach(btn => {
+
+    btn.addEventListener("mousedown", () => {
+
+        btn.style.transform = "scale(.95)";
+
+    });
+
+    btn.addEventListener("mouseup", () => {
+
+        btn.style.transform = "scale(1)";
+
+    });
+
+    btn.addEventListener("mouseleave", () => {
+
+        btn.style.transform = "scale(1)";
+
+    });
+
+});
+
+// ==============================
+// SCROLL TO TOP BUTTON
+// ==============================
+
+const topButton = document.createElement("button");
+
+topButton.innerHTML = "⬆";
+
+topButton.style.position = "fixed";
+topButton.style.bottom = "20px";
+topButton.style.right = "20px";
+topButton.style.width = "50px";
+topButton.style.height = "50px";
+topButton.style.border = "none";
+topButton.style.borderRadius = "50%";
+topButton.style.background = "#2e7d32";
+topButton.style.color = "#fff";
+topButton.style.fontSize = "22px";
+topButton.style.cursor = "pointer";
+topButton.style.display = "none";
+topButton.style.boxShadow = "0 5px 15px rgba(0,0,0,.3)";
+
+document.body.appendChild(topButton);
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 300) {
+
+        topButton.style.display = "block";
+
+    } else {
+
+        topButton.style.display = "none";
+
+    }
+
+});
+
+topButton.addEventListener("click", () => {
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+});
+
+// ==============================
+// AUTO FOOTER YEAR
+// ==============================
+
+const footer = document.querySelector("footer p");
+
+if (footer) {
+
+    footer.innerHTML =
+        `&copy; ${new Date().getFullYear()} ACADEX | Social Studies Learning Centre`;
+
+}
+
+// ==============================
+// PAGE VISITS
+// ==============================
+
+let visits = Number(localStorage.getItem("socialVisits")) || 0;
+
+visits++;
+
+localStorage.setItem("socialVisits", visits);
+
+console.log("Social Studies Page Visits:", visits);
+
+// ==============================
+// END OF SCRIPT
+// ==============================

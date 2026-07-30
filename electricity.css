@@ -1,0 +1,2211 @@
+/*==================================================
+ ACADEX - ELECTRICITY.CSS
+ PREMIUM SHS PHYSICS STYLESHEET
+ ALL TEXT STRICTLY BLACK
+ COMPLETE VERSION
+==================================================*/
+
+
+/*==================================================
+ GOOGLE FONT
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/*==================================================
+ RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F4F7FB;
+    color:#000000;
+    line-height:1.8;
+    overflow-x:hidden;
+}
+
+
+/*==================================================
+ ROOT VARIABLES
+==================================================*/
+
+:root{
+
+    /* Brand Colors */
+    --primary:#1565C0;
+    --secondary:#0D47A1;
+    --accent:#29B6F6;
+
+    /* ALL TEXT BLACK */
+    --text:#000000;
+    --heading:#000000;
+    --subheading:#000000;
+    --muted:#000000;
+    --light-text:#000000;
+
+    /* Status Colors */
+    --success:#2E7D32;
+    --warning:#EF6C00;
+    --danger:#C62828;
+
+    /* Special Colors */
+    --purple:#7B1FA2;
+    --gold:#F9A825;
+
+    /* Background Colors */
+    --white:#FFFFFF;
+    --light:#F8FBFF;
+
+    /* Effects */
+    --shadow:0 10px 25px rgba(0,0,0,.08);
+    --radius:18px;
+    --transition:.35s ease;
+}
+
+
+/*==================================================
+ FORCE ALL TEXT BLACK
+==================================================*/
+
+body,
+p,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+strong,
+small,
+label,
+td,
+th,
+figcaption,
+a,
+button,
+input,
+textarea,
+select,
+option,
+code,
+kbd,
+legend,
+caption{
+    color:#000000;
+}
+
+
+/*==================================================
+ SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#E7EDF6;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--primary);
+    border-radius:50px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:var(--secondary);
+}
+
+
+/*==================================================
+ LINKS
+==================================================*/
+
+a{
+    text-decoration:none;
+    color:#000000;
+    transition:var(--transition);
+}
+
+
+/*==================================================
+ IMAGES
+==================================================*/
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+
+/*==================================================
+ MAIN CONTENT
+==================================================*/
+
+.content{
+    width:min(1200px,92%);
+    margin:auto;
+    padding:60px 0;
+}
+
+
+/*==================================================
+ NAVBAR
+==================================================*/
+
+.navbar{
+    position:sticky;
+    top:0;
+    background:#FFFFFF;
+    z-index:999;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.nav-container{
+    width:min(1200px,94%);
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#000000;
+}
+
+.nav-links{
+    display:flex;
+    gap:18px;
+    list-style:none;
+}
+
+.nav-links a{
+    padding:10px 15px;
+    border-radius:10px;
+    font-weight:500;
+    color:#000000;
+}
+
+.nav-links a:hover{
+    background:var(--primary);
+    color:#000000;
+}
+
+
+/*==================================================
+ HERO
+==================================================*/
+
+.hero{
+    background:linear-gradient(
+        135deg,
+        #0D47A1,
+        #1565C0,
+        #1976D2,
+        #42A5F5
+    );
+
+    padding:90px 20px;
+
+    text-align:center;
+
+    color:#000000;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    top:-200px;
+    left:-140px;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    bottom:-170px;
+    right:-120px;
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:800;
+    margin-bottom:15px;
+    color:#000000;
+    position:relative;
+    z-index:2;
+}
+
+.hero p{
+    max-width:760px;
+    margin:auto;
+    font-size:1.1rem;
+    color:#000000;
+    opacity:.95;
+    position:relative;
+    z-index:2;
+}
+
+
+/*==================================================
+ LESSON SECTION
+==================================================*/
+
+.lesson-section{
+    background:#FFFFFF;
+    padding:35px;
+    margin:70px 0;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    animation:fadeUp .7s ease;
+}
+
+
+/*==================================================
+ SECTION HEADER
+==================================================*/
+
+.section-heading{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.section-number{
+    width:70px;
+    height:70px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:#000000;
+
+    font-size:24px;
+    font-weight:700;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.18);
+
+    flex-shrink:0;
+}
+
+.eyebrow{
+    font-size:.8rem;
+    letter-spacing:2px;
+    font-weight:700;
+    text-transform:uppercase;
+    color:#000000;
+    margin-bottom:5px;
+}
+
+.section-heading h2{
+    font-size:2rem;
+    color:#000000;
+}
+
+
+/*==================================================
+ HEADINGS
+==================================================*/
+
+h1,
+h2,
+h3,
+h4{
+    color:#000000;
+}
+
+h3{
+    font-size:1.3rem;
+    margin-bottom:12px;
+    color:#000000;
+}
+
+h4{
+    margin:15px 0 10px;
+    color:#000000;
+}
+
+.subheading{
+    font-size:1.4rem;
+    margin:30px 0 20px;
+    color:#000000;
+}
+
+
+/*==================================================
+ TEXT
+==================================================*/
+
+p{
+    margin-bottom:15px;
+    color:#000000;
+    line-height:1.8;
+}
+
+ul{
+    padding-left:22px;
+}
+
+li{
+    margin-bottom:10px;
+    color:#000000;
+}
+
+.muted,
+.small-text{
+    color:#000000;
+}
+
+
+/*==================================================
+ BUTTONS
+==================================================*/
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:13px 28px;
+
+    border:none;
+    border-radius:40px;
+
+    background:var(--primary);
+    color:#000000;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.btn:hover{
+    background:var(--secondary);
+    transform:translateY(-4px);
+    color:#000000;
+}
+
+.btn-outline{
+    background:#FFFFFF;
+    border:2px solid var(--primary);
+    color:#000000;
+}
+
+.btn-outline:hover{
+    background:var(--primary);
+    color:#000000;
+}
+
+
+/*==================================================
+ BADGE
+==================================================*/
+
+.badge{
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:30px;
+    background:#E3F2FD;
+    color:#000000;
+    font-size:.85rem;
+    font-weight:600;
+}
+
+
+/*==================================================
+ HR
+==================================================*/
+
+hr{
+    border:none;
+    height:2px;
+    background:#EAEAEA;
+    margin:35px 0;
+}
+
+
+/*==================================================
+ TEXT SELECTION
+==================================================*/
+
+::selection{
+    background:var(--primary);
+    color:#000000;
+}
+
+
+/*==================================================
+ ANIMATIONS
+==================================================*/
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+.glow{
+    animation:pulse 2s infinite;
+}
+
+
+/*==================================================
+ HOVER UTILITY
+==================================================*/
+
+.hover-rise{
+    transition:var(--transition);
+}
+
+.hover-rise:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+}
+
+
+/*==================================================
+ INFO CARD
+==================================================*/
+
+.info-card{
+    background:#EEF7FF;
+    padding:28px;
+    margin:30px 0;
+    border-left:6px solid var(--primary);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+}
+
+.info-card:hover{
+    transform:translateY(-6px);
+}
+
+.info-card h3,
+.info-card p{
+    color:#000000;
+}
+
+.info-card p:last-child{
+    margin-bottom:0;
+}
+
+
+/*==================================================
+ DEFINITION BOX
+==================================================*/
+
+.definition-box{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+
+    padding:28px;
+    margin:35px 0;
+
+    background:#FFF8E1;
+
+    border-left:6px solid var(--warning);
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+}
+
+.definition-icon{
+    width:65px;
+    height:65px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--warning);
+    color:#000000;
+
+    font-size:2rem;
+
+    flex-shrink:0;
+}
+
+.definition-box h3{
+    margin-bottom:10px;
+    color:#000000;
+}
+
+.definition-box p{
+    color:#000000;
+}
+
+
+/*==================================================
+ RULE BOX
+==================================================*/
+
+.rule-box{
+    background:#E8F5E9;
+
+    padding:28px;
+
+    margin:35px 0;
+
+    border-left:6px solid var(--success);
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+}
+
+.rule-box h3{
+    color:#000000;
+    margin-bottom:15px;
+}
+
+.rule-box p{
+    color:#000000;
+}
+
+
+/*==================================================
+ FORMULA CARD
+==================================================*/
+
+.formula-card{
+    background:linear-gradient(
+        135deg,
+        #0D47A1,
+        #1565C0
+    );
+
+    color:#000000;
+
+    padding:30px;
+
+    margin:35px 0;
+
+    border-radius:22px;
+
+    box-shadow:var(--shadow);
+}
+
+.formula-card p{
+    color:#000000;
+}
+
+.formula-title{
+    font-size:1.25rem;
+    font-weight:700;
+    margin-bottom:15px;
+    color:#000000;
+}
+
+.formula{
+    font-size:2rem;
+    font-weight:800;
+    text-align:center;
+    margin:25px 0;
+    letter-spacing:2px;
+    color:#000000;
+}
+
+.equation-highlight{
+    padding:15px;
+    background:rgba(255,255,255,.18);
+    border-radius:12px;
+    text-align:center;
+    font-weight:700;
+    color:#000000;
+}
+
+
+/*==================================================
+ CONCEPT GRID
+==================================================*/
+
+.concept-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    margin:35px 0;
+}
+
+
+/*==================================================
+ CONCEPT CARD
+==================================================*/
+
+.concept-card{
+    background:#FFFFFF;
+    padding:28px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    border-top:5px solid var(--primary);
+    transition:var(--transition);
+}
+
+.concept-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
+
+.concept-card h3,
+.concept-card p{
+    color:#000000;
+}
+
+.card-icon{
+    width:70px;
+    height:70px;
+
+    margin:auto auto 18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:#000000;
+
+    font-size:2rem;
+    font-weight:700;
+}
+
+
+/*==================================================
+ COMPARISON GRID
+==================================================*/
+
+.comparison-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin:35px 0;
+}
+
+
+/*==================================================
+ MATERIAL CARD
+==================================================*/
+
+.material-card{
+    background:#FFFFFF;
+    padding:28px;
+    border-radius:20px;
+    border-top:5px solid var(--accent);
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+}
+
+.material-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.material-card h3,
+.material-card p{
+    color:#000000;
+}
+
+.material-icon{
+    width:70px;
+    height:70px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:#000000;
+
+    font-size:2rem;
+    font-weight:bold;
+
+    margin-bottom:18px;
+}
+
+
+/*==================================================
+ FACTOR GRID
+==================================================*/
+
+.factor-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:24px;
+    margin:35px 0;
+}
+
+
+/*==================================================
+ FACTOR CARD
+==================================================*/
+
+.factor-card{
+    background:#FFFFFF;
+    padding:25px;
+    border-radius:18px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+}
+
+.factor-card:hover{
+    transform:translateY(-8px);
+}
+
+.factor-card h3,
+.factor-card p{
+    color:#000000;
+}
+
+.factor-number{
+    position:absolute;
+    top:15px;
+    right:15px;
+    font-size:2rem;
+    font-weight:700;
+    opacity:.08;
+    color:#000000;
+}
+
+
+/*==================================================
+ TABLE WRAPPER
+==================================================*/
+
+.summary-table-wrapper{
+    overflow-x:auto;
+    margin:35px 0;
+}
+
+
+/*==================================================
+ TABLE
+==================================================*/
+
+.physics-table{
+    width:100%;
+    min-width:650px;
+    border-collapse:collapse;
+
+    background:#FFFFFF;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+}
+
+.physics-table th{
+    background:var(--primary);
+    color:#000000;
+    padding:18px;
+    text-align:left;
+}
+
+.physics-table td{
+    padding:16px;
+    border-bottom:1px solid #ECECEC;
+    color:#000000;
+}
+
+.physics-table tr:nth-child(even){
+    background:#F8FBFF;
+}
+
+.physics-table tr:hover{
+    background:#E3F2FD;
+}
+
+
+/*==================================================
+ REVIEW GRID
+==================================================*/
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:22px;
+    margin-top:30px;
+}
+
+.review-item{
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+
+    padding:22px;
+
+    background:#FFFFFF;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+}
+
+.review-item:hover{
+    transform:translateY(-6px);
+}
+
+.review-item h3,
+.review-item p{
+    color:#000000;
+}
+
+.review-item span{
+    width:42px;
+    height:42px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:var(--primary);
+    color:#000000;
+
+    border-radius:50%;
+
+    font-weight:700;
+
+    flex-shrink:0;
+}
+
+
+/*==================================================
+ QUICK REVIEW
+==================================================*/
+
+.quick-review{
+    padding:35px;
+    margin:45px 0;
+
+    background:#F7FBFF;
+
+    border-radius:22px;
+
+    box-shadow:var(--shadow);
+}
+
+.quick-review h3,
+.quick-review p,
+.quick-review li{
+    color:#000000;
+}
+
+
+/*==================================================
+ MINI FORMULA
+==================================================*/
+
+.formula-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.formula-mini{
+    background:#FFFFFF;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+}
+
+.formula-mini:hover{
+    transform:scale(1.04);
+}
+
+.formula-mini span,
+.formula-mini strong{
+    color:#000000;
+}
+
+.formula-mini span{
+    display:block;
+    margin-bottom:10px;
+    font-size:.9rem;
+}
+
+.formula-mini strong{
+    font-size:1.25rem;
+}
+
+
+/*==================================================
+ WIRE GRID
+==================================================*/
+
+.wire-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    margin:35px 0;
+}
+
+
+/*==================================================
+ WIRE CARD
+==================================================*/
+
+.wire-card{
+    background:#FFFFFF;
+    padding:28px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+}
+
+.wire-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
+
+.wire-card h3,
+.wire-card p{
+    color:#000000;
+}
+
+.wire-symbol{
+    width:75px;
+    height:75px;
+
+    margin:0 auto 18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    font-size:2rem;
+    font-weight:700;
+
+    color:#000000;
+}
+
+
+/*==================================================
+ LIVE WIRE
+==================================================*/
+
+.live-wire{
+    border-top:6px solid var(--danger);
+}
+
+.live-wire .wire-symbol{
+    background:var(--danger);
+}
+
+
+/*==================================================
+ NEUTRAL WIRE
+==================================================*/
+
+.neutral-wire{
+    border-top:6px solid var(--primary);
+}
+
+.neutral-wire .wire-symbol{
+    background:var(--primary);
+}
+
+
+/*==================================================
+ EARTH WIRE
+==================================================*/
+
+.earth-wire{
+    border-top:6px solid var(--success);
+}
+
+.earth-wire .wire-symbol{
+    background:var(--success);
+}
+
+.warning-text{
+    margin-top:15px;
+    font-weight:700;
+    color:#000000;
+}
+
+
+/*==================================================
+ THREE PIN PLUG
+==================================================*/
+
+.plug-diagram{
+    width:240px;
+
+    margin:40px auto;
+
+    padding:25px;
+
+    background:#ECEFF1;
+
+    border-radius:22px;
+
+    box-shadow:var(--shadow);
+
+    text-align:center;
+}
+
+.plug-top{
+    width:70px;
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:var(--success);
+
+    color:#000000;
+
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+.plug-bottom{
+    display:flex;
+    justify-content:space-between;
+    margin-top:35px;
+}
+
+.plug-bottom span{
+    width:65px;
+    height:65px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#000000;
+
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+
+/*==================================================
+ PROCESS FLOW
+==================================================*/
+
+.process-card{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin:40px 0;
+}
+
+.process-step{
+    flex:1;
+    min-width:220px;
+
+    background:#FFFFFF;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+}
+
+.process-step:hover{
+    transform:translateY(-8px);
+}
+
+.process-step h3,
+.process-step p{
+    color:#000000;
+}
+
+.process-step span{
+    display:flex;
+
+    width:50px;
+    height:50px;
+
+    margin:0 auto 18px;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:#000000;
+
+    font-weight:700;
+}
+
+.process-arrow{
+    font-size:2rem;
+    font-weight:bold;
+    color:#000000;
+}
+
+
+/*==================================================
+ MAGNETIC FIELD DIAGRAM
+==================================================*/
+
+.field-diagram{
+    position:relative;
+    width:280px;
+    height:280px;
+    margin:40px auto;
+}
+
+.field-ring{
+    position:absolute;
+    border:3px dashed var(--primary);
+    border-radius:50%;
+}
+
+.ring-one{
+    width:90px;
+    height:90px;
+    top:95px;
+    left:95px;
+}
+
+.ring-two{
+    width:170px;
+    height:170px;
+    top:55px;
+    left:55px;
+}
+
+.ring-three{
+    width:250px;
+    height:250px;
+    top:15px;
+    left:15px;
+}
+
+.wire-center{
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    background:var(--danger);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#000000;
+
+    font-size:2rem;
+    font-weight:bold;
+}
+
+
+/*==================================================
+ DIAGRAM CARD
+==================================================*/
+
+.diagram-card{
+    background:#F8FBFF;
+
+    padding:30px;
+
+    margin:35px 0;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+}
+
+.diagram-title{
+    font-size:1.25rem;
+    font-weight:700;
+    margin-bottom:20px;
+    color:#000000;
+}
+
+.diagram-note{
+    margin-top:20px;
+    font-style:italic;
+    color:#000000;
+}
+
+
+/*==================================================
+ SOLENOID
+==================================================*/
+
+.solenoid-diagram{
+    text-align:center;
+    padding:30px;
+    color:#000000;
+}
+
+.solenoid-coil{
+    font-size:2rem;
+    letter-spacing:4px;
+    font-weight:700;
+    color:#000000;
+}
+
+.field-arrows{
+    margin-top:18px;
+    font-size:1.6rem;
+    color:#000000;
+}
+
+
+/*==================================================
+ TRANSFORMER
+==================================================*/
+
+.transformer-diagram{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    margin:40px 0;
+}
+
+.transformer-side{
+    background:#FFFFFF;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    min-width:220px;
+}
+
+.transformer-side h3,
+.transformer-side p{
+    color:#000000;
+}
+
+.coil{
+    margin-top:15px;
+    font-size:2rem;
+    letter-spacing:4px;
+    color:#000000;
+}
+
+.core{
+    padding:35px 20px;
+
+    background:#CFD8DC;
+
+    border-radius:18px;
+
+    font-weight:700;
+
+    color:#000000;
+}
+
+
+/*==================================================
+ FLEMING'S HAND RULE
+==================================================*/
+
+.hand-rule{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin:35px 0;
+}
+
+.hand-item{
+    background:#FFFFFF;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+}
+
+.hand-item:hover{
+    transform:translateY(-8px);
+}
+
+.hand-item h3,
+.hand-item p{
+    color:#000000;
+}
+
+.hand-letter{
+    width:65px;
+    height:65px;
+
+    margin:0 auto 18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:#000000;
+
+    font-size:1.8rem;
+    font-weight:700;
+}
+
+
+/*==================================================
+ SAFETY LIST
+==================================================*/
+
+.safety-list{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    margin:35px 0;
+}
+
+.safety-item{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+
+    padding:22px;
+
+    background:#FFFFFF;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+}
+
+.safety-item:hover{
+    transform:translateX(8px);
+}
+
+.safety-item span{
+    width:50px;
+    height:50px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--success);
+
+    color:#000000;
+
+    font-weight:700;
+
+    flex-shrink:0;
+}
+
+.safety-item h3,
+.safety-item p,
+.safety-item li{
+    color:#000000;
+}
+
+
+/*==================================================
+ FOOTER
+==================================================*/
+
+.footer{
+    margin-top:80px;
+
+    padding:50px 20px;
+
+    background:#0D47A1;
+
+    color:#000000;
+
+    text-align:center;
+}
+
+.footer h2{
+    font-size:2rem;
+    margin-bottom:15px;
+    color:#000000;
+}
+
+.footer p{
+    color:#000000;
+    margin-bottom:10px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:20px;
+}
+
+.footer-links a{
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.12);
+
+    transition:.35s;
+
+    color:#000000;
+}
+
+.footer-links a:hover{
+    background:#FFFFFF;
+    color:#000000;
+}
+
+
+/*==================================================
+ BACK TO TOP BUTTON
+==================================================*/
+
+.back-top{
+    position:fixed;
+
+    right:25px;
+    bottom:25px;
+
+    width:55px;
+    height:55px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#000000;
+
+    font-size:1.4rem;
+
+    text-decoration:none;
+
+    box-shadow:var(--shadow);
+
+    transition:.35s;
+
+    z-index:999;
+}
+
+.back-top:hover{
+    background:var(--secondary);
+    transform:translateY(-6px);
+    color:#000000;
+}
+
+
+/*==================================================
+ IMAGE STYLING
+==================================================*/
+
+figure{
+    margin:30px 0;
+    text-align:center;
+}
+
+figure img{
+    border-radius:18px;
+    box-shadow:var(--shadow);
+}
+
+figcaption{
+    margin-top:12px;
+    font-style:italic;
+    color:#000000;
+}
+
+
+/*==================================================
+ CODE / FORMULA
+==================================================*/
+
+code{
+    background:#E3F2FD;
+    padding:3px 8px;
+    border-radius:6px;
+    color:#000000;
+    font-weight:600;
+}
+
+kbd{
+    background:#222222;
+    color:#000000;
+    padding:5px 8px;
+    border-radius:6px;
+}
+
+
+/*==================================================
+ UTILITIES
+==================================================*/
+
+.text-center{
+    text-align:center;
+}
+
+.text-right{
+    text-align:right;
+}
+
+.text-left{
+    text-align:left;
+}
+
+.mt-1{
+    margin-top:10px;
+}
+
+.mt-2{
+    margin-top:20px;
+}
+
+.mt-3{
+    margin-top:30px;
+}
+
+.mt-4{
+    margin-top:40px;
+}
+
+.mt-5{
+    margin-top:50px;
+}
+
+.mb-1{
+    margin-bottom:10px;
+}
+
+.mb-2{
+    margin-bottom:20px;
+}
+
+.mb-3{
+    margin-bottom:30px;
+}
+
+.mb-4{
+    margin-bottom:40px;
+}
+
+.mb-5{
+    margin-bottom:50px;
+}
+
+.rounded{
+    border-radius:20px;
+}
+
+.shadow{
+    box-shadow:var(--shadow);
+}
+
+
+/*==================================================
+ FADE-IN ANIMATION
+==================================================*/
+
+.fade-in{
+    animation:fadeUp .8s ease;
+}
+
+.zoom{
+    animation:zoomIn .7s ease;
+}
+
+@keyframes zoomIn{
+
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+/*==================================================
+ FLOATING EFFECT
+==================================================*/
+
+.float{
+    animation:floating 4s ease-in-out infinite;
+}
+
+@keyframes floating{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+
+/*==================================================
+ DARK MODE
+ ALL TEXT STILL BLACK
+==================================================*/
+
+body.dark{
+    background:#121212;
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK CARDS
+==================================================*/
+
+body.dark .lesson-section,
+body.dark .material-card,
+body.dark .concept-card,
+body.dark .factor-card,
+body.dark .wire-card,
+body.dark .review-item,
+body.dark .process-step,
+body.dark .transformer-side,
+body.dark .hand-item,
+body.dark .safety-item,
+body.dark .formula-mini{
+
+    background:#1F1F1F;
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK TEXT
+==================================================*/
+
+body.dark,
+body.dark p,
+body.dark li,
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4,
+body.dark h5,
+body.dark h6,
+body.dark span,
+body.dark strong,
+body.dark small,
+body.dark label,
+body.dark td,
+body.dark th,
+body.dark figcaption,
+body.dark a,
+body.dark code,
+body.dark button{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK HEADINGS
+==================================================*/
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4{
+    color:#000000;
+}
+
+body.dark .section-heading h2{
+    color:#000000;
+}
+
+body.dark .subheading{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK NAVBAR
+==================================================*/
+
+body.dark .navbar{
+    background:#1A1A1A;
+}
+
+body.dark .logo,
+body.dark .nav-links a{
+    color:#000000;
+}
+
+body.dark .nav-links a:hover{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK HERO
+==================================================*/
+
+body.dark .hero,
+body.dark .hero h1,
+body.dark .hero p{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK TABLES
+==================================================*/
+
+body.dark .physics-table{
+    background:#1F1F1F;
+}
+
+body.dark .physics-table th,
+body.dark .physics-table td{
+    border-color:#333333;
+    color:#000000;
+}
+
+body.dark .physics-table tr:nth-child(even){
+    background:#252525;
+}
+
+body.dark .physics-table tr:hover{
+    background:#263238;
+}
+
+
+/*==================================================
+ DARK INFORMATION CARDS
+==================================================*/
+
+body.dark .info-card{
+    background:#1E293B;
+}
+
+body.dark .info-card h3,
+body.dark .info-card p{
+    color:#000000;
+}
+
+body.dark .quick-review{
+    background:#1C2333;
+}
+
+body.dark .quick-review h3,
+body.dark .quick-review p,
+body.dark .quick-review li{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK DEFINITION
+==================================================*/
+
+body.dark .definition-box{
+    background:#2A2418;
+}
+
+body.dark .definition-box h3,
+body.dark .definition-box p{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK RULE
+==================================================*/
+
+body.dark .rule-box{
+    background:#17251A;
+}
+
+body.dark .rule-box h3,
+body.dark .rule-box p{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK DIAGRAM
+==================================================*/
+
+body.dark .diagram-card{
+    background:#1A2530;
+}
+
+body.dark .diagram-title,
+body.dark .diagram-note,
+body.dark .solenoid-diagram,
+body.dark .solenoid-coil{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK MUTED TEXT
+==================================================*/
+
+body.dark .muted,
+body.dark .small-text,
+body.dark figcaption{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK FORMULA
+==================================================*/
+
+body.dark .formula-mini span,
+body.dark .formula-mini strong{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK FOOTER
+==================================================*/
+
+body.dark .footer,
+body.dark .footer h2,
+body.dark .footer p,
+body.dark .footer-links a{
+    color:#000000;
+}
+
+
+/*==================================================
+ DARK BUTTONS
+==================================================*/
+
+body.dark .btn,
+body.dark .btn-outline,
+body.dark .back-top{
+    color:#000000;
+}
+
+
+/*==================================================
+ PRINT
+==================================================*/
+
+@media print{
+
+    .navbar,
+    .back-top,
+    .footer{
+        display:none;
+    }
+
+    .lesson-section{
+        box-shadow:none;
+        border:1px solid black;
+        page-break-inside:avoid;
+    }
+
+}
+
+
+/*==================================================
+ RESPONSIVE - TABLET
+==================================================*/
+
+@media (max-width:992px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .content{
+        width:95%;
+    }
+
+}
+
+
+/*==================================================
+ RESPONSIVE - MOBILE
+==================================================*/
+
+@media (max-width:768px){
+
+    .hero{
+        padding:70px 20px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .nav-container{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .lesson-section{
+        padding:25px;
+        margin:40px 0;
+    }
+
+    .section-heading{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .section-number{
+        width:55px;
+        height:55px;
+        font-size:20px;
+    }
+
+    .section-heading h2{
+        font-size:1.6rem;
+    }
+
+    .definition-box{
+        flex-direction:column;
+    }
+
+    .process-card{
+        flex-direction:column;
+    }
+
+    .process-arrow{
+        transform:rotate(90deg);
+    }
+
+    .transformer-diagram{
+        flex-direction:column;
+    }
+
+    .physics-table{
+        min-width:600px;
+    }
+
+    .footer h2{
+        font-size:1.5rem;
+    }
+
+}
+
+
+/*==================================================
+ RESPONSIVE - SMALL MOBILE
+==================================================*/
+
+@media (max-width:480px){
+
+    .hero h1{
+        font-size:1.7rem;
+    }
+
+    .hero p{
+        font-size:.95rem;
+    }
+
+    .lesson-section{
+        padding:20px;
+    }
+
+    .material-card,
+    .concept-card,
+    .factor-card,
+    .review-item,
+    .wire-card,
+    .process-step,
+    .hand-item,
+    .safety-item{
+        padding:20px;
+    }
+
+    .btn{
+        width:100%;
+        justify-content:center;
+    }
+
+    .back-top{
+        width:48px;
+        height:48px;
+        font-size:1.2rem;
+    }
+
+}
+
+
+/*==================================================
+ FINAL GLOBAL BLACK TEXT OVERRIDE
+==================================================*/
+
+body *,
+body.dark *{
+    color:#000000;
+}
+
+
+/*==================================================
+ END OF ACADEX ELECTRICITY CSS
+ ALL TEXT = BLACK
+==================================================*/

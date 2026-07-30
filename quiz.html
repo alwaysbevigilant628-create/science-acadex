@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Organic Chemistry | ACADEX</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+/* ================================
+   RESET
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f9fc;
+    color:#000;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+header{
+    width:100%;
+    padding:25px 20px;
+
+    background:#ffffff;
+
+    border-bottom:1px solid #e4eaf0;
+
+    text-align:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:800;
+    color:#000;
+}
+
+.logo span{
+    color:#0072ff;
+}
+
+
+/* ================================
+   MAIN
+================================ */
+
+main{
+
+    min-height:calc(100vh - 150px);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:30px 20px;
+
+}
+
+
+/* ================================
+   MAIN CARD
+================================ */
+
+.acaquiz-card{
+
+    width:100%;
+
+    max-width:700px;
+
+    padding:60px 35px;
+
+    text-align:center;
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    border:1px solid #e1e8ee;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.08);
+
+}
+
+
+/* ================================
+   ICON
+================================ */
+
+.icon{
+
+    width:80px;
+    height:80px;
+
+    margin:0 auto 25px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:22px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff
+    );
+
+    font-size:40px;
+
+    box-shadow:
+    0 12px 30px rgba(0,114,255,.2);
+
+}
+
+
+/* ================================
+   TITLE
+================================ */
+
+.acaquiz-card h1{
+
+    font-size:32px;
+
+    font-weight:800;
+
+    color:#000;
+
+    margin-bottom:15px;
+
+}
+
+
+.acaquiz-card h1 span{
+
+    color:#0072ff;
+
+}
+
+
+/* ================================
+   DESCRIPTION
+================================ */
+
+.acaquiz-card p{
+
+    color:#555;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+
+/* ================================
+   BUTTON
+================================ */
+
+.visit-btn{
+
+    display:inline-block;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff
+    );
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+
+.visit-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 25px rgba(0,114,255,.25);
+
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer{
+
+    padding:20px;
+
+    text-align:center;
+
+    background:#ffffff;
+
+    border-top:1px solid #e4eaf0;
+
+    color:#777;
+
+    font-size:13px;
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media(max-width:600px){
+
+    .acaquiz-card{
+
+        padding:45px 22px;
+
+    }
+
+    .acaquiz-card h1{
+
+        font-size:25px;
+
+    }
+
+    .acaquiz-card p{
+
+        font-size:14px;
+
+    }
+
+    .icon{
+
+        width:70px;
+        height:70px;
+
+        font-size:34px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================================
+     HEADER
+================================ -->
+
+<header>
+
+    <div class="logo">
+
+        ACA<span>DEX</span>
+
+    </div>
+
+</header>
+
+
+<!-- ================================
+     MAIN CONTENT
+================================ -->
+
+<main>
+
+    <div class="acaquiz-card">
+
+        <div class="icon">
+            🧠
+        </div>
+
+
+        <h1>
+
+            Visit <span>AcaQuiz</span> for Questions
+
+        </h1>
+
+
+        <p>
+
+            Test your knowledge with challenging
+            Biology, Chemistry and Physics questions
+            designed for SHS students.
+
+        </p>
+
+
+        <a
+        href="quiz.html"
+        class="visit-btn">
+
+            🚀 Visit AcaQuiz
+
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- ================================
+     FOOTER
+================================ -->
+
+<footer>
+
+    ACADEX • Science Student's Companion
+
+</footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,3290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Waves | ACADEX Physics</title>
+
+<link rel="stylesheet" href="waves.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<style>
+  
+  /*=========================
+ACADEX WAVES
+Premium CSS
+=========================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+--primary:#2563eb;
+--secondary:#00b4d8;
+--accent:#38bdf8;
+
+--dark:#0f172a;
+--dark2:#1e293b;
+
+--light:#f8fafc;
+--white:#ffffff;
+
+--text:#334155;
+
+--shadow:0 10px 30px rgba(0,0,0,.1);
+
+--radius:18px;
+
+--transition:.4s ease;
+
+}
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#eef7ff;
+color:var(--text);
+line-height:1.8;
+
+}
+
+/*=========================
+Scrollbar
+=========================*/
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#dbeafe;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(var(--primary),var(--secondary));
+border-radius:50px;
+
+}
+
+/*=========================
+Navbar
+=========================*/
+
+.navbar{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 8%;
+
+background:rgba(255,255,255,.85);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 3px 20px rgba(0,0,0,.08);
+
+z-index:1000;
+
+}
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:10px;
+
+font-size:1.4rem;
+font-weight:700;
+
+color:var(--primary);
+
+}
+
+.logo i{
+
+font-size:1.8rem;
+
+color:var(--secondary);
+
+animation:float 3s infinite;
+
+}
+
+nav{
+
+display:flex;
+gap:28px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+font-weight:500;
+
+color:var(--dark);
+
+transition:var(--transition);
+
+position:relative;
+
+}
+
+nav a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+bottom:-5px;
+
+width:0;
+height:3px;
+
+background:var(--secondary);
+
+transition:.4s;
+
+}
+
+nav a:hover::after{
+
+width:100%;
+
+}
+
+nav a:hover{
+
+color:var(--primary);
+
+}
+
+/*=========================
+Theme Button
+=========================*/
+
+#themeBtn{
+
+width:48px;
+height:48px;
+
+border:none;
+
+border-radius:50%;
+
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+
+color:#fff;
+
+font-size:1.2rem;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+#themeBtn:hover{
+
+transform:rotate(180deg) scale(1.1);
+
+}
+
+/*=========================
+Hero
+=========================*/
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+padding:100px 8%;
+
+background:
+
+linear-gradient(rgba(15,23,42,.55),rgba(15,23,42,.65)),
+
+url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero-content{
+
+max-width:900px;
+
+color:#fff;
+
+z-index:2;
+
+}
+
+.hero h1{
+
+font-size:4rem;
+
+font-weight:800;
+
+margin-bottom:20px;
+
+animation:slideDown 1s;
+
+}
+
+.hero p{
+
+font-size:1.15rem;
+
+margin-bottom:35px;
+
+animation:fadeUp 1.2s;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+/*=========================
+Buttons
+=========================*/
+
+.btn{
+
+display:inline-block;
+
+padding:15px 34px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.primary{
+
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+
+color:#fff;
+
+}
+
+.secondary{
+
+background:rgba(255,255,255,.18);
+
+border:2px solid #fff;
+
+color:#fff;
+
+backdrop-filter:blur(12px);
+
+}
+
+.btn:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+/*=========================
+Animated Waves
+=========================*/
+
+.wave-bg{
+
+position:absolute;
+
+left:0;
+
+bottom:0;
+
+width:100%;
+
+height:220px;
+
+overflow:hidden;
+
+}
+
+.wave-bg span{
+
+position:absolute;
+
+width:220%;
+
+height:220px;
+
+background:rgba(255,255,255,.18);
+
+border-radius:45%;
+
+animation:waveMove 12s linear infinite;
+
+}
+
+.wave-bg span:nth-child(2){
+
+bottom:-40px;
+
+animation-duration:18s;
+
+opacity:.45;
+
+}
+
+.wave-bg span:nth-child(3){
+
+bottom:-70px;
+
+animation-duration:25s;
+
+opacity:.25;
+
+}
+/*=========================
+Study Progress Section
+=========================*/
+
+.progress-section{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+padding:70px 8%;
+
+margin-top:-60px;
+
+position:relative;
+z-index:10;
+
+}
+
+.progress-card,
+.reading-card,
+.difficulty-card{
+
+background:rgba(255,255,255,.92);
+
+backdrop-filter:blur(15px);
+
+border-radius:var(--radius);
+
+padding:30px;
+
+box-shadow:var(--shadow);
+
+transition:var(--transition);
+
+text-align:center;
+
+}
+
+.progress-card:hover,
+.reading-card:hover,
+.difficulty-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.progress-card h3,
+.reading-card h3,
+.difficulty-card h3{
+
+color:var(--primary);
+
+margin-bottom:15px;
+
+}
+
+.reading-card i,
+.difficulty-card i{
+
+font-size:2.5rem;
+
+margin-bottom:15px;
+
+color:var(--secondary);
+
+}
+
+.progress-bar{
+
+height:16px;
+
+background:#dbeafe;
+
+border-radius:50px;
+
+overflow:hidden;
+
+margin:20px 0;
+
+}
+
+.progress-fill{
+
+height:100%;
+
+width:0;
+
+background:linear-gradient(90deg,var(--primary),var(--secondary));
+
+border-radius:50px;
+
+transition:1s;
+
+}
+
+/*=========================
+Table of Contents
+=========================*/
+
+.contents{
+
+padding:80px 8%;
+
+}
+
+.contents h2{
+
+text-align:center;
+
+font-size:2.3rem;
+
+color:var(--primary);
+
+margin-bottom:40px;
+
+}
+
+.contents-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.contents-grid a{
+
+background:#fff;
+
+padding:18px 22px;
+
+border-radius:14px;
+
+text-decoration:none;
+
+font-weight:600;
+
+color:var(--dark);
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.35s;
+
+border-left:5px solid var(--secondary);
+
+}
+
+.contents-grid a:hover{
+
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+
+color:#fff;
+
+transform:translateX(8px);
+
+}
+
+/*=========================
+Topic Sections
+=========================*/
+
+.topic{
+
+padding:90px 8%;
+
+}
+
+.topic h2{
+
+font-size:2.2rem;
+
+color:var(--primary);
+
+margin-bottom:35px;
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.topic h2 i{
+
+color:var(--secondary);
+
+}
+
+/*=========================
+Main Cards
+=========================*/
+
+.card{
+
+background:rgba(255,255,255,.95);
+
+backdrop-filter:blur(15px);
+
+border-radius:22px;
+
+padding:35px;
+
+box-shadow:var(--shadow);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h3{
+
+margin:28px 0 15px;
+
+color:var(--primary);
+
+}
+
+.card p{
+
+margin-bottom:18px;
+
+}
+
+.card ul,
+.card ol{
+
+margin-left:22px;
+
+margin-bottom:20px;
+
+}
+
+.card li{
+
+margin:10px 0;
+
+}
+
+/*=========================
+Feature Grid
+=========================*/
+
+.feature-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+margin-top:30px;
+
+}
+
+.feature-box{
+
+background:linear-gradient(135deg,#f8fbff,#eef7ff);
+
+padding:25px;
+
+border-radius:18px;
+
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+transition:.4s;
+
+border-top:5px solid var(--secondary);
+
+}
+
+.feature-box:hover{
+
+transform:translateY(-10px);
+
+}
+
+.feature-box h3{
+
+color:var(--primary);
+
+margin-bottom:12px;
+
+}
+
+/*=========================
+Definition Cards
+=========================*/
+
+.definition-list{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:20px;
+
+margin-top:30px;
+
+}
+
+.definition{
+
+background:#fff;
+
+padding:22px;
+
+border-radius:16px;
+
+box-shadow:0 6px 15px rgba(0,0,0,.08);
+
+border-left:5px solid var(--primary);
+
+transition:.35s;
+
+}
+
+.definition:hover{
+
+transform:scale(1.03);
+
+}
+
+.definition h3{
+
+margin-bottom:10px;
+
+color:var(--primary);
+
+}
+
+/*=========================
+Example Box
+=========================*/
+
+.example-box{
+
+background:#e0f2fe;
+
+padding:22px;
+
+margin:25px 0;
+
+border-left:6px solid var(--secondary);
+
+border-radius:14px;
+
+}
+
+.example-box h4{
+
+color:var(--primary);
+
+margin-bottom:10px;
+
+}
+
+/*=========================
+Notes
+=========================*/
+
+.note{
+
+margin-top:30px;
+
+padding:25px;
+
+background:#ecfeff;
+
+border-left:6px solid #06b6d4;
+
+border-radius:15px;
+
+}
+
+.note h3{
+
+color:#0891b2;
+
+margin-bottom:10px;
+
+}
+
+/*=========================
+Tips
+=========================*/
+
+.tip-card{
+
+margin-top:30px;
+
+padding:25px;
+
+background:#eff6ff;
+
+border-left:6px solid var(--primary);
+
+border-radius:15px;
+
+}
+
+.tip-card h3{
+
+color:var(--primary);
+
+margin-bottom:12px;
+
+}
+/*=========================
+Tables
+=========================*/
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:30px;
+
+overflow:hidden;
+
+border-radius:18px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+table th{
+
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+
+color:#fff;
+
+padding:18px;
+
+text-align:left;
+
+font-size:1rem;
+
+}
+
+table td{
+
+padding:16px;
+
+background:#fff;
+
+border-bottom:1px solid #e2e8f0;
+
+}
+
+table tr:nth-child(even) td{
+
+background:#f8fbff;
+
+}
+
+table tr:hover td{
+
+background:#e0f2fe;
+
+}
+
+/*=========================
+Video Section
+=========================*/
+
+.video-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+margin-top:35px;
+
+}
+
+.video-card{
+
+background:#fff;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+text-decoration:none;
+
+color:var(--text);
+
+box-shadow:var(--shadow);
+
+transition:var(--transition);
+
+border-top:5px solid #ff0000;
+
+}
+
+.video-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.video-card i{
+
+font-size:3rem;
+
+color:#ff0000;
+
+margin-bottom:15px;
+
+}
+
+.video-card h3{
+
+color:var(--primary);
+
+margin-bottom:10px;
+
+}
+
+/*=========================
+Footer
+=========================*/
+
+footer{
+
+margin-top:80px;
+
+padding:35px 8%;
+
+background:linear-gradient(135deg,var(--dark),#020617);
+
+color:#fff;
+
+text-align:center;
+
+}
+
+footer strong{
+
+color:var(--accent);
+
+}
+
+/*=========================
+Dark Mode
+=========================*/
+
+body.dark{
+
+background:#0f172a;
+
+color:#e2e8f0;
+
+}
+
+body.dark .navbar{
+
+background:rgba(15,23,42,.95);
+
+}
+
+body.dark nav a{
+
+color:#fff;
+
+}
+
+body.dark .card,
+body.dark .feature-box,
+body.dark .definition,
+body.dark .video-card,
+body.dark .progress-card,
+body.dark .reading-card,
+body.dark .difficulty-card,
+body.dark .contents-grid a{
+
+background:#1e293b;
+
+color:#e2e8f0;
+
+}
+
+body.dark table td{
+
+background:#1e293b;
+
+color:#fff;
+
+border-color:#334155;
+
+}
+
+body.dark table tr:nth-child(even) td{
+
+background:#243447;
+
+}
+
+body.dark .note{
+
+background:#164e63;
+
+color:#fff;
+
+}
+
+body.dark .tip-card{
+
+background:#1e3a8a;
+
+color:#fff;
+
+}
+
+body.dark .example-box{
+
+background:#0f766e;
+
+color:#fff;
+
+}
+
+/*=========================
+Animations
+=========================*/
+
+@keyframes slideDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+}
+
+@keyframes waveMove{
+
+0%{
+
+transform:translateX(0) rotate(0deg);
+
+}
+
+50%{
+
+transform:translateX(-25%) rotate(180deg);
+
+}
+
+100%{
+
+transform:translateX(-50%) rotate(360deg);
+
+}
+
+}
+
+/*=========================
+Responsive Design
+=========================*/
+
+@media(max-width:992px){
+
+.navbar{
+
+padding:18px 5%;
+
+}
+
+nav{
+
+gap:18px;
+
+}
+
+.hero h1{
+
+font-size:3rem;
+
+}
+
+.topic,
+.contents,
+.progress-section{
+
+padding-left:5%;
+
+padding-right:5%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.hero{
+
+height:auto;
+
+padding:140px 5% 100px;
+
+}
+
+.hero h1{
+
+font-size:2.5rem;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.btn{
+
+width:220px;
+
+text-align:center;
+
+}
+
+.topic h2{
+
+font-size:1.8rem;
+
+}
+
+table{
+
+display:block;
+
+overflow-x:auto;
+
+white-space:nowrap;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:2rem;
+
+}
+
+.hero p{
+
+font-size:.95rem;
+
+}
+
+.card{
+
+padding:22px;
+
+}
+
+.feature-box,
+.definition,
+.video-card{
+
+padding:20px;
+
+}
+
+.contents-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.progress-section{
+
+grid-template-columns:1fr;
+
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<!--================ NAVBAR ================-->
+
+<header class="navbar">
+
+<div class="logo">
+<i class="fas fa-water"></i>
+<span>ACADEX Physics</span>
+</div>
+
+<nav>
+
+<a href="#intro">Introduction</a>
+
+<a href="#types">Types</a>
+
+<a href="#equation">Wave Equation</a>
+
+<a href="#applications">Applications</a>
+
+<a href="#videos">Videos</a>
+
+</nav>
+
+<button id="themeBtn">
+<i class="fas fa-moon"></i>
+</button>
+
+</header>
+
+<!--================ HERO SECTION ================-->
+
+<section class="hero">
+
+<div class="wave-bg">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="hero-content">
+
+<h1>Waves</h1>
+
+<p>
+Understand how waves transfer energy from one place to another without transferring matter. Master one of the most important Physics topics for WAEC, WASSCE and other examinations.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#intro" class="btn primary">
+Start Learning
+</a>
+
+<a href="#videos" class="btn secondary">
+Watch Lessons
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ STUDY PROGRESS ================-->
+
+<section class="progress-section">
+
+<div class="progress-card">
+
+<h3>Your Study Progress</h3>
+
+<div class="progress-bar">
+
+<div class="progress-fill"></div>
+
+</div>
+
+<p id="progressText">
+0% Completed
+</p>
+
+</div>
+
+<div class="reading-card">
+
+<i class="fas fa-clock"></i>
+
+<h3>Reading Time</h3>
+
+<p>Approximately 30 Minutes</p>
+
+</div>
+
+<div class="difficulty-card">
+
+<i class="fas fa-signal"></i>
+
+<h3>Difficulty</h3>
+
+<span>Intermediate</span>
+
+</div>
+
+</section>
+
+<!--================ TABLE OF CONTENTS ================-->
+
+<section class="contents">
+
+<h2>
+<i class="fas fa-list"></i>
+Table of Contents
+</h2>
+
+<div class="contents-grid">
+
+<a href="#intro">1. Introduction</a>
+
+<a href="#characteristics">2. Characteristics of Waves</a>
+
+<a href="#types">3. Types of Waves</a>
+
+<a href="#terms">4. Wave Terminologies</a>
+
+<a href="#equation">5. Wave Equation</a>
+
+<a href="#reflection">6. Reflection</a>
+
+<a href="#refraction">7. Refraction</a>
+
+<a href="#diffraction">8. Diffraction</a>
+
+<a href="#interference">9. Interference</a>
+
+<a href="#polarization">10. Polarization</a>
+
+<a href="#sound">11. Sound Waves</a>
+
+<a href="#light">12. Light Waves</a>
+
+<a href="#spectrum">13. Electromagnetic Spectrum</a>
+
+<a href="#echo">14. Echoes</a>
+
+<a href="#resonance">15. Resonance</a>
+
+<a href="#standing">16. Standing Waves</a>
+
+<a href="#applications">17. Applications</a>
+
+<a href="#waec">18. WAEC Tips</a>
+
+<a href="#summary">19. Summary</a>
+
+<a href="#videos">20. Video Lessons</a>
+
+</div>
+
+</section>
+
+<!--================ INTRODUCTION ================-->
+
+<section id="intro" class="topic">
+
+<h2>
+<i class="fas fa-water"></i>
+Introduction to Waves
+</h2>
+
+<div class="card">
+
+<p>
+A <strong>wave</strong> is a disturbance that transfers energy from one point to another without causing any permanent movement of the particles of the medium. Waves are responsible for many natural phenomena such as sound, light, water ripples, earthquakes, radio communication and wireless internet.
+</p>
+
+<p>
+When a wave travels through a medium, the particles of the medium only vibrate about their mean positions while the energy moves forward. This distinguishes wave motion from the movement of matter.
+</p>
+
+<p>
+Some waves require a material medium such as air, water or solids to travel through. These are known as <strong>mechanical waves</strong>. Other waves, such as light and radio waves, can travel through empty space (vacuum) and are known as <strong>electromagnetic waves</strong>.
+</p>
+
+<p>
+The study of waves is important because it helps scientists and engineers understand communication systems, medical imaging, musical instruments, earthquake prediction, oceanography and many other technologies that improve our daily lives.
+</p>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-lightbulb"></i>
+Key Point
+</h3>
+
+<p>
+A wave transfers <strong>energy</strong>, not <strong>matter</strong>. The particles only oscillate around their equilibrium positions.
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!--================ CHARACTERISTICS OF WAVES ================-->
+
+<section id="characteristics" class="topic">
+
+<h2>
+<i class="fas fa-chart-line"></i>
+Characteristics of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Every wave possesses certain characteristics that describe its behavior and determine how it transfers energy. Understanding these characteristics is essential for solving numerical problems and explaining wave phenomena in Physics.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-box">
+
+<h3>1. Amplitude (A)</h3>
+
+<p>
+Amplitude is the maximum displacement of a vibrating particle from its equilibrium (rest) position. It indicates how much energy the wave carries.
+</p>
+
+<ul>
+
+<li>Measured in metres (m).</li>
+
+<li>Greater amplitude means greater energy.</li>
+
+<li>Taller water waves have larger amplitudes.</li>
+
+<li>Louder sounds generally have greater amplitudes.</li>
+
+</ul>
+
+</div>
+
+<div class="feature-box">
+
+<h3>2. Wavelength (λ)</h3>
+
+<p>
+Wavelength is the distance between two successive points on a wave that are in the same phase, such as two consecutive crests or two consecutive troughs.
+</p>
+
+<ul>
+
+<li>Represented by λ (lambda).</li>
+
+<li>Measured in metres (m).</li>
+
+<li>Long wavelengths usually correspond to lower frequencies.</li>
+
+</ul>
+
+</div>
+
+<div class="feature-box">
+
+<h3>3. Frequency (f)</h3>
+
+<p>
+Frequency is the number of complete waves or oscillations produced every second.
+</p>
+
+<ul>
+
+<li>Measured in hertz (Hz).</li>
+
+<li>High frequency means more vibrations every second.</li>
+
+<li>The pitch of sound depends on frequency.</li>
+
+</ul>
+
+</div>
+
+<div class="feature-box">
+
+<h3>4. Period (T)</h3>
+
+<p>
+The period is the time taken to complete one full vibration or one complete wave.
+</p>
+
+<ul>
+
+<li>Measured in seconds (s).</li>
+
+<li>High frequency produces a shorter period.</li>
+
+<li>The period and frequency are reciprocals of each other.</li>
+
+</ul>
+
+</div>
+
+<div class="feature-box">
+
+<h3>5. Wave Speed (v)</h3>
+
+<p>
+Wave speed is the distance travelled by a wave in one second. It depends on the nature of the medium through which the wave travels.
+</p>
+
+<ul>
+
+<li>Measured in metres per second (m/s).</li>
+
+<li>Light travels much faster than sound.</li>
+
+<li>Wave speed remains constant in a given medium.</li>
+
+</ul>
+
+</div>
+
+<div class="feature-box">
+
+<h3>6. Phase</h3>
+
+<p>
+Two points on a wave are said to be in the same phase if they are at the same stage of vibration and moving in the same direction.
+</p>
+
+<ul>
+
+<li>Crests are in phase with other crests.</li>
+
+<li>Troughs are in phase with other troughs.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-circle-info"></i>
+Important Facts
+</h3>
+
+<ul>
+
+<li>Greater amplitude means more energy.</li>
+
+<li>Frequency determines the pitch of sound.</li>
+
+<li>Wave speed depends on the medium.</li>
+
+<li>Longer wavelengths usually have lower frequencies.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ WAVE TERMINOLOGIES ================-->
+
+<section id="terms" class="topic">
+
+<h2>
+
+<i class="fas fa-book-open"></i>
+
+Wave Terminologies
+
+</h2>
+
+<div class="card">
+
+<p>
+The following terms are commonly used when describing wave motion. They are frequently tested in WAEC examinations and form the foundation for understanding wave behavior.
+</p>
+
+<div class="definition-list">
+
+<div class="definition">
+
+<h3>Crest</h3>
+
+<p>
+The crest is the highest point of a transverse wave above the equilibrium position.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Trough</h3>
+
+<p>
+The trough is the lowest point of a transverse wave below the equilibrium position.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Compression</h3>
+
+<p>
+Compression is the region in a longitudinal wave where particles are closely packed together. It is a region of high pressure.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Rarefaction</h3>
+
+<p>
+Rarefaction is the region in a longitudinal wave where particles are spread farther apart. It is a region of low pressure.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Wavefront</h3>
+
+<p>
+A wavefront is an imaginary line joining all points on a wave that are vibrating in the same phase.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Oscillation</h3>
+
+<p>
+An oscillation is one complete to-and-fro movement of a vibrating particle about its equilibrium position.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Source</h3>
+
+<p>
+A source is any object or body that produces waves, such as a vibrating tuning fork, loudspeaker, or stone dropped into water.
+</p>
+
+</div>
+
+<div class="definition">
+
+<h3>Medium</h3>
+
+<p>
+A medium is the material through which a mechanical wave travels. Examples include air, water, ropes, and solids.
+</p>
+
+</div>
+
+</div>
+
+<div class="tip-card">
+
+<h3>
+<i class="fas fa-graduation-cap"></i>
+WAEC Examination Tip
+</h3>
+
+<p>
+Students should be able to identify crests, troughs, compressions, rarefactions, wavelength, amplitude, and equilibrium position on wave diagrams. Diagram interpretation questions are common in WAEC Physics examinations.
+</p>
+
+</div>
+
+</div>
+
+</section>
+ <!--================ TYPES OF WAVES ================-->
+
+<section id="types" class="topic">
+
+<h2>
+<i class="fas fa-water"></i>
+Types of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Waves can be classified in different ways depending on whether they require a material medium to travel or according to the direction in which the particles of the medium vibrate. Understanding these classifications helps explain the behavior of different kinds of waves encountered in everyday life.
+</p>
+
+<h3>1. Mechanical Waves</h3>
+
+<p>
+Mechanical waves are waves that require a material medium such as air, water, or solids to travel. They cannot travel through a vacuum because there are no particles available to transfer the disturbance from one point to another.
+</p>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>Sound waves</li>
+
+<li>Water waves</li>
+
+<li>Seismic (earthquake) waves</li>
+
+<li>Waves on a stretched rope</li>
+
+</ul>
+
+<div class="example-box">
+
+<h4>Example</h4>
+
+<p>
+When a drum is beaten, the sound produced travels through the air before reaching the ears of listeners. Without air or another medium, the sound cannot be heard.
+</p>
+
+</div>
+
+<hr>
+
+<h3>2. Electromagnetic Waves</h3>
+
+<p>
+Electromagnetic waves do not require any material medium for propagation. They can travel through empty space (vacuum), making communication between the Earth and satellites possible.
+</p>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>Radio waves</li>
+
+<li>Microwaves</li>
+
+<li>Infrared rays</li>
+
+<li>Visible light</li>
+
+<li>Ultraviolet rays</li>
+
+<li>X-rays</li>
+
+<li>Gamma rays</li>
+
+</ul>
+
+<div class="example-box">
+
+<h4>Example</h4>
+
+<p>
+Sunlight reaches the Earth after travelling through the vacuum of space because light is an electromagnetic wave.
+</p>
+
+</div>
+
+<hr>
+
+<h3>3. Transverse Waves</h3>
+
+<p>
+A transverse wave is one in which the particles of the medium vibrate at right angles (perpendicular) to the direction of wave propagation.
+</p>
+
+<p><strong>Characteristics:</strong></p>
+
+<ul>
+
+<li>Contain crests and troughs.</li>
+
+<li>Can be polarized.</li>
+
+<li>Transfer energy without transferring matter.</li>
+
+</ul>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>Light waves</li>
+
+<li>Water surface waves</li>
+
+<li>Waves on a rope</li>
+
+</ul>
+
+<hr>
+
+<h3>4. Longitudinal Waves</h3>
+
+<p>
+A longitudinal wave is one in which the particles of the medium vibrate parallel to the direction in which the wave travels.
+</p>
+
+<p><strong>Characteristics:</strong></p>
+
+<ul>
+
+<li>Contain compressions and rarefactions.</li>
+
+<li>Cannot be polarized.</li>
+
+<li>Usually travel through solids, liquids, and gases.</li>
+
+</ul>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>Sound waves in air</li>
+
+<li>Compression waves in springs</li>
+
+<li>Seismic P-waves</li>
+
+</ul>
+
+</div>
+
+<div class="comparison-card">
+
+<h3>
+<i class="fas fa-scale-balanced"></i>
+Transverse Waves vs Longitudinal Waves
+</h3>
+
+<table>
+
+<tr>
+
+<th>Transverse Waves</th>
+
+<th>Longitudinal Waves</th>
+
+</tr>
+
+<tr>
+
+<td>Particles vibrate perpendicular to the direction of travel.</td>
+
+<td>Particles vibrate parallel to the direction of travel.</td>
+
+</tr>
+
+<tr>
+
+<td>Have crests and troughs.</td>
+
+<td>Have compressions and rarefactions.</td>
+
+</tr>
+
+<tr>
+
+<td>Can be polarized.</td>
+
+<td>Cannot be polarized.</td>
+
+</tr>
+
+<tr>
+
+<td>Examples: Light, rope waves.</td>
+
+<td>Examples: Sound, spring waves.</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<!--================ WAVE EQUATION ================-->
+
+<section id="equation" class="topic">
+
+<h2>
+<i class="fas fa-square-root-variable"></i>
+Wave Equation
+</h2>
+
+<div class="card">
+
+<p>
+The wave equation is one of the most important relationships in Physics. It connects the speed of a wave with its wavelength and frequency.
+</p>
+
+<p>
+The speed of a wave increases when either its wavelength or frequency increases, provided the other quantity remains constant.
+</p>
+
+</div>
+
+</section>
+
+<!--================ WAVE EQUATION DETAILS ================-->
+
+<div class="card">
+
+<h3>Relationship Between Wave Speed, Frequency and Wavelength</h3>
+
+<p>
+The wave equation shows the relationship between the speed of a wave, its frequency, and its wavelength. This relationship is useful in solving many Physics problems involving sound, light and other types of waves.
+</p>
+
+0
+
+<h3>Explanation of the Quantities</h3>
+
+<ul>
+
+<li><strong>Wave Speed (v):</strong> The distance travelled by the wave in one second. It is measured in metres per second (m/s).</li>
+
+<li><strong>Frequency (f):</strong> The number of complete waves produced every second. It is measured in hertz (Hz).</li>
+
+<li><strong>Wavelength (λ):</strong> The distance between two successive crests or two successive troughs. It is measured in metres (m).</li>
+
+</ul>
+
+<h3>Rearranging the Wave Equation</h3>
+
+<p>
+Depending on the quantity required, the equation can be rearranged as follows:
+</p>
+
+<ul>
+
+<li>Frequency = Wave Speed ÷ Wavelength</li>
+
+<li>Wavelength = Wave Speed ÷ Frequency</li>
+
+</ul>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-lightbulb"></i>
+Important Note
+</h3>
+
+<p>
+The speed of a wave depends mainly on the medium through which it travels. For example, sound travels faster in solids than in liquids, and faster in liquids than in gases because the particles are more closely packed.
+</p>
+
+</div>
+
+<div class="tip-card">
+
+<h3>
+<i class="fas fa-graduation-cap"></i>
+WAEC Tip
+</h3>
+
+<p>
+Always write the correct SI units when solving wave equation questions. Marks are often awarded for correct units even if the final numerical answer is incorrect.
+</p>
+
+</div>
+
+</div>
+
+<!--================ REFLECTION OF WAVES ================-->
+
+<section id="reflection" class="topic">
+
+<h2>
+<i class="fas fa-arrow-rotate-left"></i>
+Reflection of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Reflection is the bouncing back of a wave after it strikes a surface or boundary separating two different media. During reflection, the wave remains in the original medium.
+</p>
+
+<p>
+Reflection occurs in water waves, sound waves, light waves and radio waves. The reflected wave carries energy away from the reflecting surface.
+</p>
+
+<h3>Laws of Reflection</h3>
+
+<ul>
+
+<li>The incident wave, the reflected wave and the normal at the point of incidence all lie in the same plane.</li>
+
+<li>The angle of incidence is equal to the angle of reflection.</li>
+
+</ul>
+
+<h3>Examples of Reflection</h3>
+
+<ul>
+
+<li>Seeing your image in a mirror.</li>
+
+<li>Echoes produced by sound.</li>
+
+<li>Reflection of water waves from the walls of a tank.</li>
+
+<li>Radar systems.</li>
+
+<li>Periscopes used in submarines.</li>
+
+</ul>
+
+<div class="note">
+
+<h3>Importance of Reflection</h3>
+
+<p>
+Reflection makes it possible to form images in mirrors, detect distant objects using radar, and produce echoes that are useful in navigation and medical imaging.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ REFRACTION OF WAVES ================-->
+
+<section id="refraction" class="topic">
+
+<h2>
+<i class="fas fa-arrows-turn-right"></i>
+Refraction of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Refraction is the change in the direction of a wave as it passes from one medium to another because its speed changes.
+</p>
+
+<p>
+When a wave enters a different medium, its speed and wavelength change, but its frequency remains constant because the source producing the wave does not change.
+</p>
+
+<h3>Causes of Refraction</h3>
+
+<ul>
+
+<li>Change in wave speed.</li>
+
+<li>Change in the density or optical properties of the medium.</li>
+
+</ul>
+
+<h3>Examples of Refraction</h3>
+
+<ul>
+
+<li>A pencil appears bent when placed in water.</li>
+
+<li>The bottom of a swimming pool appears shallower than it actually is.</li>
+
+<li>Lenses focus light by refraction.</li>
+
+<li>Ocean waves bend as they approach the shore.</li>
+
+</ul>
+
+<h3>Applications of Refraction</h3>
+
+<ul>
+
+<li>Manufacture of spectacles.</li>
+
+<li>Cameras.</li>
+
+<li>Microscopes.</li>
+
+<li>Telescopes.</li>
+
+<li>Magnifying glasses.</li>
+
+</ul>
+
+<div class="tip-card">
+
+<h3>
+<i class="fas fa-book"></i>
+Remember
+</h3>
+
+<p>
+During refraction, the frequency of the wave remains unchanged. Only the speed and wavelength change.
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!--================ DIFFRACTION ================-->
+
+<section id="diffraction" class="topic">
+
+<h2>
+<i class="fas fa-wave-square"></i>
+Diffraction of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Diffraction is the bending or spreading of waves as they pass through a narrow opening or around the edges of an obstacle. It is a property exhibited by all types of waves, including sound, water, light and radio waves.
+</p>
+
+<p>
+The amount of diffraction depends on the relationship between the wavelength of the wave and the size of the obstacle or opening. Diffraction is more noticeable when the wavelength is comparable to or larger than the width of the opening.
+</p>
+
+<h3>Conditions Necessary for Diffraction</h3>
+
+<ul>
+
+<li>The opening should be narrow.</li>
+
+<li>The obstacle should be comparable in size to the wavelength.</li>
+
+<li>Waves with longer wavelengths undergo greater diffraction.</li>
+
+</ul>
+
+<h3>Examples of Diffraction</h3>
+
+<ul>
+
+<li>Hearing someone speaking from another room even when you cannot see them.</li>
+
+<li>Water waves spreading after passing through a narrow gap.</li>
+
+<li>Radio waves bending around buildings and hills.</li>
+
+<li>Light spreading slightly after passing through a very narrow slit.</li>
+
+</ul>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-lightbulb"></i>
+Important Note
+</h3>
+
+<p>
+Sound waves diffract more easily than light waves because sound has a much longer wavelength than visible light.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ INTERFERENCE ================-->
+
+<section id="interference" class="topic">
+
+<h2>
+<i class="fas fa-arrows-to-circle"></i>
+Interference of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Interference is the phenomenon that occurs when two or more waves meet while travelling through the same medium. The waves combine temporarily to produce a new wave pattern.
+</p>
+
+<h3>Types of Interference</h3>
+
+<div class="feature-grid">
+
+<div class="feature-box">
+
+<h3>Constructive Interference</h3>
+
+<p>
+Constructive interference occurs when two waves meet in phase. Their amplitudes combine to produce a wave with a larger amplitude.
+</p>
+
+<p><strong>Result:</strong> A stronger or louder wave.</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Destructive Interference</h3>
+
+<p>
+Destructive interference occurs when two waves meet out of phase. One wave cancels part or all of the other.
+</p>
+
+<p><strong>Result:</strong> A weaker wave or complete cancellation.</p>
+
+</div>
+
+</div>
+
+<h3>Applications of Interference</h3>
+
+<ul>
+
+<li>Noise-cancelling headphones.</li>
+
+<li>Holography.</li>
+
+<li>Scientific measurement of wavelengths.</li>
+
+<li>Testing the quality of optical surfaces.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!--================ POLARIZATION ================-->
+
+<section id="polarization" class="topic">
+
+<h2>
+<i class="fas fa-glasses"></i>
+Polarization
+</h2>
+
+<div class="card">
+
+<p>
+Polarization is the process of restricting the vibrations of a transverse wave to one plane only. Only transverse waves can be polarized because their vibrations occur perpendicular to the direction of propagation.
+</p>
+
+<p>
+Longitudinal waves such as sound cannot be polarized because their particles vibrate parallel to the direction of travel.
+</p>
+
+<h3>Applications of Polarization</h3>
+
+<ul>
+
+<li>Polarized sunglasses reduce glare from roads and water surfaces.</li>
+
+<li>Photography filters improve image quality.</li>
+
+<li>Liquid crystal display (LCD) screens.</li>
+
+<li>Stress analysis in engineering materials.</li>
+
+</ul>
+
+<div class="tip-card">
+
+<h3>
+<i class="fas fa-graduation-cap"></i>
+WAEC Tip
+</h3>
+
+<p>
+A common examination question is: <strong>"Which type of wave can be polarized?"</strong> The correct answer is <strong>transverse waves only.</strong>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ SOUND WAVES ================-->
+
+<section id="sound" class="topic">
+
+<h2>
+<i class="fas fa-volume-high"></i>
+Sound Waves
+</h2>
+
+<div class="card">
+
+<p>
+Sound is a form of mechanical energy produced by vibrating bodies. It travels through solids, liquids and gases as a longitudinal wave by means of compressions and rarefactions.
+</p>
+
+<h3>Characteristics of Sound</h3>
+
+<ul>
+
+<li>Sound requires a material medium for propagation.</li>
+
+<li>It cannot travel through a vacuum.</li>
+
+<li>It travels fastest in solids, slower in liquids, and slowest in gases.</li>
+
+<li>Its speed depends on the temperature and density of the medium.</li>
+
+</ul>
+
+<h3>Properties of Sound</h3>
+
+<ul>
+
+<li><strong>Pitch:</strong> Determined by frequency.</li>
+
+<li><strong>Loudness:</strong> Determined by amplitude.</li>
+
+<li><strong>Quality (Timbre):</strong> Enables us to distinguish sounds produced by different sources.</li>
+
+</ul>
+
+<h3>Uses of Sound Waves</h3>
+
+<ul>
+
+<li>Communication.</li>
+
+<li>Medical ultrasound scanning.</li>
+
+<li>SONAR for locating underwater objects.</li>
+
+<li>Industrial crack detection.</li>
+
+<li>Music and entertainment.</li>
+
+</ul>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-circle-info"></i>
+Interesting Fact
+</h3>
+
+<p>
+Astronauts cannot hear each other directly in outer space because space is a vacuum and contains no medium through which sound can travel.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ LIGHT WAVES ================-->
+
+<section id="light" class="topic">
+
+<h2>
+<i class="fas fa-sun"></i>
+Light Waves
+</h2>
+
+<div class="card">
+
+<p>
+Light is a form of electromagnetic radiation that enables us to see objects around us. Unlike sound, light does not require a material medium for propagation and can travel through a vacuum. Light travels in straight lines in a uniform medium and has a very high speed of approximately <strong>3.0 × 10<sup>8</sup> m/s</strong> in a vacuum.
+</p>
+
+<h3>Properties of Light</h3>
+
+<ul>
+
+<li>Light travels in straight lines.</li>
+
+<li>Light can travel through a vacuum.</li>
+
+<li>Light undergoes reflection.</li>
+
+<li>Light undergoes refraction.</li>
+
+<li>Light undergoes diffraction.</li>
+
+<li>Light undergoes interference.</li>
+
+<li>Light can be polarized because it is a transverse wave.</li>
+
+</ul>
+
+<h3>Sources of Light</h3>
+
+<ul>
+
+<li>The Sun (natural source).</li>
+
+<li>Stars.</li>
+
+<li>Electric bulbs.</li>
+
+<li>Flames and candles.</li>
+
+<li>Light Emitting Diodes (LEDs).</li>
+
+<li>Lasers.</li>
+
+</ul>
+
+<h3>Applications of Light</h3>
+
+<ul>
+
+<li>Photography.</li>
+
+<li>Communication through fibre optics.</li>
+
+<li>Microscopes and telescopes.</li>
+
+<li>Medical instruments.</li>
+
+<li>Solar panels.</li>
+
+<li>Traffic lights and signalling.</li>
+
+</ul>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-lightbulb"></i>
+Did You Know?
+</h3>
+
+<p>
+The light we receive from the Sun takes about <strong>8 minutes 20 seconds</strong> to reach the Earth.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ ELECTROMAGNETIC SPECTRUM ================-->
+
+<section id="spectrum" class="topic">
+
+<h2>
+<i class="fas fa-rainbow"></i>
+Electromagnetic Spectrum
+</h2>
+
+<div class="card">
+
+<p>
+The electromagnetic spectrum is the complete range of electromagnetic waves arranged according to their wavelengths or frequencies. As the wavelength decreases, the frequency and energy increase.
+</p>
+
+<table>
+
+<tr>
+
+<th>Wave</th>
+
+<th>Main Uses</th>
+
+</tr>
+
+<tr>
+
+<td>Radio Waves</td>
+
+<td>Radio and television broadcasting, communication.</td>
+
+</tr>
+
+<tr>
+
+<td>Microwaves</td>
+
+<td>Satellite communication, radar, microwave ovens.</td>
+
+</tr>
+
+<tr>
+
+<td>Infrared Rays</td>
+
+<td>Remote controls, thermal imaging, heating.</td>
+
+</tr>
+
+<tr>
+
+<td>Visible Light</td>
+
+<td>Human vision, photography, illumination.</td>
+
+</tr>
+
+<tr>
+
+<td>Ultraviolet Rays</td>
+
+<td>Sterilization, detecting forged documents, medical treatment.</td>
+
+</tr>
+
+<tr>
+
+<td>X-rays</td>
+
+<td>Medical diagnosis, airport security scanning.</td>
+
+</tr>
+
+<tr>
+
+<td>Gamma Rays</td>
+
+<td>Cancer treatment, sterilizing medical equipment.</td>
+
+</tr>
+
+</table>
+
+<h3>Order of Increasing Frequency</h3>
+
+<p>
+Radio Waves → Microwaves → Infrared → Visible Light → Ultraviolet → X-rays → Gamma Rays
+</p>
+
+<div class="tip-card">
+
+<h3>
+<i class="fas fa-graduation-cap"></i>
+WAEC Tip
+</h3>
+
+<p>
+You should be able to arrange the electromagnetic waves in order of increasing or decreasing wavelength and state one important application of each.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ ECHOES ================-->
+
+<section id="echo" class="topic">
+
+<h2>
+<i class="fas fa-volume-up"></i>
+Echoes
+</h2>
+
+<div class="card">
+
+<p>
+An echo is a reflected sound that is heard separately from the original sound. Echoes are produced when sound waves strike a hard surface and are reflected back to the listener.
+</p>
+
+<h3>Conditions Necessary for Hearing an Echo</h3>
+
+<ul>
+
+<li>The reflecting surface must be sufficiently large and hard.</li>
+
+<li>The reflected sound must reach the listener at least 0.1 second after the original sound.</li>
+
+<li>The reflecting surface should be approximately 17 metres or more away from the listener in air.</li>
+
+</ul>
+
+<h3>Applications of Echoes</h3>
+
+<ul>
+
+<li>SONAR for measuring ocean depth.</li>
+
+<li>Detecting underwater objects.</li>
+
+<li>Medical ultrasound imaging.</li>
+
+<li>Locating fish in deep water.</li>
+
+<li>Studying caves and tunnels.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!--================ RESONANCE ================-->
+
+<section id="resonance" class="topic">
+
+<h2>
+<i class="fas fa-music"></i>
+Resonance
+</h2>
+
+<div class="card">
+
+<p>
+Resonance is the phenomenon in which a body vibrates with maximum amplitude when it is forced to vibrate at its natural frequency. During resonance, energy is transferred very efficiently from the vibrating source to the object.
+</p>
+
+<h3>Examples of Resonance</h3>
+
+<ul>
+
+<li>A child swinging higher when pushed at regular intervals.</li>
+
+<li>Musical instruments producing louder sounds.</li>
+
+<li>Tuning forks vibrating together.</li>
+
+<li>Bridges vibrating under certain conditions.</li>
+
+</ul>
+
+<h3>Advantages</h3>
+
+<ul>
+
+<li>Improves sound production in musical instruments.</li>
+
+<li>Useful in radio and television tuning.</li>
+
+<li>Used in scientific instruments.</li>
+
+</ul>
+
+<h3>Disadvantages</h3>
+
+<ul>
+
+<li>Can damage buildings during earthquakes.</li>
+
+<li>May cause bridges to collapse if excessive vibrations occur.</li>
+
+<li>Can damage machines if not controlled.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!--================ STANDING WAVES ================-->
+
+<section id="standing" class="topic">
+
+<h2>
+<i class="fas fa-wave-square"></i>
+Standing Waves (Stationary Waves)
+</h2>
+
+<div class="card">
+
+<p>
+A <strong>standing wave</strong>, also known as a <strong>stationary wave</strong>, is formed when two waves of the same frequency, wavelength and amplitude travel in opposite directions along the same medium and interfere with each other.
+</p>
+
+<p>
+Unlike progressive waves, standing waves do not transfer energy from one point to another. Instead, certain points remain at rest while others vibrate with maximum amplitude.
+</p>
+
+<h3>Formation of Standing Waves</h3>
+
+<ol>
+
+<li>A wave travels along a medium.</li>
+
+<li>It is reflected at the end of the medium.</li>
+
+<li>The reflected wave travels back.</li>
+
+<li>The two waves interfere continuously.</li>
+
+<li>A stationary wave pattern is produced.</li>
+
+</ol>
+
+<h3>Important Terms</h3>
+
+<div class="feature-grid">
+
+<div class="feature-box">
+
+<h3>Node (N)</h3>
+
+<p>
+A node is a point on a standing wave where there is no vibration. The amplitude at a node is zero.
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Antinode (A)</h3>
+
+<p>
+An antinode is a point where the vibration is greatest. It has the maximum amplitude.
+</p>
+
+</div>
+
+</div>
+
+<h3>Examples of Standing Waves</h3>
+
+<ul>
+
+<li>Vibrating guitar strings.</li>
+
+<li>Piano strings.</li>
+
+<li>Violin strings.</li>
+
+<li>Air columns inside organ pipes.</li>
+
+<li>Microwave ovens.</li>
+
+</ul>
+
+<div class="note">
+
+<h3>
+<i class="fas fa-lightbulb"></i>
+Key Difference
+</h3>
+
+<p>
+A progressive wave transfers energy from one place to another, whereas a standing wave does not transfer energy along the medium.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ APPLICATIONS OF WAVES ================-->
+
+<section id="applications" class="topic">
+
+<h2>
+<i class="fas fa-gears"></i>
+Applications of Waves
+</h2>
+
+<div class="card">
+
+<p>
+Waves play an important role in science, engineering, medicine and communication. They have transformed modern technology and continue to improve our quality of life.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-box">
+
+<h3>Communication</h3>
+
+<p>
+Radio waves, microwaves and light waves are used for television broadcasting, mobile phones, Wi-Fi, satellite communication and the internet.
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Medicine</h3>
+
+<p>
+Ultrasound waves help doctors examine unborn babies, diagnose diseases and break kidney stones without surgery.
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Navigation</h3>
+
+<p>
+SONAR uses sound waves to detect underwater objects and measure ocean depth, while RADAR uses radio waves to locate aircraft and ships.
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Engineering</h3>
+
+<p>
+Ultrasonic waves are used to detect cracks in metals and inspect machine parts without damaging them.
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Entertainment</h3>
+
+<p>
+Sound waves are used in musical instruments, cinemas, public address systems and recording studios.
+</p>
+
+</div>
+
+<div class="feature-box">
+
+<h3>Scientific Research</h3>
+
+<p>
+Astronomers use electromagnetic waves from distant stars and galaxies to study the universe and understand space.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ WAEC EXAMINATION TIPS ================-->
+
+<section id="waec" class="topic">
+
+<h2>
+<i class="fas fa-user-graduate"></i>
+WAEC Examination Tips
+</h2>
+
+<div class="card">
+
+<ul>
+
+<li>Know the definitions of all important wave terms.</li>
+
+<li>Distinguish clearly between transverse and longitudinal waves.</li>
+
+<li>Differentiate reflection, refraction, diffraction and interference.</li>
+
+<li>Know the uses of electromagnetic waves.</li>
+
+<li>Understand the properties of sound and light.</li>
+
+<li>Identify nodes and antinodes in standing wave diagrams.</li>
+
+<li>Always include correct SI units in calculations.</li>
+
+<li>Study practical applications because they are frequently tested.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!--================ SUMMARY ================-->
+
+<section id="summary" class="topic">
+
+<h2>
+<i class="fas fa-file-lines"></i>
+Chapter Summary
+</h2>
+
+<div class="card">
+
+<p>
+✔ A wave transfers energy without transferring matter.</p>
+
+<p>
+✔ Waves may be mechanical or electromagnetic.</p>
+
+<p>
+✔ Transverse waves have crests and troughs, while longitudinal waves have compressions and rarefactions.</p>
+
+<p>
+✔ Reflection is the bouncing back of waves.</p>
+
+<p>
+✔ Refraction occurs when waves change direction because their speed changes.</p>
+
+<p>
+✔ Diffraction is the bending of waves around obstacles or through narrow openings.</p>
+
+<p>
+✔ Interference occurs when two or more waves overlap.</p>
+
+<p>
+✔ Standing waves contain nodes and antinodes.</p>
+
+<p>
+✔ Sound is a mechanical longitudinal wave, while light is an electromagnetic transverse wave.</p>
+
+<p>
+✔ Waves have numerous applications in communication, medicine, engineering and scientific research.</p>
+
+</div>
+
+</section>
+
+<!--================ VIDEO LESSONS ================-->
+
+<section id="videos" class="topic">
+
+<h2>
+<i class="fab fa-youtube"></i>
+Recommended YouTube Lessons
+</h2>
+
+<div class="video-grid">
+
+<a href="https://www.youtube.com/results?search_query=Khan+Academy+Waves+Physics" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Khan Academy</h3>
+<p>Complete lesson on Waves.</p>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=The+Organic+Chemistry+Tutor+Waves" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Organic Chemistry Tutor</h3>
+<p>Detailed WAEC-friendly explanations.</p>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=Cognito+Physics+Waves" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Cognito Physics</h3>
+<p>Short and easy-to-understand videos.</p>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=FuseSchool+Physics+Waves" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>FuseSchool</h3>
+<p>Animated explanations of wave concepts.</p>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=Physics+Online+Waves" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Physics Online</h3>
+<p>Advanced revision and examination preparation.</p>
+</a>
+
+</div>
+
+</section>
+
+<!--================ FOOTER ================-->
+
+<footer>
+
+<p>
+© 2026 <strong>ACADEX Physics</strong> | Waves Notes | Designed for WAEC, WASSCE & SHS Students.
+</p>
+
+</footer>
+
+<script> 
+
+//==============================
+// ACADEX - Waves Page JavaScript
+//==============================
+
+//------------------------------
+// Dark Mode
+//------------------------------
+
+const themeBtn = document.getElementById("themeBtn");
+
+if(localStorage.getItem("wavesTheme") === "dark"){
+    document.body.classList.add("dark");
+    themeBtn.innerHTML = '<i class="fas fa-sun"></i>';
+}
+
+themeBtn.addEventListener("click",()=>{
+
+    document.body.classList.toggle("dark");
+
+    if(document.body.classList.contains("dark")){
+        localStorage.setItem("wavesTheme","dark");
+        themeBtn.innerHTML='<i class="fas fa-sun"></i>';
+    }else{
+        localStorage.setItem("wavesTheme","light");
+        themeBtn.innerHTML='<i class="fas fa-moon"></i>';
+    }
+
+});
+
+//------------------------------
+// Reading Progress
+//------------------------------
+
+const progressFill=document.querySelector(".progress-fill");
+const progressText=document.getElementById("progressText");
+
+window.addEventListener("scroll",()=>{
+
+    const scrollTop=window.scrollY;
+
+    const height=document.documentElement.scrollHeight-window.innerHeight;
+
+    const progress=(scrollTop/height)*100;
+
+    progressFill.style.width=progress+"%";
+
+    progressText.textContent=Math.round(progress)+"% Completed";
+
+});
+
+//------------------------------
+// Reveal Animation
+//------------------------------
+
+const cards=document.querySelectorAll(
+".card,.feature-box,.definition,.video-card,.progress-card,.reading-card,.difficulty-card"
+);
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+},{
+threshold:.15
+});
+
+cards.forEach(card=>{
+
+card.style.opacity="0";
+card.style.transform="translateY(50px)";
+card.style.transition=".8s ease";
+
+observer.observe(card);
+
+});
+
+//------------------------------
+// Active Navigation
+//------------------------------
+
+const sections=document.querySelectorAll("section");
+const navLinks=document.querySelectorAll("nav a");
+
+window.addEventListener("scroll",()=>{
+
+let current="";
+
+sections.forEach(section=>{
+
+const top=section.offsetTop-150;
+
+if(window.scrollY>=top){
+current=section.getAttribute("id");
+}
+
+});
+
+navLinks.forEach(link=>{
+
+link.classList.remove("active");
+
+if(link.getAttribute("href")==="#"+current){
+link.classList.add("active");
+}
+
+});
+
+});
+
+//------------------------------
+// Back To Top Button
+//------------------------------
+
+const topBtn=document.createElement("button");
+
+topBtn.innerHTML='<i class="fas fa-arrow-up"></i>';
+
+topBtn.id="topBtn";
+
+document.body.appendChild(topBtn);
+
+topBtn.style.cssText=`
+position:fixed;
+bottom:25px;
+right:25px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:linear-gradient(135deg,#2563eb,#00b4d8);
+color:#fff;
+font-size:20px;
+cursor:pointer;
+display:none;
+box-shadow:0 10px 20px rgba(0,0,0,.25);
+transition:.3s;
+z-index:999;
+`;
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>500){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+});
+
+topBtn.addEventListener("click",()=>{
+
+window.scrollTo({
+
+top:0,
+behavior:"smooth"
+
+});
+
+});
+
+//------------------------------
+// Smooth Hover Effect
+//------------------------------
+
+document.querySelectorAll(".feature-box").forEach(box=>{
+
+box.addEventListener("mousemove",(e)=>{
+
+const rect=box.getBoundingClientRect();
+
+const x=e.clientX-rect.left;
+
+const y=e.clientY-rect.top;
+
+box.style.background=
+`radial-gradient(circle at ${x}px ${y}px,#dbeafe,#ffffff)`;
+
+});
+
+box.addEventListener("mouseleave",()=>{
+
+box.style.background="";
+
+});
+
+});
+
+//------------------------------
+// Hero Fade Effect
+//------------------------------
+
+const hero=document.querySelector(".hero");
+
+window.addEventListener("scroll",()=>{
+
+let value=window.scrollY;
+
+hero.style.opacity=1-value/700;
+
+});
+
+//------------------------------
+// Welcome Message
+//------------------------------
+
+window.addEventListener("load",()=>{
+
+setTimeout(()=>{
+
+alert("📘 Welcome to ACADEX Physics - Waves.\n\nStudy carefully and scroll through the notes to track your learning progress.");
+
+},700);
+
+});
+
+//------------------------------
+// Console Signature
+//------------------------------
+
+console.log("%cACADEX Physics - Waves",
+"color:#2563eb;font-size:22px;font-weight:bold;");
+
+console.log("Designed for SHS & WAEC Students.");
+</script>
+
+</body>
+</html>
+

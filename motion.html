@@ -1,0 +1,4056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Motion | ACADEX Physics</title>
+
+<link rel="stylesheet" href="motion.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+
+/*====================
+VIDEO LESSONS
+=====================*/
+
+.video-list{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:25px;
+}
+
+.video-link{
+display:flex;
+align-items:center;
+gap:12px;
+padding:15px 18px;
+background:#0f2a42;
+border-left:5px solid #ff0000;
+border-radius:10px;
+text-decoration:none;
+color:#fff;
+font-weight:600;
+transition:.3s;
+}
+
+.video-link:hover{
+background:#1565c0;
+transform:translateX(8px);
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+  /*====================================
+ACADEX PHYSICS
+Motion.css
+Part 1
+=====================================*/
+
+/*====================
+GOOGLE FONT
+=====================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*====================
+ROOT VARIABLES
+=====================*/
+
+:root{
+
+--primary:#1976d2;
+--secondary:#42a5f5;
+--accent:#00e5ff;
+
+--bg:#07131f;
+--bg2:#0d2238;
+--card:#10263b;
+
+--text:#f5f5f5;
+--text2:#cfd8dc;
+
+--success:#2e7d32;
+--warning:#f9a825;
+--danger:#d32f2f;
+
+--shadow:0 10px 25px rgba(0,0,0,.35);
+
+--radius:18px;
+
+}
+
+/*====================
+RESET
+=====================*/
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:var(--bg);
+
+color:var(--text);
+
+line-height:1.8;
+
+overflow-x:hidden;
+
+}
+
+/*====================
+SCROLLBAR
+=====================*/
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#08111b;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:var(--primary);
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:var(--secondary);
+
+}
+
+/*====================
+LOADER
+=====================*/
+
+#loader{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:#07131f;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+transition:.6s;
+
+}
+
+.spinner{
+
+width:70px;
+height:70px;
+
+border:7px solid rgba(255,255,255,.2);
+
+border-top:7px solid var(--accent);
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+margin-bottom:20px;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+#loader h2{
+
+font-size:2rem;
+
+color:white;
+
+letter-spacing:3px;
+
+}
+
+#loader p{
+
+margin-top:10px;
+
+color:#ddd;
+
+}
+
+/*====================
+HEADER
+=====================*/
+
+header{
+
+background:
+
+linear-gradient(rgba(0,0,0,.55),
+
+rgba(0,0,0,.55)),
+
+linear-gradient(135deg,
+
+#0d47a1,
+
+#1565c0,
+
+#42a5f5);
+
+min-height:85vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:30px;
+
+}
+
+.hero{
+
+max-width:900px;
+
+animation:fadeUp 1s ease;
+
+}
+
+.hero h1{
+
+font-size:4rem;
+
+margin-bottom:20px;
+
+font-weight:800;
+
+}
+
+.hero p{
+
+font-size:1.2rem;
+
+color:#eeeeee;
+
+margin-bottom:35px;
+
+}
+
+/*====================
+BUTTON
+=====================*/
+
+.hero-btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:var(--accent);
+
+color:#000;
+
+font-weight:700;
+
+text-decoration:none;
+
+border-radius:50px;
+
+transition:.35s;
+
+}
+
+.hero-btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 12px 30px rgba(0,229,255,.45);
+
+}
+
+/*====================
+NAVIGATION
+=====================*/
+
+#navbar{
+
+position:sticky;
+
+top:0;
+
+background:#08111b;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 7%;
+
+z-index:999;
+
+box-shadow:var(--shadow);
+
+}
+
+.logo{
+
+font-size:1.6rem;
+
+font-weight:800;
+
+color:var(--accent);
+
+letter-spacing:2px;
+
+}
+
+#navbar ul{
+
+display:flex;
+
+gap:18px;
+
+list-style:none;
+
+flex-wrap:wrap;
+
+}
+
+#navbar a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:600;
+
+transition:.3s;
+
+padding:8px 12px;
+
+border-radius:8px;
+
+}
+
+#navbar a:hover{
+
+background:rgba(255,255,255,.08);
+
+color:var(--accent);
+
+}
+
+/*====================
+CONTAINER
+=====================*/
+
+.container{
+
+width:92%;
+
+max-width:1200px;
+
+margin:auto;
+
+padding:60px 0;
+
+}
+
+/*====================
+CARD
+=====================*/
+
+.card{
+
+background:var(--card);
+
+padding:35px;
+
+margin-bottom:35px;
+
+border-radius:var(--radius);
+
+box-shadow:var(--shadow);
+
+border-left:5px solid var(--primary);
+
+transition:.35s;
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+.card.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.card:hover{
+
+transform:translateY(-6px);
+
+}
+
+.card h2{
+
+font-size:2rem;
+
+color:#6ec6ff;
+
+margin-bottom:18px;
+
+}
+
+.card h2 i{
+
+margin-right:10px;
+
+color:var(--accent);
+
+}
+
+.card h3{
+
+margin-top:25px;
+
+margin-bottom:12px;
+
+color:#81d4fa;
+
+}
+
+.card h4{
+
+margin-top:18px;
+
+color:#90caf9;
+
+}
+
+.card p{
+
+margin:12px 0;
+
+color:var(--text2);
+
+}
+
+.card ul{
+
+padding-left:25px;
+
+margin-top:12px;
+
+}
+
+.card li{
+
+margin-bottom:10px;
+
+}
+
+/*====================================
+ACADEX PHYSICS
+Motion.css
+Part 2
+=====================================*/
+
+/*====================
+FORMULA BOXES
+=====================*/
+
+.formula{
+background:linear-gradient(135deg,#1b5e20,#2e7d32);
+padding:18px 22px;
+margin:20px 0;
+border-left:6px solid #66bb6a;
+border-radius:12px;
+font-weight:600;
+color:#fff;
+overflow-x:auto;
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+/*====================
+NOTE BOX
+=====================*/
+
+.note{
+background:#0d47a1;
+padding:18px 20px;
+margin:20px 0;
+border-left:6px solid #00e5ff;
+border-radius:12px;
+color:#fff;
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+/*====================
+TIP BOX
+=====================*/
+
+.tip{
+background:#f9a825;
+color:#222;
+padding:18px 20px;
+margin:20px 0;
+border-left:6px solid #fff176;
+border-radius:12px;
+font-weight:500;
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.tip i{
+margin-right:10px;
+}
+
+/*====================
+TABLES
+=====================*/
+
+table{
+width:100%;
+border-collapse:collapse;
+margin:25px 0;
+overflow:hidden;
+border-radius:12px;
+}
+
+table th{
+background:#1565c0;
+color:#fff;
+padding:14px;
+text-align:left;
+}
+
+table td{
+padding:14px;
+border:1px solid rgba(255,255,255,.12);
+background:#0f2a42;
+color:#e8e8e8;
+}
+
+table tr:nth-child(even) td{
+background:#12314d;
+}
+
+table tr:hover td{
+background:#1b3d5d;
+}
+
+/*====================
+HORIZONTAL RULE
+=====================*/
+
+hr{
+border:none;
+height:1px;
+background:rgba(255,255,255,.15);
+margin:30px 0;
+}
+
+/*====================
+BACK BUTTON
+=====================*/
+
+.back-btn{
+text-align:center;
+margin:50px 0;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#00acc1;
+color:#fff;
+text-decoration:none;
+font-weight:600;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#00838f;
+transform:translateY(-4px);
+box-shadow:0 10px 25px rgba(0,172,193,.35);
+}
+
+/*====================
+TOP BUTTON
+=====================*/
+
+#topBtn{
+position:fixed;
+right:25px;
+bottom:25px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#00e5ff;
+color:#000;
+font-size:20px;
+cursor:pointer;
+display:none;
+box-shadow:0 10px 25px rgba(0,229,255,.4);
+transition:.3s;
+z-index:999;
+}
+
+#topBtn:hover{
+transform:translateY(-5px);
+}
+
+/*====================
+FOOTER
+=====================*/
+
+footer{
+margin-top:60px;
+background:#08111b;
+padding:40px 20px;
+text-align:center;
+border-top:3px solid #1565c0;
+}
+
+.footer-content h3{
+color:#4fc3f7;
+margin-bottom:12px;
+font-size:1.6rem;
+}
+
+.footer-content p{
+margin:8px 0;
+color:#cfd8dc;
+}
+
+/*====================
+LINKS
+=====================*/
+
+a{
+transition:.3s;
+}
+
+a:hover{
+opacity:.95;
+}
+
+/*====================
+IMAGES
+=====================*/
+
+img{
+max-width:100%;
+display:block;
+border-radius:12px;
+}
+
+/*====================
+ANIMATIONS
+=====================*/
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+.fade-in{
+animation:fadeIn .8s ease;
+}
+
+/*====================
+RESPONSIVE
+=====================*/
+
+@media(max-width:992px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+font-size:1.05rem;
+}
+
+#navbar{
+flex-direction:column;
+gap:15px;
+padding:18px;
+}
+
+#navbar ul{
+justify-content:center;
+}
+
+.card{
+padding:28px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+padding:20px;
+}
+
+.hero h1{
+font-size:2.4rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+.card h2{
+font-size:1.6rem;
+}
+
+table{
+display:block;
+overflow-x:auto;
+white-space:nowrap;
+}
+
+.formula,
+.note,
+.tip{
+font-size:.95rem;
+}
+
+.btn{
+width:100%;
+text-align:center;
+}
+
+}
+
+@media(max-width:480px){
+
+.container{
+width:95%;
+}
+
+.card{
+padding:20px;
+}
+
+.hero h1{
+font-size:2rem;
+}
+
+.hero-btn{
+padding:12px 24px;
+}
+
+.logo{
+font-size:1.3rem;
+}
+
+#navbar ul{
+gap:8px;
+}
+
+#navbar a{
+font-size:.9rem;
+padding:6px 8px;
+}
+
+}
+
+/*====================
+PRINT STYLE
+=====================*/
+
+@media print{
+
+body{
+background:#fff;
+color:#000;
+}
+
+header,
+nav,
+#loader,
+#topBtn,
+footer,
+.hero-btn{
+display:none;
+}
+
+.card{
+box-shadow:none;
+border:1px solid #999;
+background:#fff;
+color:#000;
+page-break-inside:avoid;
+}
+
+.card p,
+.card li,
+.card td{
+color:#000;
+}
+
+.note,
+.tip,
+.formula{
+background:#f5f5f5;
+color:#000;
+border-left:4px solid #000;
+}
+
+}
+
+
+  
+</style>
+</head>
+
+<body>
+
+<!--========================
+LOADING SCREEN
+=========================-->
+
+<div id="loader">
+
+<div class="spinner"></div>
+
+<h2>ACADEX</h2>
+
+<p>Loading Motion Notes...</p>
+
+</div>
+
+<!--========================
+HEADER
+=========================-->
+
+<header>
+
+<div class="hero">
+
+<h1>Motion</h1>
+
+<p>
+
+Comprehensive SHS Physics Notes compiled for WAEC, WASSCE and General Physics.
+
+</p>
+
+<a href="#intro" class="hero-btn">
+
+Start Learning
+
+<i class="fa-solid fa-arrow-down"></i>
+
+</a>
+
+</div>
+
+</header>
+
+<!--========================
+NAVIGATION
+=========================-->
+
+<nav id="navbar">
+
+<div class="logo">
+
+ACADEX
+
+</div>
+
+<ul>
+
+<li><a href="#intro">Introduction</a></li>
+
+<li><a href="#reference">Reference Frame</a></li>
+
+<li><a href="#scalar">Scalars & Vectors</a></li>
+
+<li><a href="#distance">Distance</a></li>
+
+<li><a href="#speed">Speed</a></li>
+
+<li><a href="#velocity">Velocity</a></li>
+
+<li><a href="#acceleration">Acceleration</a></li>
+
+<li><a href="#types">Types of Motion</a></li>
+
+<li><a href="#summary">Summary</a></li>
+
+</ul>
+
+</nav>
+
+<main class="container">
+
+<!--========================
+INTRODUCTION
+=========================-->
+
+<section class="card" id="intro">
+
+<h2>
+
+<i class="fa-solid fa-person-running"></i>
+
+Introduction to Motion
+
+</h2>
+
+<p>
+
+Motion is one of the most fundamental concepts in Physics. Every activity in nature involves motion. From the rotation of the Earth on its axis to the movement of electrons around atomic nuclei, motion occurs everywhere.
+
+</p>
+
+<p>
+
+In Physics, motion is defined as the continuous change in the position of an object with respect to time relative to a chosen reference point or observer.
+
+</p>
+
+<p>
+
+Without motion, transportation, communication, manufacturing, sports and even life itself would be impossible.
+
+</p>
+
+<div class="note">
+
+<b>Important WAEC Definition</b>
+
+Motion is the change in the position of an object with time relative to a reference point.
+
+</div>
+
+<h3>Characteristics of Motion</h3>
+
+<ul>
+
+<li>Motion always involves change in position.</li>
+
+<li>Motion occurs with respect to time.</li>
+
+<li>A reference point is required before deciding whether an object is moving or stationary.</li>
+
+<li>Motion may occur in one, two or three dimensions.</li>
+
+<li>Different observers may describe the same motion differently.</li>
+
+</ul>
+
+<h3>Examples of Motion</h3>
+
+<ul>
+
+<li>A moving vehicle.</li>
+
+<li>A football kicked across a field.</li>
+
+<li>The Earth's revolution around the Sun.</li>
+
+<li>The rotation of an electric fan.</li>
+
+<li>A flying bird.</li>
+
+<li>A swimmer crossing a river.</li>
+
+<li>The movement of blood through blood vessels.</li>
+
+<li>The oscillation of a pendulum.</li>
+
+</ul>
+
+<div class="tip">
+
+<i class="fa-solid fa-lightbulb"></i>
+
+Nearly every Mechanics topic in WAEC begins with understanding motion.
+
+</div>
+
+</section>
+
+<!--========================
+FRAME OF REFERENCE
+=========================-->
+
+<section class="card" id="reference">
+
+<h2>
+
+<i class="fa-solid fa-crosshairs"></i>
+
+Frame of Reference
+
+</h2>
+
+<p>
+
+A frame of reference (or reference frame) is a point or object from which the position or motion of another object is observed and measured.
+
+</p>
+
+<p>
+
+Whether an object is considered to be moving or stationary depends entirely on the observer's frame of reference.
+
+</p>
+
+<div class="note">
+
+A passenger sitting inside a moving bus appears stationary to another passenger inside the same bus but appears to be moving to someone standing by the roadside.
+
+</div>
+
+<h3>Importance of a Reference Frame</h3>
+
+<ul>
+
+<li>Determines whether an object is moving.</li>
+
+<li>Helps measure displacement and velocity.</li>
+
+<li>Used in solving relative motion problems.</li>
+
+<li>Essential in navigation and transportation.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<table>
+
+<tr>
+
+<th>Observer</th>
+
+<th>Observation</th>
+
+</tr>
+
+<tr>
+
+<td>Passenger inside bus</td>
+
+<td>Other passengers appear at rest.</td>
+
+</tr>
+
+<tr>
+
+<td>Person by roadside</td>
+
+<td>The bus appears to be moving.</td>
+
+</tr>
+
+<tr>
+
+<td>Astronaut in orbit</td>
+
+<td>The Earth appears to rotate beneath.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!--========================
+SCALAR AND VECTOR
+=========================-->
+
+<section class="card" id="scalar">
+
+<h2>
+
+<i class="fa-solid fa-compass"></i>
+
+Scalar and Vector Quantities
+
+</h2>
+
+<p>
+
+Physical quantities are grouped into two broad classes according to whether direction is important.
+
+</p>
+
+<h3>Scalar Quantities</h3>
+
+<p>
+
+A scalar quantity possesses magnitude only. It has no direction.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Distance</li>
+
+<li>Mass</li>
+
+<li>Temperature</li>
+
+<li>Energy</li>
+
+<li>Power</li>
+
+<li>Speed</li>
+
+<li>Time</li>
+
+<li>Volume</li>
+
+</ul>
+
+<h3>Vector Quantities</h3>
+
+<p>
+
+A vector quantity possesses both magnitude and direction.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Displacement</li>
+
+<li>Velocity</li>
+
+<li>Acceleration</li>
+
+<li>Force</li>
+
+<li>Momentum</li>
+
+<li>Weight</li>
+
+</ul>
+
+<table>
+
+<tr>
+
+<th>Scalar</th>
+
+<th>Vector</th>
+
+</tr>
+
+<tr>
+
+<td>Magnitude only</td>
+
+<td>Magnitude and direction</td>
+
+</tr>
+
+<tr>
+
+<td>Added arithmetically</td>
+
+<td>Added using vector laws</td>
+
+</tr>
+
+<tr>
+
+<td>No direction</td>
+
+<td>Direction is essential</td>
+
+</tr>
+
+</table>
+
+<div class="tip">
+
+A common WAEC objective question asks students to identify which quantities are scalars and which are vectors.
+
+</div>
+
+</section>
+
+<!--==================================
+DISTANCE AND DISPLACEMENT
+===================================-->
+
+<section class="card" id="distance">
+
+<h2>
+<i class="fa-solid fa-road"></i>
+Distance and Displacement
+</h2>
+
+<p>
+
+Distance and displacement are two fundamental quantities used to describe the motion of an object. Although they are both measured in metres (m), they have different meanings and properties.
+
+</p>
+
+<h3>Distance</h3>
+
+<p>
+
+Distance is the total length of the actual path travelled by an object irrespective of direction.
+
+</p>
+
+<div class="formula">
+
+Distance = Total path covered
+
+</div>
+
+<h3>Characteristics of Distance</h3>
+
+<ul>
+
+<li>It is a scalar quantity.</li>
+
+<li>It has magnitude only.</li>
+
+<li>It is always positive.</li>
+
+<li>Its SI unit is metre (m).</li>
+
+<li>It depends on the path followed.</li>
+
+</ul>
+
+<div class="note">
+
+Example:
+
+If a student walks 300 m to school and later walks another 200 m to a shop, the total distance travelled is:
+
+<br><br>
+
+300 + 200 = <b>500 m</b>
+
+</div>
+
+<hr>
+
+<h3>Displacement</h3>
+
+<p>
+
+Displacement is the shortest straight-line distance between the initial and final positions of an object in a specified direction.
+
+</p>
+
+<div class="formula">
+
+Displacement = Final Position − Initial Position
+
+</div>
+
+<h3>Characteristics of Displacement</h3>
+
+<ul>
+
+<li>It is a vector quantity.</li>
+
+<li>It has both magnitude and direction.</li>
+
+<li>Its SI unit is metre (m).</li>
+
+<li>It may be positive, negative or zero depending on direction.</li>
+
+<li>Its magnitude can never exceed the distance travelled.</li>
+
+</ul>
+
+<div class="note">
+
+If a runner completes one full lap of a circular track and returns to the starting point:
+
+<br><br>
+
+Distance = Circumference of the track
+
+<br>
+
+Displacement = 0 m
+
+</div>
+
+<h3>Distance versus Displacement</h3>
+
+<table>
+
+<tr>
+
+<th>Distance</th>
+
+<th>Displacement</th>
+
+</tr>
+
+<tr>
+
+<td>Total path covered.</td>
+
+<td>Shortest distance between two points.</td>
+
+</tr>
+
+<tr>
+
+<td>Scalar quantity.</td>
+
+<td>Vector quantity.</td>
+
+</tr>
+
+<tr>
+
+<td>No direction.</td>
+
+<td>Has direction.</td>
+
+</tr>
+
+<tr>
+
+<td>Depends on path taken.</td>
+
+<td>Independent of path taken.</td>
+
+</tr>
+
+<tr>
+
+<td>Cannot be negative.</td>
+
+<td>May be positive, negative or zero.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!--==================================
+SPEED
+===================================-->
+
+<section class="card" id="speed">
+
+<h2>
+
+<i class="fa-solid fa-gauge-high"></i>
+
+Speed
+
+</h2>
+
+<p>
+
+Speed is the rate at which distance is covered. It indicates how fast an object moves from one point to another.
+
+</p>
+
+<div class="formula">
+
+Speed = Distance ÷ Time
+
+<br><br>
+
+v = d/t
+
+</div>
+
+<p>
+
+SI Unit = metre per second (m/s)
+
+</p>
+
+<p>
+
+Other common units include:
+
+</p>
+
+<ul>
+
+<li>km/h</li>
+
+<li>cm/s</li>
+
+<li>m/min</li>
+
+</ul>
+
+<h3>Types of Speed</h3>
+
+<h4>1. Uniform Speed</h4>
+
+<p>
+
+An object is said to move with uniform speed if it covers equal distances in equal intervals of time.
+
+</p>
+
+<div class="note">
+
+Example:
+
+A vehicle travelling 20 metres every second is moving with uniform speed.
+
+</div>
+
+<h4>2. Non-uniform Speed</h4>
+
+<p>
+
+An object has non-uniform speed if it covers unequal distances in equal intervals of time.
+
+</p>
+
+<div class="note">
+
+Most vehicles on highways move with non-uniform speed because they frequently accelerate and decelerate.
+
+</div>
+
+<h4>3. Average Speed</h4>
+
+<p>
+
+Average speed is obtained by dividing the total distance travelled by the total time taken.
+
+</p>
+
+<div class="formula">
+
+Average Speed
+
+=
+
+Total Distance
+
+÷
+
+Total Time
+
+</div>
+
+<h3>Example</h3>
+
+<p>
+
+A car covers 600 m in 30 seconds.
+
+</p>
+
+<div class="formula">
+
+Speed = 600 ÷ 30
+
+<br><br>
+
+Speed = 20 m/s
+
+</div>
+
+</section>
+
+<!--==================================
+INSTANTANEOUS SPEED
+===================================-->
+
+<section class="card">
+
+<h2>
+
+Instantaneous Speed
+
+</h2>
+
+<p>
+
+Instantaneous speed is the speed of an object at a particular instant of time.
+
+</p>
+
+<p>
+
+The reading on a vehicle's speedometer gives its instantaneous speed.
+
+</p>
+
+<div class="note">
+
+Unlike average speed, instantaneous speed may change every second.
+
+</div>
+
+</section>
+
+<!--==================================
+VELOCITY
+===================================-->
+
+<section class="card" id="velocity">
+
+<h2>
+
+<i class="fa-solid fa-location-arrow"></i>
+
+Velocity
+
+</h2>
+
+<p>
+
+Velocity is the rate of change of displacement with respect to time.
+
+</p>
+
+<div class="formula">
+
+Velocity = Displacement ÷ Time
+
+<br><br>
+
+v = s/t
+
+</div>
+
+<p>
+
+Velocity specifies both the magnitude and the direction of motion.
+
+</p>
+
+<h3>Characteristics of Velocity</h3>
+
+<ul>
+
+<li>It is a vector quantity.</li>
+
+<li>It has magnitude and direction.</li>
+
+<li>SI unit is m/s.</li>
+
+<li>It may be positive, negative or zero.</li>
+
+</ul>
+
+<div class="note">
+
+20 m/s North is a velocity.
+
+20 m/s alone represents speed.
+
+</div>
+
+<h3>Average Velocity</h3>
+
+<p>
+
+Average velocity is the total displacement divided by the total time taken.
+
+</p>
+
+<div class="formula">
+
+Average Velocity
+
+=
+
+Total Displacement
+
+÷
+
+Total Time
+
+</div>
+
+<h3>Uniform Velocity</h3>
+
+<p>
+
+Uniform velocity occurs when an object moves with constant speed in a constant direction.
+
+</p>
+
+<div class="note">
+
+If either the speed or the direction changes, the velocity also changes.
+
+</div>
+
+</section>
+
+<!--==================================
+RELATIVE VELOCITY
+===================================-->
+
+<section class="card">
+
+<h2>
+
+Relative Velocity
+
+</h2>
+
+<p>
+
+Relative velocity is the velocity of one moving object with respect to another moving object.
+
+</p>
+
+<h3>Objects Moving in the Same Direction</h3>
+
+<div class="formula">
+
+Relative Velocity
+
+=
+
+Difference of their velocities
+
+</div>
+
+<h3>Objects Moving in Opposite Directions</h3>
+
+<div class="formula">
+
+Relative Velocity
+
+=
+
+Sum of their velocities
+
+</div>
+
+<h3>Example</h3>
+
+<p>
+
+A car travels eastward at 80 km/h while another car travels eastward at 60 km/h.
+
+</p>
+
+<div class="formula">
+
+Relative Velocity
+
+=
+
+80 − 60
+
+=
+
+20 km/h
+
+</div>
+
+<p>
+
+If they move towards each other,
+
+</p>
+
+<div class="formula">
+
+Relative Velocity
+
+=
+
+80 + 60
+
+=
+
+140 km/h
+
+</div>
+
+<div class="tip">
+
+Relative velocity is widely used in navigation, aviation, marine transport and radar systems.
+
+</div>
+
+</section>
+<!--==================================
+ACCELERATION
+===================================-->
+
+<section class="card" id="acceleration">
+
+<h2>
+<i class="fa-solid fa-forward"></i>
+Acceleration
+</h2>
+
+<p>
+
+Acceleration is the rate of change of velocity with respect to time. An object is said to accelerate whenever its velocity increases or decreases with time.
+
+</p>
+
+<div class="formula">
+
+Acceleration = Change in Velocity ÷ Time
+
+<br><br>
+
+a = (v − u) / t
+
+</div>
+
+<p><strong>Where:</strong></p>
+
+<ul>
+
+<li><b>u</b> = Initial velocity (m/s)</li>
+
+<li><b>v</b> = Final velocity (m/s)</li>
+
+<li><b>t</b> = Time taken (s)</li>
+
+<li><b>a</b> = Acceleration (m/s²)</li>
+
+</ul>
+
+<div class="note">
+
+The SI unit of acceleration is <b>metre per second squared (m/s²)</b>.
+
+</div>
+
+<h3>Meaning of Acceleration</h3>
+
+<ul>
+
+<li>An increase in velocity with time.</li>
+
+<li>A decrease in velocity with time (deceleration).</li>
+
+<li>A change in the direction of motion also produces acceleration.</li>
+
+</ul>
+
+</section>
+
+<!--==================================
+DECELERATION
+===================================-->
+
+<section class="card">
+
+<h2>
+Deceleration (Retardation)
+</h2>
+
+<p>
+
+Deceleration is a negative acceleration. It occurs when the velocity of an object decreases with time.
+
+</p>
+
+<div class="formula">
+
+Deceleration = Negative Acceleration
+
+</div>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A car slowing down before a traffic light.</li>
+
+<li>A football rolling to a stop.</li>
+
+<li>A bicycle braking.</li>
+
+<li>An aircraft landing on a runway.</li>
+
+</ul>
+
+<div class="note">
+
+In WAEC questions, deceleration is simply treated as acceleration with a negative sign.
+
+</div>
+
+</section>
+
+<!--==================================
+TYPES OF ACCELERATION
+===================================-->
+
+<section class="card">
+
+<h2>
+Types of Acceleration
+</h2>
+
+<table>
+
+<tr>
+
+<th>Type</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>Uniform Acceleration</td>
+
+<td>Velocity changes by equal amounts in equal intervals of time.</td>
+
+</tr>
+
+<tr>
+
+<td>Non-uniform Acceleration</td>
+
+<td>Velocity changes by unequal amounts in equal intervals of time.</td>
+
+</tr>
+
+<tr>
+
+<td>Positive Acceleration</td>
+
+<td>Velocity increases with time.</td>
+
+</tr>
+
+<tr>
+
+<td>Negative Acceleration</td>
+
+<td>Velocity decreases with time.</td>
+
+</tr>
+
+<tr>
+
+<td>Zero Acceleration</td>
+
+<td>Velocity remains constant.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!--==================================
+WORKED EXAMPLES
+===================================-->
+
+<section class="card">
+
+<h2>
+Worked Examples on Acceleration
+</h2>
+
+<h3>Example 1</h3>
+
+<p>
+
+A car increases its velocity from 10 m/s to 34 m/s in 6 seconds. Find its acceleration.
+
+</p>
+
+<div class="formula">
+
+a = (v − u) / t
+
+<br><br>
+
+= (34 − 10) / 6
+
+<br><br>
+
+= 24 / 6
+
+<br><br>
+
+= 4 m/s²
+
+</div>
+
+<h3>Example 2</h3>
+
+<p>
+
+A bus slows down from 25 m/s to 5 m/s in 10 seconds.
+
+</p>
+
+<div class="formula">
+
+a = (5 − 25) / 10
+
+<br><br>
+
+= −20 / 10
+
+<br><br>
+
+= −2 m/s²
+
+</div>
+
+<div class="note">
+
+The negative sign indicates deceleration.
+
+</div>
+
+</section>
+
+<!--==================================
+EQUATIONS OF MOTION
+===================================-->
+
+<section class="card">
+
+<h2>
+<i class="fa-solid fa-square-root-variable"></i>
+
+Equations of Motion (SUVAT Equations)
+
+</h2>
+
+<p>
+
+These equations are used when an object moves with <strong>uniform (constant) acceleration</strong>.
+
+</p>
+
+<div class="formula">
+
+1. v = u + at
+
+</div>
+
+<div class="formula">
+
+2. s = ut + ½at²
+
+</div>
+
+<div class="formula">
+
+3. v² = u² + 2as
+
+</div>
+
+<div class="formula">
+
+4. s = (u + v)t / 2
+
+</div>
+
+<h3>Meaning of Symbols</h3>
+
+<table>
+
+<tr>
+
+<th>Symbol</th>
+
+<th>Meaning</th>
+
+</tr>
+
+<tr>
+
+<td>u</td>
+
+<td>Initial velocity</td>
+
+</tr>
+
+<tr>
+
+<td>v</td>
+
+<td>Final velocity</td>
+
+</tr>
+
+<tr>
+
+<td>a</td>
+
+<td>Acceleration</td>
+
+</tr>
+
+<tr>
+
+<td>s</td>
+
+<td>Displacement</td>
+
+</tr>
+
+<tr>
+
+<td>t</td>
+
+<td>Time</td>
+
+</tr>
+
+</table>
+
+<div class="tip">
+
+Always identify the known quantities first before selecting the correct equation.
+
+</div>
+
+</section>
+
+<!--==================================
+SUVAT EXAMPLES
+===================================-->
+
+<section class="card">
+
+<h2>
+Examples on Equations of Motion
+</h2>
+
+<h3>Example 1</h3>
+
+<p>
+
+A body starts from rest and accelerates uniformly at 3 m/s² for 8 seconds. Find its final velocity.
+
+</p>
+
+<div class="formula">
+
+v = u + at
+
+<br><br>
+
+v = 0 + (3 × 8)
+
+<br><br>
+
+v = 24 m/s
+
+</div>
+
+<h3>Example 2</h3>
+
+<p>
+
+A car starts from rest and accelerates at 4 m/s² for 6 seconds. Calculate the displacement.
+
+</p>
+
+<div class="formula">
+
+s = ut + ½at²
+
+<br><br>
+
+s = (0 × 6) + ½(4)(6²)
+
+<br><br>
+
+s = 72 m
+
+</div>
+
+<h3>Example 3</h3>
+
+<p>
+
+A body moves with an initial velocity of 12 m/s and accelerates uniformly at 5 m/s² for 4 seconds.
+
+</p>
+
+<div class="formula">
+
+v = 12 + (5 × 4)
+
+<br><br>
+
+v = 32 m/s
+
+</div>
+
+</section>
+
+<!--==================================
+MOTION UNDER GRAVITY
+===================================-->
+
+<section class="card">
+
+<h2>
+<i class="fa-solid fa-earth-africa"></i>
+
+Motion Under Gravity
+
+</h2>
+
+<p>
+
+Motion under gravity refers to the motion of objects influenced only by the Earth's gravitational pull.
+
+</p>
+
+<p>
+
+Every object released near the Earth's surface experiences a constant downward acceleration called the acceleration due to gravity.
+
+</p>
+
+<div class="formula">
+
+g = 9.8 m/s²
+
+<br><br>
+
+(Approximately 10 m/s² in many WAEC calculations.)
+
+</div>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Acceleration is always directed vertically downward.</li>
+
+<li>All freely falling bodies have the same acceleration regardless of their masses (ignoring air resistance).</li>
+
+<li>Gravity acts continuously throughout the motion.</li>
+
+<li>The object's weight provides the force causing the acceleration.</li>
+
+</ul>
+
+<div class="note">
+
+The value of <strong>g</strong> changes slightly from place to place on Earth but is usually taken as <strong>9.8 m/s²</strong>.
+
+</div>
+
+</section>
+
+<!--==================================
+FREE FALL
+===================================-->
+
+<section class="card">
+
+<h2>
+Free Fall
+</h2>
+
+<p>
+
+Free fall is the motion of a body when gravity is the only force acting on it. Air resistance is assumed to be negligible.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A stone dropped from a building.</li>
+
+<li>A ripe mango falling from a tree.</li>
+
+<li>A coin dropped in a vacuum.</li>
+
+<li>A skydiver before opening the parachute (approximately).</li>
+
+</ul>
+
+<div class="formula">
+
+For free fall:
+
+<br><br>
+
+v = u + gt
+
+<br><br>
+
+s = ut + ½gt²
+
+<br><br>
+
+v² = u² + 2gs
+
+</div>
+
+<div class="tip">
+
+In free-fall calculations, simply replace <strong>a</strong> with <strong>g</strong> in the equations of motion.
+
+</div>
+
+</section>
+<!--==================================
+VERTICAL MOTION
+===================================-->
+
+<section class="card" id="vertical">
+
+<h2>
+<i class="fa-solid fa-arrow-up-long"></i>
+Vertical Motion
+</h2>
+
+<p>
+
+Vertical motion is the motion of an object moving straight upward or downward under the influence of gravity. During vertical motion, the acceleration due to gravity (<strong>g</strong>) always acts downward regardless of whether the object is moving upward or downward.
+
+</p>
+
+<h3>Object Thrown Vertically Upward</h3>
+
+<ul>
+
+<li>Its velocity decreases uniformly as it rises.</li>
+
+<li>Acceleration remains equal to <strong>g</strong> acting downward.</li>
+
+<li>At the highest point, the velocity becomes zero momentarily.</li>
+
+<li>The object then falls back towards the Earth.</li>
+
+</ul>
+
+<div class="formula">
+
+At the highest point:
+
+<br><br>
+
+v = 0 m/s
+
+</div>
+
+<h3>Object Falling Vertically Downward</h3>
+
+<ul>
+
+<li>Its velocity increases uniformly.</li>
+
+<li>The acceleration remains equal to <strong>g</strong>.</li>
+
+<li>The object gains speed until it reaches the ground (if air resistance is ignored).</li>
+
+</ul>
+
+<div class="note">
+
+An object thrown upward and returning to its starting point has the same speed when it returns, but its direction is opposite.
+
+</div>
+
+</section>
+
+<!--==================================
+TERMINAL VELOCITY
+===================================-->
+
+<section class="card">
+
+<h2>
+Terminal Velocity
+</h2>
+
+<p>
+
+Terminal velocity is the maximum constant velocity attained by a falling object when the upward air resistance becomes equal to its weight.
+
+</p>
+
+<p>
+
+At terminal velocity:
+
+</p>
+
+<ul>
+
+<li>The resultant force acting on the object becomes zero.</li>
+
+<li>The acceleration becomes zero.</li>
+
+<li>The object continues to move with constant velocity.</li>
+
+</ul>
+
+<div class="note">
+
+Parachutes increase air resistance, helping skydivers reach a much lower terminal velocity and land safely.
+
+</div>
+
+</section>
+
+<!--==================================
+DISTANCE-TIME GRAPH
+===================================-->
+
+<section class="card" id="graphs">
+
+<h2>
+<i class="fa-solid fa-chart-line"></i>
+Distance-Time Graph
+</h2>
+
+<p>
+
+A distance-time graph shows how the distance travelled by an object changes with time.
+
+</p>
+
+<h3>Interpretation</h3>
+
+<table>
+
+<tr>
+
+<th>Graph</th>
+
+<th>Meaning</th>
+
+</tr>
+
+<tr>
+
+<td>Straight sloping line</td>
+
+<td>Uniform speed</td>
+
+</tr>
+
+<tr>
+
+<td>Steeper straight line</td>
+
+<td>Higher speed</td>
+
+</tr>
+
+<tr>
+
+<td>Horizontal line</td>
+
+<td>Object at rest</td>
+
+</tr>
+
+<tr>
+
+<td>Curved line</td>
+
+<td>Non-uniform speed</td>
+
+</tr>
+
+</table>
+
+<div class="formula">
+
+Gradient of Distance-Time Graph = Speed
+
+</div>
+
+<div class="tip">
+
+The steeper the graph, the greater the speed.
+
+</div>
+
+</section>
+
+<!--==================================
+VELOCITY-TIME GRAPH
+===================================-->
+
+<section class="card">
+
+<h2>
+Velocity-Time Graph
+</h2>
+
+<p>
+
+A velocity-time graph illustrates how the velocity of an object changes with time.
+
+</p>
+
+<h3>Interpretation</h3>
+
+<ul>
+
+<li>A horizontal line indicates constant velocity.</li>
+
+<li>An upward sloping line indicates positive acceleration.</li>
+
+<li>A downward sloping line indicates deceleration.</li>
+
+<li>A line along the time axis indicates zero velocity.</li>
+
+</ul>
+
+<div class="formula">
+
+Gradient = Acceleration
+
+<br><br>
+
+Area under the graph = Displacement
+
+</div>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Determining acceleration.</li>
+
+<li>Finding displacement.</li>
+
+<li>Studying vehicle performance.</li>
+
+<li>Investigating motion experimentally.</li>
+
+</ul>
+
+</section>
+
+<!--==================================
+ACCELERATION-TIME GRAPH
+===================================-->
+
+<section class="card">
+
+<h2>
+Acceleration-Time Graph
+</h2>
+
+<p>
+
+An acceleration-time graph shows how acceleration varies with time.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Graph</th>
+
+<th>Meaning</th>
+
+</tr>
+
+<tr>
+
+<td>Horizontal line above axis</td>
+
+<td>Constant positive acceleration</td>
+
+</tr>
+
+<tr>
+
+<td>Horizontal line below axis</td>
+
+<td>Constant negative acceleration</td>
+
+</tr>
+
+<tr>
+
+<td>Line on axis</td>
+
+<td>Zero acceleration</td>
+
+</tr>
+
+</table>
+
+<div class="formula">
+
+Area under the graph = Change in Velocity
+
+</div>
+
+</section>
+
+<!--==================================
+RELATIVE MOTION
+===================================-->
+
+<section class="card">
+
+<h2>
+<i class="fa-solid fa-people-arrows"></i>
+Relative Motion
+</h2>
+
+<p>
+
+Relative motion is the motion of one object with respect to another observer or moving object.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A passenger sitting inside a moving bus appears stationary relative to the bus.</li>
+
+<li>The same passenger appears to be moving relative to someone standing outside.</li>
+
+<li>Two cars travelling at the same speed in the same direction appear stationary relative to each other.</li>
+
+</ul>
+
+<div class="note">
+
+Motion always depends on the observer's frame of reference.
+
+</div>
+
+</section>
+
+<!--==================================
+CIRCULAR MOTION
+===================================-->
+
+<section class="card">
+
+<h2>
+<i class="fa-solid fa-arrows-spin"></i>
+Circular Motion
+</h2>
+
+<p>
+
+Circular motion is the motion of an object along a circular path about a fixed centre.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Blades of an electric fan.</li>
+
+<li>The hands of a clock.</li>
+
+<li>The Moon revolving around the Earth.</li>
+
+<li>A stone tied to a string and whirled around.</li>
+
+<li>A merry-go-round.</li>
+
+</ul>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>The direction of motion changes continuously.</li>
+
+<li>The speed may be constant, but the velocity changes because direction changes.</li>
+
+<li>A force directed towards the centre is required.</li>
+
+</ul>
+
+<div class="note">
+
+Even when speed is constant, an object moving in a circle is accelerating because its direction changes continuously.
+
+</div>
+
+</section>
+
+<!--==================================
+ANGULAR SPEED
+===================================-->
+
+<section class="card">
+
+<h2>
+Angular Speed
+</h2>
+
+<p>
+
+Angular speed is the angle turned through per unit time.
+
+</p>
+
+<div class="formula">
+
+Angular Speed (ω)
+
+=
+
+Angle Turned ÷ Time
+
+</div>
+
+<p>
+
+SI Unit = rad/s
+
+</p>
+
+<h3>Relationship Between Linear and Angular Speed</h3>
+
+<div class="formula">
+
+v = rω
+
+</div>
+
+<p>
+
+Where:
+
+</p>
+
+<ul>
+
+<li>v = Linear speed</li>
+
+<li>r = Radius</li>
+
+<li>ω = Angular speed</li>
+
+</ul>
+
+</section>
+
+<!--==================================
+CENTRIPETAL ACCELERATION
+===================================-->
+
+<section class="card">
+
+<h2>
+Centripetal Acceleration
+</h2>
+
+<p>
+
+Centripetal acceleration is the acceleration directed towards the centre of a circular path.
+
+</p>
+
+<div class="formula">
+
+a = v² / r
+
+</div>
+
+<p>
+
+Where:
+
+</p>
+
+<ul>
+
+<li>a = Centripetal acceleration</li>
+
+<li>v = Linear speed</li>
+
+<li>r = Radius of the circle</li>
+
+</ul>
+
+<div class="note">
+
+Without centripetal acceleration, an object moving in a circle would move off in a straight line due to inertia.
+
+</div>
+
+</section>
+
+<!--==================================
+CENTRIPETAL FORCE
+===================================-->
+
+<section class="card">
+
+<h2>
+Centripetal Force
+</h2>
+
+<p>
+
+Centripetal force is the force that keeps an object moving in a circular path by acting towards the centre of the circle.
+
+</p>
+
+<div class="formula">
+
+F = mv² / r
+
+</div>
+
+<p>
+
+Where:
+
+</p>
+
+<ul>
+
+<li>F = Centripetal force (N)</li>
+
+<li>m = Mass (kg)</li>
+
+<li>v = Linear speed (m/s)</li>
+
+<li>r = Radius (m)</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Tension in a string.</li>
+
+<li>Gravitational force between the Earth and satellites.</li>
+
+<li>Friction between tyres and the road while cornering.</li>
+
+<li>Magnetic force on charged particles.</li>
+
+</ul>
+
+<div class="tip">
+
+Many WAEC questions ask students to distinguish between centripetal force and centrifugal effect. Remember that centripetal force acts <strong>towards</strong> the centre of the circular path.
+
+</div>
+
+</section>
+<!--==================================
+PROJECTILE MOTION
+===================================-->
+
+<section class="card" id="projectile">
+
+<h2>
+<i class="fa-solid fa-baseball"></i>
+Projectile Motion
+</h2>
+
+<p>
+
+Projectile motion is the motion of an object projected into the air with an initial velocity and thereafter moves under the influence of gravity alone. In analysing projectile motion, air resistance is neglected.
+
+</p>
+
+<div class="note">
+
+A projectile has two independent motions occurring simultaneously:
+
+<ul>
+
+<li><strong>Horizontal motion</strong> at constant velocity.</li>
+
+<li><strong>Vertical motion</strong> with constant acceleration due to gravity.</li>
+
+</ul>
+
+</div>
+
+<h3>Examples of Projectile Motion</h3>
+
+<ul>
+
+<li>A football kicked into the air.</li>
+
+<li>A basketball shot towards the hoop.</li>
+
+<li>A javelin thrown by an athlete.</li>
+
+<li>A bullet fired from a gun (ignoring air resistance).</li>
+
+<li>A stone thrown from a cliff.</li>
+
+<li>Water from a fountain.</li>
+
+<li>Fireworks after they are launched.</li>
+
+</ul>
+
+<h3>Characteristics of Projectile Motion</h3>
+
+<ul>
+
+<li>The path followed is called a <strong>parabola</strong>.</li>
+
+<li>Horizontal acceleration is zero.</li>
+
+<li>Vertical acceleration is equal to <strong>g</strong>.</li>
+
+<li>The horizontal and vertical motions are independent.</li>
+
+<li>The horizontal velocity remains constant.</li>
+
+<li>The vertical velocity changes uniformly due to gravity.</li>
+
+</ul>
+
+</section>
+
+<!--==================================
+COMPONENTS OF VELOCITY
+===================================-->
+
+<section class="card">
+
+<h2>
+Components of the Initial Velocity
+</h2>
+
+<p>
+
+If a projectile is launched with an initial speed <strong>u</strong> at an angle <strong>θ</strong> to the horizontal, the initial velocity is resolved into horizontal and vertical components.
+
+</p>
+
+<div class="formula">
+
+Horizontal Component = u cos θ
+
+</div>
+
+<div class="formula">
+
+Vertical Component = u sin θ
+
+</div>
+
+<p>
+
+Resolving the velocity into components simplifies calculations because the two components act independently.
+
+</p>
+
+</section>
+
+<!--==================================
+PROJECTILE EQUATIONS
+===================================-->
+
+<section class="card">
+
+<h2>
+Equations of Projectile Motion
+</h2>
+
+<div class="formula">
+
+Horizontal Distance
+
+=
+
+(u cos θ)t
+
+</div>
+
+<div class="formula">
+
+Vertical Displacement
+
+=
+
+(u sin θ)t − ½gt²
+
+</div>
+
+<div class="formula">
+
+Vertical Velocity
+
+=
+
+u sin θ − gt
+
+</div>
+
+<div class="formula">
+
+Horizontal Velocity
+
+=
+
+u cos θ
+
+(Constant)
+
+</div>
+
+</section>
+
+<!--==================================
+TIME OF FLIGHT
+===================================-->
+
+<section class="card">
+
+<h2>
+Time of Flight
+</h2>
+
+<p>
+
+The time of flight is the total time a projectile remains in the air before landing at the same horizontal level from which it was projected.
+
+</p>
+
+<div class="formula">
+
+Time of Flight
+
+=
+
+2u sin θ
+
+──────────
+
+g
+
+</div>
+
+<div class="note">
+
+A larger initial speed or projection angle generally increases the time of flight.
+
+</div>
+
+</section>
+
+<!--==================================
+MAXIMUM HEIGHT
+===================================-->
+
+<section class="card">
+
+<h2>
+Maximum Height
+</h2>
+
+<p>
+
+Maximum height is the highest vertical distance reached by a projectile.
+
+</p>
+
+<div class="formula">
+
+Maximum Height
+
+=
+
+u² sin²θ
+
+──────────
+
+2g
+
+</div>
+
+<div class="note">
+
+At the maximum height:
+
+<ul>
+
+<li>Vertical velocity = 0.</li>
+
+<li>Horizontal velocity remains unchanged.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!--==================================
+HORIZONTAL RANGE
+===================================-->
+
+<section class="card">
+
+<h2>
+Horizontal Range
+</h2>
+
+<p>
+
+The horizontal range is the total horizontal distance travelled before the projectile lands.
+
+</p>
+
+<div class="formula">
+
+Range
+
+=
+
+u² sin 2θ
+
+────────
+
+g
+
+</div>
+
+<div class="tip">
+
+The maximum horizontal range is obtained when the angle of projection is <strong>45°</strong>.
+
+</div>
+
+</section>
+
+<!--==================================
+PROJECTILE EXAMPLE
+===================================-->
+
+<section class="card">
+
+<h2>
+Worked Example
+</h2>
+
+<p>
+
+A ball is projected with an initial speed of 20 m/s at an angle of 30°. Calculate the time of flight. Take g = 10 m/s².
+
+</p>
+
+<div class="formula">
+
+T
+
+=
+
+2u sinθ
+
+──────
+
+g
+
+<br><br>
+
+=
+
+2 × 20 × sin30°
+
+──────────────
+
+10
+
+<br><br>
+
+=
+
+40 × 0.5
+
+────────
+
+10
+
+<br><br>
+
+=
+
+20
+
+──
+
+10
+
+<br><br>
+
+T = 2 s
+
+</div>
+
+</section>
+
+<!--==================================
+SATELLITE MOTION
+===================================-->
+
+<section class="card">
+
+<h2>
+Satellite Motion
+</h2>
+
+<p>
+
+A satellite is an object that revolves around a planet under the influence of gravitational attraction.
+
+</p>
+
+<h3>Natural Satellites</h3>
+
+<ul>
+
+<li>The Moon is the Earth's natural satellite.</li>
+
+</ul>
+
+<h3>Artificial Satellites</h3>
+
+<ul>
+
+<li>Communication satellites.</li>
+
+<li>Weather satellites.</li>
+
+<li>Navigation satellites.</li>
+
+<li>Military satellites.</li>
+
+<li>Scientific research satellites.</li>
+
+</ul>
+
+<div class="note">
+
+The gravitational attraction between the Earth and a satellite provides the centripetal force needed to keep the satellite in orbit.
+
+</div>
+
+</section>
+
+<!--==================================
+APPLICATIONS OF MOTION
+===================================-->
+
+<section class="card">
+
+<h2>
+Applications of Motion
+</h2>
+
+<ul>
+
+<li>Transportation of people and goods.</li>
+
+<li>Sports and athletics.</li>
+
+<li>Launching rockets and satellites.</li>
+
+<li>Aircraft navigation.</li>
+
+<li>Construction engineering.</li>
+
+<li>Machine design.</li>
+
+<li>Robotics and automation.</li>
+
+<li>Medical equipment such as CT and MRI scanners.</li>
+
+<li>Planetary exploration.</li>
+
+<li>Space technology.</li>
+
+</ul>
+
+</section>
+
+<!--==================================
+SAFETY APPLICATIONS
+===================================-->
+
+<section class="card">
+
+<h2>
+Safety Applications of Motion
+</h2>
+
+<p>
+
+Knowledge of motion helps engineers design safer vehicles and transportation systems.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Device</th>
+
+<th>Importance</th>
+
+</tr>
+
+<tr>
+
+<td>Seat Belt</td>
+
+<td>Prevents passengers from moving forward suddenly due to inertia.</td>
+
+</tr>
+
+<tr>
+
+<td>Air Bag</td>
+
+<td>Reduces impact by increasing collision time.</td>
+
+</tr>
+
+<tr>
+
+<td>Anti-lock Braking System (ABS)</td>
+
+<td>Improves vehicle control during emergency braking.</td>
+
+</tr>
+
+<tr>
+
+<td>Crash Helmet</td>
+
+<td>Protects the head by absorbing impact.</td>
+
+</tr>
+
+<tr>
+
+<td>Safety Harness</td>
+
+<td>Protects workers at heights from falling.</td>
+
+</tr>
+
+</table>
+
+<div class="tip">
+
+Many modern technologies are designed using the principles of motion, force and momentum.
+
+</div>
+
+</section>
+
+<!--==================================
+COMMON WAEC MISTAKES
+===================================-->
+
+<section class="card" id="mistakes">
+
+<h2>
+<i class="fa-solid fa-circle-exclamation"></i>
+Common WAEC Mistakes
+</h2>
+
+<p>
+Many students lose marks in WAEC because they confuse similar concepts or apply the wrong equations. Avoid the following mistakes:
+</p>
+
+<ul>
+
+<li>Confusing <strong>distance</strong> with <strong>displacement</strong>.</li>
+
+<li>Confusing <strong>speed</strong> with <strong>velocity</strong>.</li>
+
+<li>Forgetting that velocity and displacement require a direction.</li>
+
+<li>Using the wrong SUVAT equation.</li>
+
+<li>Forgetting to convert km/h to m/s when required.</li>
+
+<li>Using <strong>g = 9.8 m/s²</strong> when the question specifically states <strong>g = 10 m/s²</strong>.</li>
+
+<li>Ignoring units in calculations.</li>
+
+<li>Forgetting that the gradient of a velocity-time graph is acceleration.</li>
+
+<li>Forgetting that the area under a velocity-time graph gives displacement.</li>
+
+<li>Writing formulas without substituting values correctly.</li>
+
+</ul>
+
+</section>
+
+<!--==================================
+WAEC EXAMINATION TIPS
+===================================-->
+
+<section class="card">
+
+<h2>
+<i class="fa-solid fa-graduation-cap"></i>
+WAEC Examination Tips
+</h2>
+
+<ul>
+
+<li>Read every question carefully before answering.</li>
+
+<li>Write the correct formula before substituting values.</li>
+
+<li>Show all calculation steps.</li>
+
+<li>Always include SI units in your final answer.</li>
+
+<li>Draw neat graphs with labelled axes.</li>
+
+<li>Memorise all four equations of motion.</li>
+
+<li>Know the differences between scalar and vector quantities.</li>
+
+<li>Practise interpreting graphs regularly.</li>
+
+<li>Revise worked examples before the examination.</li>
+
+<li>Attempt every question.</li>
+
+</ul>
+
+<div class="tip">
+
+Most numerical questions become easy once you identify the known quantities and choose the correct equation.
+
+</div>
+
+</section>
+
+<!--==================================
+IMPORTANT FORMULAE
+===================================-->
+
+<section class="card">
+
+<h2>
+<i class="fa-solid fa-square-root-variable"></i>
+Important Formula Sheet
+</h2>
+
+<div class="formula">
+
+Speed = Distance / Time
+
+</div>
+
+<div class="formula">
+
+Velocity = Displacement / Time
+
+</div>
+
+<div class="formula">
+
+Acceleration = (v − u) / t
+
+</div>
+
+<div class="formula">
+
+v = u + at
+
+</div>
+
+<div class="formula">
+
+s = ut + ½at²
+
+</div>
+
+<div class="formula">
+
+v² = u² + 2as
+
+</div>
+
+<div class="formula">
+
+s = (u + v)t / 2
+
+</div>
+
+<div class="formula">
+
+Horizontal Velocity = u cosθ
+
+</div>
+
+<div class="formula">
+
+Vertical Velocity = u sinθ
+
+</div>
+
+<div class="formula">
+
+Time of Flight = (2u sinθ) / g
+
+</div>
+
+<div class="formula">
+
+Maximum Height = (u² sin²θ) / 2g
+
+</div>
+
+<div class="formula">
+
+Range = (u² sin2θ) / g
+
+</div>
+
+<div class="formula">
+
+Angular Speed = θ / t
+
+</div>
+
+<div class="formula">
+
+Linear Speed = rω
+
+</div>
+
+<div class="formula">
+
+Centripetal Acceleration = v² / r
+
+</div>
+
+<div class="formula">
+
+Centripetal Force = mv² / r
+
+</div>
+
+</section>
+
+<!--==================================
+SI UNITS
+===================================-->
+
+<section class="card">
+
+<h2>
+SI Units of Motion Quantities
+</h2>
+
+<table>
+
+<tr>
+<th>Quantity</th>
+<th>SI Unit</th>
+<th>Symbol</th>
+</tr>
+
+<tr>
+<td>Distance</td>
+<td>metre</td>
+<td>m</td>
+</tr>
+
+<tr>
+<td>Displacement</td>
+<td>metre</td>
+<td>m</td>
+</tr>
+
+<tr>
+<td>Time</td>
+<td>second</td>
+<td>s</td>
+</tr>
+
+<tr>
+<td>Speed</td>
+<td>metre per second</td>
+<td>m/s</td>
+</tr>
+
+<tr>
+<td>Velocity</td>
+<td>metre per second</td>
+<td>m/s</td>
+</tr>
+
+<tr>
+<td>Acceleration</td>
+<td>metre per second squared</td>
+<td>m/s²</td>
+</tr>
+
+<tr>
+<td>Force</td>
+<td>newton</td>
+<td>N</td>
+</tr>
+
+<tr>
+<td>Mass</td>
+<td>kilogram</td>
+<td>kg</td>
+</tr>
+
+<tr>
+<td>Angular Speed</td>
+<td>radian per second</td>
+<td>rad/s</td>
+</tr>
+
+</table>
+
+</section>
+
+<!--==================================
+QUICK REVISION
+===================================-->
+
+<section class="card">
+
+<h2>
+Quick Revision Notes
+</h2>
+
+<div class="note">
+
+✔ Motion is the change in position of an object with time.
+
+<br><br>
+
+✔ Distance is a scalar quantity.
+
+<br><br>
+
+✔ Displacement is a vector quantity.
+
+<br><br>
+
+✔ Speed has magnitude only.
+
+<br><br>
+
+✔ Velocity has both magnitude and direction.
+
+<br><br>
+
+✔ Acceleration is the rate of change of velocity.
+
+<br><br>
+
+✔ Gradient of a distance-time graph gives speed.
+
+<br><br>
+
+✔ Gradient of a velocity-time graph gives acceleration.
+
+<br><br>
+
+✔ Area under a velocity-time graph gives displacement.
+
+<br><br>
+
+✔ Area under an acceleration-time graph gives change in velocity.
+
+<br><br>
+
+✔ At the highest point of projectile motion, vertical velocity is zero.
+
+<br><br>
+
+✔ Maximum range occurs at an angle of 45°.
+
+<br><br>
+
+✔ Gravity acts vertically downward.
+
+<br><br>
+
+✔ g ≈ 9.8 m/s² (or 10 m/s² in many WAEC calculations).
+
+</div>
+
+</section>
+
+<!--==================================
+SUMMARY
+===================================-->
+
+<section class="card" id="summary">
+
+<h2>
+<i class="fa-solid fa-book-open"></i>
+Chapter Summary
+</h2>
+
+<p>
+
+Motion is one of the most important topics in Mechanics because it explains how objects change their positions with time. Understanding motion enables students to study transportation, engineering, astronomy, sports, aviation, robotics and many other fields of science.
+
+</p>
+
+<p>
+
+In this chapter, you have learnt the concepts of distance, displacement, speed, velocity, acceleration, equations of motion, free fall, projectile motion, circular motion, graphs of motion and their practical applications.
+
+</p>
+
+<div class="tip">
+
+A solid understanding of this chapter makes topics such as <strong>Force</strong>, <strong>Momentum</strong>, <strong>Energy</strong>, <strong>Circular Motion</strong>, and <strong>Gravitation</strong> much easier to understand.
+
+</div>
+
+</section>
+
+<div class="back-btn">
+
+<a href="../physics.html" class="btn">
+<i class="fa-solid fa-arrow-left"></i>
+Back to Physics
+</a>
+
+</div>
+<!--==================================
+VIDEO LESSONS
+===================================-->
+
+<section class="card" id="videos">
+
+<h2>
+<i class="fa-brands fa-youtube" style="color:#ff0000;"></i>
+Video Lessons
+</h2>
+
+<p>
+
+Watch these carefully selected YouTube lessons to strengthen your understanding of Motion. They cover the concepts required for SHS and WAEC examinations.
+
+</p>
+
+<div class="video-list">
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=Khan+Academy+Motion+Physics" target="_blank">
+🎥 Motion (Khan Academy)
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=The+Organic+Chemistry+Tutor+Motion+Physics" target="_blank">
+🎥 Motion (The Organic Chemistry Tutor)
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=Professor+Dave+Motion+Physics" target="_blank">
+🎥 Motion (Professor Dave Explains)
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=Projectile+Motion+Physics+Wallah" target="_blank">
+🎥 Projectile Motion
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=Distance+Time+Graph+Velocity+Time+Graph" target="_blank">
+🎥 Distance-Time & Velocity-Time Graphs
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=Free+Fall+Physics" target="_blank">
+🎥 Free Fall
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=Circular+Motion+Physics" target="_blank">
+🎥 Circular Motion
+</a>
+
+<a class="video-link" href="https://www.youtube.com/results?search_query=WAEC+Physics+Motion" target="_blank">
+🎥 WAEC Motion Revision
+</a>
+
+</div>
+
+<div class="note">
+
+<b>Study Tip:</b> Read the notes first before watching the videos. Pause the videos to solve examples on your own, then continue to compare your solutions.
+
+</div>
+
+</section>
+
+</main>
+
+<button id="topBtn" title="Back to Top">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<footer>
+
+<div class="footer-content">
+
+<h3>ACADEX Physics</h3>
+
+<p>
+Comprehensive SHS Physics Notes for WAEC, WASSCE and other examinations.
+</p>
+
+<p>
+Developed by <strong>Debug Vigilant</strong>
+</p>
+
+<p>
+&copy; 2026 ACADEX. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<script>
+  
+  /*====================================
+ACADEX Physics
+Motion.js
+====================================*/
+
+// ===============================
+// LOADING SCREEN
+// ===============================
+
+window.addEventListener("load", () => {
+
+    const loader = document.getElementById("loader");
+
+    if (loader) {
+        loader.style.opacity = "0";
+        loader.style.visibility = "hidden";
+
+        setTimeout(() => {
+            loader.remove();
+        }, 600);
+    }
+
+});
+
+// ===============================
+// SCROLL REVEAL ANIMATION
+// ===============================
+
+const cards = document.querySelectorAll(".card");
+
+const revealCards = () => {
+
+    const triggerBottom = window.innerHeight * 0.85;
+
+    cards.forEach(card => {
+
+        const cardTop = card.getBoundingClientRect().top;
+
+        if (cardTop < triggerBottom) {
+            card.classList.add("show");
+        }
+
+    });
+
+};
+
+window.addEventListener("scroll", revealCards);
+window.addEventListener("load", revealCards);
+
+// ===============================
+// SCROLL TO TOP BUTTON
+// ===============================
+
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", () => {
+
+    if (!topBtn) return;
+
+    if (window.scrollY > 400) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+
+});
+
+if (topBtn) {
+
+    topBtn.addEventListener("click", () => {
+
+        window.scrollTo({
+
+            top: 0,
+            behavior: "smooth"
+
+        });
+
+    });
+
+}
+
+// ===============================
+// ACTIVE NAVIGATION LINK
+// ===============================
+
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll("#navbar ul li a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 120;
+        const sectionHeight = section.offsetHeight;
+
+        if (pageYOffset >= sectionTop &&
+            pageYOffset < sectionTop + sectionHeight) {
+
+            current = section.getAttribute("id");
+
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+
+            link.classList.add("active");
+
+        }
+
+    });
+
+});
+
+// ===============================
+// NAVBAR SHADOW ON SCROLL
+// ===============================
+
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll", () => {
+
+    if (!navbar) return;
+
+    if (window.scrollY > 30) {
+
+        navbar.style.boxShadow = "0 10px 25px rgba(0,0,0,.35)";
+        navbar.style.background = "#08111b";
+
+    } else {
+
+        navbar.style.boxShadow = "none";
+        navbar.style.background = "#08111b";
+
+    }
+
+});
+
+// ===============================
+// SMOOTH SCROLL FOR LINKS
+// ===============================
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+    anchor.addEventListener("click", function (e) {
+
+        const target = document.querySelector(this.getAttribute("href"));
+
+        if (!target) return;
+
+        e.preventDefault();
+
+        target.scrollIntoView({
+
+            behavior: "smooth",
+            block: "start"
+
+        });
+
+    });
+
+});
+
+// ===============================
+// FORMULA HOVER EFFECT
+// ===============================
+
+document.querySelectorAll(".formula").forEach(box => {
+
+    box.addEventListener("mouseenter", () => {
+
+        box.style.transform = "scale(1.02)";
+        box.style.transition = ".3s";
+
+    });
+
+    box.addEventListener("mouseleave", () => {
+
+        box.style.transform = "scale(1)";
+
+    });
+
+});
+
+// ===============================
+// NOTE HOVER EFFECT
+// ===============================
+
+document.querySelectorAll(".note").forEach(note => {
+
+    note.addEventListener("mouseenter", () => {
+
+        note.style.transform = "translateY(-3px)";
+        note.style.transition = ".3s";
+
+    });
+
+    note.addEventListener("mouseleave", () => {
+
+        note.style.transform = "translateY(0)";
+
+    });
+
+});
+
+// ===============================
+// CURRENT YEAR (Optional)
+// ===============================
+
+const year = document.getElementById("year");
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
+
+// ===============================
+// CONSOLE MESSAGE
+// ===============================
+
+console.log("%cACADEX Physics - Motion Loaded Successfully",
+    "color:#00e5ff;font-size:16px;font-weight:bold;");
+    
+  
+</script>
+
+</body>
+</html>

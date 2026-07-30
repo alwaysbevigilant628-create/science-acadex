@@ -1,0 +1,2286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ACADEX | Biology Practical & Past Questions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#07131f;
+color:#fff;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(135deg,#00b894,#00cec9);
+padding:30px 20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+header h1{
+font-size:2rem;
+}
+
+header p{
+margin-top:10px;
+opacity:.9;
+}
+
+/* Search */
+
+.search-box{
+width:90%;
+max-width:700px;
+margin:25px auto;
+}
+
+.search-box input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:40px;
+font-size:16px;
+outline:none;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+padding:10px;
+}
+
+nav button{
+background:#00b894;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+nav button:hover{
+background:#00cec9;
+transform:translateY(-3px);
+}
+
+/* Cards */
+
+.section{
+width:92%;
+max-width:1100px;
+margin:30px auto;
+background:#112233;
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 20px rgba(0,0,0,.35);
+}
+
+.section h2{
+color:#00e6b8;
+margin-bottom:20px;
+}
+
+.section p{
+line-height:1.8;
+margin-bottom:15px;
+}
+
+/* Question Card */
+
+.question{
+background:#182c3d;
+padding:18px;
+margin:18px 0;
+border-radius:15px;
+border-left:5px solid #00b894;
+}
+
+.question h3{
+color:#00ffd5;
+margin-bottom:10px;
+}
+
+.question ul{
+margin-left:20px;
+}
+
+.question li{
+margin:8px 0;
+}
+
+/* Buttons */
+
+.btn{
+background:#00b894;
+padding:12px 22px;
+border:none;
+border-radius:30px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin-top:15px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#00cec9;
+}
+
+/* Grid */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:#182c3d;
+padding:20px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#00ffd5;
+margin-bottom:10px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:40px;
+background:#08111d;
+font-size:15px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header h1{
+font-size:1.6rem;
+}
+
+nav{
+flex-direction:column;
+align-items:center;
+}
+
+nav button{
+width:90%;
+}
+
+.section{
+padding:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🧬 ACADEX Biology Practical & Past Questions</h1>
+    <p>Master WAEC Biology Practical, Theory and Objective Questions</p>
+</header>
+
+<div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search practicals, specimens or questions..."
+        onkeyup="searchQuestions()">
+</div>
+
+<nav>
+    <button onclick="scrollToSection('practical')">Practical</button>
+    <button onclick="scrollToSection('specimens')">Specimens</button>
+    <button onclick="scrollToSection('objective')">Objective</button>
+    <button onclick="scrollToSection('theory')">Theory</button>
+    <button onclick="scrollToSection('past')">Past Questions</button>
+</nav>
+
+<!-- INTRODUCTION -->
+
+<section class="section" id="practical">
+
+<h2>🧪 Biology Practical</h2>
+
+<p>
+Biology practical examinations test your ability to observe,
+identify, draw, compare and explain biological specimens and
+experiments. WAEC practical questions are usually based on
+plants, animals, ecological studies, food tests and microscope work.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>🔬 Microscope</h3>
+<p>
+Identify microscope parts, determine magnification,
+focus correctly and prepare biological drawings.
+</p>
+</div>
+
+<div class="card">
+<h3>🌿 Plant Specimens</h3>
+<p>
+Study leaves, flowers, fruits, seeds, stems and roots,
+including their adaptations and functions.
+</p>
+</div>
+
+<div class="card">
+<h3>🐟 Animal Specimens</h3>
+<p>
+Study insects, fish, reptiles, birds and mammals.
+Learn observable features and adaptations.
+</p>
+</div>
+
+<div class="card">
+<h3>🌍 Ecology</h3>
+<p>
+Quadrats, transects, habitat studies,
+population estimation and food chains.
+</p>
+</div>
+
+<div class="card">
+<h3>🥚 Food Tests</h3>
+<p>
+Tests for starch, proteins,
+reducing sugars and fats using standard laboratory reagents.
+</p>
+</div>
+
+<div class="card">
+<h3>📏 Biological Drawings</h3>
+<p>
+Practice neat labelled diagrams,
+titles, magnification and correct observation.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SPECIMENS -->
+
+<section class="section" id="specimens">
+
+<h2>🦋 Common WAEC Biology Practical Specimens</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Specimen A</h3>
+<p>Leaf</p>
+</div>
+
+<div class="card">
+<h3>Specimen B</h3>
+<p>Flower</p>
+</div>
+
+<div class="card">
+<h3>Specimen C</h3>
+<p>Fruit</p>
+</div>
+
+<div class="card">
+<h3>Specimen D</h3>
+<p>Seed</p>
+</div>
+
+<div class="card">
+<h3>Specimen E</h3>
+<p>Fish</p>
+</div>
+
+<div class="card">
+<h3>Specimen F</h3>
+<p>Grasshopper</p>
+</div>
+
+<div class="card">
+<h3>Specimen G</h3>
+<p>Earthworm</p>
+</div>
+
+<div class="card">
+<h3>Specimen H</h3>
+<p>Snail</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PRACTICAL QUESTIONS -->
+
+<section class="section">
+
+<h2>📝 Practical Question Bank</h2>
+
+<div class="question">
+<h3>Question 1</h3>
+<ul>
+<li>Identify Specimen A.</li>
+<li>State four observable features.</li>
+<li>State three functions of the specimen.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 2</h3>
+<ul>
+<li>Compare Specimens A and B.</li>
+<li>State four differences.</li>
+<li>State two similarities.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 3</h3>
+<ul>
+<li>Draw Specimen C.</li>
+<li>Label six visible parts.</li>
+</ul>
+</div>
+
+<button class="btn" onclick="scrollToSection('objective')">
+Continue to Objective Questions
+</button>
+
+</section>
+<!-- ==========================
+     PRACTICAL QUESTIONS 4–20
+=========================== -->
+
+<div class="question">
+<h3>Question 4</h3>
+<ul>
+<li>State four observable features of Specimen D.</li>
+<li>State two functions of the specimen.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 5</h3>
+<ul>
+<li>Identify Specimen E.</li>
+<li>State four adaptive features of the specimen.</li>
+<li>State its habitat.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 6</h3>
+<ul>
+<li>Compare Specimens E and F.</li>
+<li>State four differences.</li>
+<li>State two similarities.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 7</h3>
+<ul>
+<li>Draw Specimen G.</li>
+<li>Label five visible parts.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 8</h3>
+<ul>
+<li>Identify Specimen H.</li>
+<li>State four observable features.</li>
+<li>Explain two economic importance of the specimen.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 9</h3>
+<ul>
+<li>Describe the procedure for testing a leaf for starch.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 10</h3>
+<ul>
+<li>State the reagent used to test for proteins.</li>
+<li>State the positive result.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 11</h3>
+<ul>
+<li>State the reagent used to test for reducing sugar.</li>
+<li>State the expected observation.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 12</h3>
+<ul>
+<li>Explain how to test a food sample for fats and oils.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 13</h3>
+<ul>
+<li>List six laboratory safety rules observed during Biology practicals.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 14</h3>
+<ul>
+<li>Describe how to prepare a temporary slide for microscopic observation.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 15</h3>
+<ul>
+<li>Calculate the total magnification when the eyepiece is ×10 and the objective lens is ×40.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 16</h3>
+<ul>
+<li>State four rules for making good biological drawings.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 17</h3>
+<ul>
+<li>Describe how to estimate the population of grasses using a quadrat.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 18</h3>
+<ul>
+<li>Differentiate between a quadrat and a line transect.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 19</h3>
+<ul>
+<li>State five precautions to observe when using a microscope.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>Question 20</h3>
+<ul>
+<li>State five reasons why practical Biology is important in science education.</li>
+</ul>
+</div>
+
+<button class="btn" onclick="scrollToSection('objective')">
+Proceed to Objective Past Questions →
+</button>
+
+<!-- =========================
+     OBJECTIVE QUESTIONS (1–25)
+========================= -->
+
+<section class="section" id="objective">
+
+<h2>📝 WAEC Biology Objective Past Questions (1–25)</h2>
+
+<div class="question">
+<h3>1.</h3>
+<p>The basic structural and functional unit of life is the</p>
+<ul>
+<li>A. Tissue</li>
+<li>B. Organ</li>
+<li>C. Cell</li>
+<li>D. Organism</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>2.</h3>
+<p>Photosynthesis takes place mainly in the</p>
+<ul>
+<li>A. Nucleus</li>
+<li>B. Chloroplast</li>
+<li>C. Vacuole</li>
+<li>D. Ribosome</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>3.</h3>
+<p>The green pigment found in plants is</p>
+<ul>
+<li>A. Haemoglobin</li>
+<li>B. Chlorophyll</li>
+<li>C. Melanin</li>
+<li>D. Carotene</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>4.</h3>
+<p>Which of the following is a vertebrate?</p>
+<ul>
+<li>A. Earthworm</li>
+<li>B. Snail</li>
+<li>C. Fish</li>
+<li>D. Cockroach</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>5.</h3>
+<p>The powerhouse of the cell is the</p>
+<ul>
+<li>A. Nucleus</li>
+<li>B. Mitochondrion</li>
+<li>C. Vacuole</li>
+<li>D. Cell membrane</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>6.</h3>
+<p>Which process produces male gametes in flowering plants?</p>
+<ul>
+<li>A. Pollination</li>
+<li>B. Fertilization</li>
+<li>C. Meiosis</li>
+<li>D. Germination</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>7.</h3>
+<p>Respiration releases energy from</p>
+<ul>
+<li>A. Proteins only</li>
+<li>B. Minerals</li>
+<li>C. Food substances</li>
+<li>D. Water</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>8.</h3>
+<p>Which organ removes urea from the blood?</p>
+<ul>
+<li>A. Heart</li>
+<li>B. Kidney</li>
+<li>C. Liver</li>
+<li>D. Lung</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>9.</h3>
+<p>The movement of water molecules through a selectively permeable membrane is</p>
+<ul>
+<li>A. Diffusion</li>
+<li>B. Osmosis</li>
+<li>C. Translocation</li>
+<li>D. Transpiration</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>10.</h3>
+<p>Blood is classified as a</p>
+<ul>
+<li>A. Tissue</li>
+<li>B. Cell</li>
+<li>C. Organ</li>
+<li>D. System</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>11.</h3>
+<p>The largest organ in the human body is the</p>
+<ul>
+<li>A. Liver</li>
+<li>B. Skin</li>
+<li>C. Heart</li>
+<li>D. Brain</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>12.</h3>
+<p>The process by which plants lose water vapour is called</p>
+<ul>
+<li>A. Respiration</li>
+<li>B. Guttation</li>
+<li>C. Transpiration</li>
+<li>D. Diffusion</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>13.</h3>
+<p>Which of these is a producer in an ecosystem?</p>
+<ul>
+<li>A. Goat</li>
+<li>B. Grass</li>
+<li>C. Lion</li>
+<li>D. Mushroom</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>14.</h3>
+<p>Inheritance is the transmission of</p>
+<ul>
+<li>A. Food</li>
+<li>B. Diseases</li>
+<li>C. Characteristics</li>
+<li>D. Water</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>15.</h3>
+<p>Which blood cells fight infection?</p>
+<ul>
+<li>A. Red blood cells</li>
+<li>B. White blood cells</li>
+<li>C. Platelets</li>
+<li>D. Plasma</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>16.</h3>
+<p>Pollination is the transfer of pollen grains from</p>
+<ul>
+<li>A. Ovule to stigma</li>
+<li>B. Anther to stigma</li>
+<li>C. Stigma to ovary</li>
+<li>D. Ovary to anther</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>17.</h3>
+<p>The smallest unit of classification is the</p>
+<ul>
+<li>A. Kingdom</li>
+<li>B. Family</li>
+<li>C. Species</li>
+<li>D. Class</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>18.</h3>
+<p>The process by which green plants manufacture food is</p>
+<ul>
+<li>A. Digestion</li>
+<li>B. Respiration</li>
+<li>C. Photosynthesis</li>
+<li>D. Fermentation</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>19.</h3>
+<p>Which of the following is NOT an arthropod?</p>
+<ul>
+<li>A. Spider</li>
+<li>B. Crab</li>
+<li>C. Snail</li>
+<li>D. Cockroach</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>20.</h3>
+<p>The liquid part of blood is called</p>
+<ul>
+<li>A. Serum</li>
+<li>B. Plasma</li>
+<li>C. Platelets</li>
+<li>D. Lymph</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>21.</h3>
+<p>Which vitamin helps prevent scurvy?</p>
+<ul>
+<li>A. Vitamin A</li>
+<li>B. Vitamin B</li>
+<li>C. Vitamin C</li>
+<li>D. Vitamin D</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>22.</h3>
+<p>Which organ pumps blood around the body?</p>
+<ul>
+<li>A. Liver</li>
+<li>B. Kidney</li>
+<li>C. Heart</li>
+<li>D. Lung</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>23.</h3>
+<p>Which gas is released during photosynthesis?</p>
+<ul>
+<li>A. Nitrogen</li>
+<li>B. Carbon dioxide</li>
+<li>C. Oxygen</li>
+<li>D. Hydrogen</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>24.</h3>
+<p>The study of living organisms is called</p>
+<ul>
+<li>A. Chemistry</li>
+<li>B. Biology</li>
+<li>C. Physics</li>
+<li>D. Geography</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>25.</h3>
+<p>Animals that feed only on plants are known as</p>
+<ul>
+<li>A. Omnivores</li>
+<li>B. Carnivores</li>
+<li>C. Herbivores</li>
+<li>D. Parasites</li>
+</ul>
+</div>
+
+<button class="btn" onclick="scrollToSection('theory')">
+Continue to Theory Questions →
+</button>
+
+</section>
+<!-- =========================
+     OBJECTIVE QUESTIONS (26–50)
+========================= -->
+
+<section class="section" id="objective2">
+
+<h2>📝 WAEC Biology Objective Past Questions (26–50)</h2>
+
+<div class="question">
+<h3>26.</h3>
+<p>The movement of molecules from a region of higher concentration to a region of lower concentration is known as</p>
+<ul>
+<li>A. Osmosis</li>
+<li>B. Diffusion</li>
+<li>C. Active transport</li>
+<li>D. Translocation</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>27.</h3>
+<p>The basic unit of heredity is the</p>
+<ul>
+<li>A. Chromosome</li>
+<li>B. Gene</li>
+<li>C. Nucleus</li>
+<li>D. Allele</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>28.</h3>
+<p>Which of the following is an example of an amphibian?</p>
+<ul>
+<li>A. Toad</li>
+<li>B. Lizard</li>
+<li>C. Snake</li>
+<li>D. Crocodile</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>29.</h3>
+<p>The process by which plants respond to light is called</p>
+<ul>
+<li>A. Geotropism</li>
+<li>B. Phototropism</li>
+<li>C. Hydrotropism</li>
+<li>D. Thigmotropism</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>30.</h3>
+<p>Which blood vessel carries blood away from the heart?</p>
+<ul>
+<li>A. Vein</li>
+<li>B. Artery</li>
+<li>C. Capillary</li>
+<li>D. Venule</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>31.</h3>
+<p>Which organ produces bile?</p>
+<ul>
+<li>A. Pancreas</li>
+<li>B. Liver</li>
+<li>C. Gall bladder</li>
+<li>D. Stomach</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>32.</h3>
+<p>Which part of the flower develops into a fruit after fertilization?</p>
+<ul>
+<li>A. Ovary</li>
+<li>B. Anther</li>
+<li>C. Petal</li>
+<li>D. Stigma</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>33.</h3>
+<p>Which of these organisms reproduces by budding?</p>
+<ul>
+<li>A. Hydra</li>
+<li>B. Amoeba</li>
+<li>C. Paramecium</li>
+<li>D. Euglena</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>34.</h3>
+<p>Which process removes carbon dioxide from the body?</p>
+<ul>
+<li>A. Digestion</li>
+<li>B. Excretion</li>
+<li>C. Respiration</li>
+<li>D. Ventilation</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>35.</h3>
+<p>The largest chamber of the human heart is the</p>
+<ul>
+<li>A. Right atrium</li>
+<li>B. Left atrium</li>
+<li>C. Right ventricle</li>
+<li>D. Left ventricle</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>36.</h3>
+<p>Which of the following is NOT a characteristic of living things?</p>
+<ul>
+<li>A. Growth</li>
+<li>B. Respiration</li>
+<li>C. Crystallization</li>
+<li>D. Reproduction</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>37.</h3>
+<p>Plants absorb water mainly through the</p>
+<ul>
+<li>A. Stem</li>
+<li>B. Leaves</li>
+<li>C. Root hairs</li>
+<li>D. Flowers</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>38.</h3>
+<p>The pigment responsible for carrying oxygen in blood is</p>
+<ul>
+<li>A. Chlorophyll</li>
+<li>B. Haemoglobin</li>
+<li>C. Melanin</li>
+<li>D. Keratin</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>39.</h3>
+<p>Which kingdom does mushroom belong to?</p>
+<ul>
+<li>A. Plantae</li>
+<li>B. Animalia</li>
+<li>C. Fungi</li>
+<li>D. Protista</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>40.</h3>
+<p>The smallest blood vessels are called</p>
+<ul>
+<li>A. Arteries</li>
+<li>B. Veins</li>
+<li>C. Capillaries</li>
+<li>D. Venules</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>41.</h3>
+<p>The site of gaseous exchange in humans is the</p>
+<ul>
+<li>A. Trachea</li>
+<li>B. Bronchi</li>
+<li>C. Alveoli</li>
+<li>D. Larynx</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>42.</h3>
+<p>Which of these is a decomposer?</p>
+<ul>
+<li>A. Goat</li>
+<li>B. Mushroom</li>
+<li>C. Grass</li>
+<li>D. Eagle</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>43.</h3>
+<p>The movement of food in plants occurs through the</p>
+<ul>
+<li>A. Xylem</li>
+<li>B. Phloem</li>
+<li>C. Cortex</li>
+<li>D. Epidermis</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>44.</h3>
+<p>Which organelle controls all activities of the cell?</p>
+<ul>
+<li>A. Ribosome</li>
+<li>B. Nucleus</li>
+<li>C. Vacuole</li>
+<li>D. Cytoplasm</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>45.</h3>
+<p>Which process produces four haploid cells?</p>
+<ul>
+<li>A. Mitosis</li>
+<li>B. Binary fission</li>
+<li>C. Meiosis</li>
+<li>D. Budding</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>46.</h3>
+<p>The functional unit of the kidney is the</p>
+<ul>
+<li>A. Neuron</li>
+<li>B. Nephron</li>
+<li>C. Alveolus</li>
+<li>D. Glomerulus</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>47.</h3>
+<p>Which of the following is a sexually transmitted infection?</p>
+<ul>
+<li>A. Cholera</li>
+<li>B. Tuberculosis</li>
+<li>C. Gonorrhoea</li>
+<li>D. Malaria</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>48.</h3>
+<p>The process by which green plants lose excess water through leaf tips is</p>
+<ul>
+<li>A. Transpiration</li>
+<li>B. Guttation</li>
+<li>C. Osmosis</li>
+<li>D. Diffusion</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>49.</h3>
+<p>Which level of organization comes immediately after tissue?</p>
+<ul>
+<li>A. Cell</li>
+<li>B. Organ</li>
+<li>C. Organ system</li>
+<li>D. Organism</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>50.</h3>
+<p>The transfer of pollen grains from the anther of one flower to the stigma of another flower of the same species is known as</p>
+<ul>
+<li>A. Self-pollination</li>
+<li>B. Cross-pollination</li>
+<li>C. Fertilization</li>
+<li>D. Germination</li>
+</ul>
+</div>
+
+<button class="btn">
+Next: Theory Questions
+</button>
+
+</section>
+<!-- =========================
+     OBJECTIVE QUESTIONS (51–75)
+========================= -->
+
+<section class="section" id="objective3">
+
+<h2>📝 WAEC Biology Objective Questions (51–75)</h2>
+
+<div class="question">
+<h3>51.</h3>
+<p>Which of the following organisms belongs to the kingdom Protista?</p>
+<ul>
+<li>A. Amoeba</li>
+<li>B. Mushroom</li>
+<li>C. Hydra</li>
+<li>D. Moss</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>52.</h3>
+<p>The movement of mineral salts into root hairs against a concentration gradient is known as</p>
+<ul>
+<li>A. Osmosis</li>
+<li>B. Diffusion</li>
+<li>C. Active transport</li>
+<li>D. Transpiration</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>53.</h3>
+<p>Which of the following structures is absent in animal cells?</p>
+<ul>
+<li>A. Cell membrane</li>
+<li>B. Cytoplasm</li>
+<li>C. Chloroplast</li>
+<li>D. Nucleus</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>54.</h3>
+<p>The largest part of the human brain is the</p>
+<ul>
+<li>A. Cerebellum</li>
+<li>B. Cerebrum</li>
+<li>C. Medulla oblongata</li>
+<li>D. Hypothalamus</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>55.</h3>
+<p>Which blood group is regarded as the universal donor?</p>
+<ul>
+<li>A. A</li>
+<li>B. B</li>
+<li>C. AB</li>
+<li>D. O</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>56.</h3>
+<p>The process of cell division that produces identical daughter cells is</p>
+<ul>
+<li>A. Meiosis</li>
+<li>B. Fertilization</li>
+<li>C. Mitosis</li>
+<li>D. Conjugation</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>57.</h3>
+<p>Which of the following hormones regulates blood sugar level?</p>
+<ul>
+<li>A. Adrenaline</li>
+<li>B. Insulin</li>
+<li>C. Thyroxine</li>
+<li>D. Testosterone</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>58.</h3>
+<p>The tiny openings on leaves through which gaseous exchange occurs are called</p>
+<ul>
+<li>A. Lenticels</li>
+<li>B. Stomata</li>
+<li>C. Guard cells</li>
+<li>D. Veins</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>59.</h3>
+<p>Which of these is an example of a monocotyledonous plant?</p>
+<ul>
+<li>A. Bean</li>
+<li>B. Groundnut</li>
+<li>C. Maize</li>
+<li>D. Mango</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>60.</h3>
+<p>Which vitamin is produced in the skin in the presence of sunlight?</p>
+<ul>
+<li>A. Vitamin A</li>
+<li>B. Vitamin B</li>
+<li>C. Vitamin C</li>
+<li>D. Vitamin D</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>61.</h3>
+<p>The liquid excretory product of the kidneys is</p>
+<ul>
+<li>A. Sweat</li>
+<li>B. Plasma</li>
+<li>C. Urine</li>
+<li>D. Saliva</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>62.</h3>
+<p>Which of the following is NOT a function of the skeleton?</p>
+<ul>
+<li>A. Support</li>
+<li>B. Protection</li>
+<li>C. Photosynthesis</li>
+<li>D. Movement</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>63.</h3>
+<p>Animals that maintain a constant body temperature are known as</p>
+<ul>
+<li>A. Cold-blooded animals</li>
+<li>B. Warm-blooded animals</li>
+<li>C. Invertebrates</li>
+<li>D. Amphibians</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>64.</h3>
+<p>The breakdown of food into simpler substances is called</p>
+<ul>
+<li>A. Ingestion</li>
+<li>B. Digestion</li>
+<li>C. Assimilation</li>
+<li>D. Egestion</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>65.</h3>
+<p>Which of these organisms is an arachnid?</p>
+<ul>
+<li>A. Butterfly</li>
+<li>B. Spider</li>
+<li>C. Centipede</li>
+<li>D. Crab</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>66.</h3>
+<p>The female reproductive organ of a flower is the</p>
+<ul>
+<li>A. Stamen</li>
+<li>B. Pistil</li>
+<li>C. Filament</li>
+<li>D. Anther</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>67.</h3>
+<p>Which gas is required for aerobic respiration?</p>
+<ul>
+<li>A. Nitrogen</li>
+<li>B. Oxygen</li>
+<li>C. Carbon dioxide</li>
+<li>D. Hydrogen</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>68.</h3>
+<p>The loss of water from aerial parts of plants mainly occurs through the</p>
+<ul>
+<li>A. Cuticle</li>
+<li>B. Bark</li>
+<li>C. Stomata</li>
+<li>D. Root hairs</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>69.</h3>
+<p>Which of the following is a communicable disease?</p>
+<ul>
+<li>A. Diabetes</li>
+<li>B. Hypertension</li>
+<li>C. Cholera</li>
+<li>D. Cancer</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>70.</h3>
+<p>The carrying capacity of an environment refers to the</p>
+<ul>
+<li>A. Number of predators present</li>
+<li>B. Maximum population the environment can support</li>
+<li>C. Rate of reproduction</li>
+<li>D. Amount of rainfall received</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>71.</h3>
+<p>Which blood vessel carries oxygenated blood from the lungs to the heart?</p>
+<ul>
+<li>A. Pulmonary artery</li>
+<li>B. Aorta</li>
+<li>C. Pulmonary vein</li>
+<li>D. Vena cava</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>72.</h3>
+<p>The primary source of energy for nearly all ecosystems is</p>
+<ul>
+<li>A. Wind</li>
+<li>B. Water</li>
+<li>C. The Sun</li>
+<li>D. Soil</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>73.</h3>
+<p>Which of the following is an example of a vestigial organ in humans?</p>
+<ul>
+<li>A. Heart</li>
+<li>B. Kidney</li>
+<li>C. Appendix</li>
+<li>D. Liver</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>74.</h3>
+<p>The exchange of genetic material between homologous chromosomes occurs during</p>
+<ul>
+<li>A. Prophase I of meiosis</li>
+<li>B. Metaphase of mitosis</li>
+<li>C. Telophase II</li>
+<li>D. Cytokinesis</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>75.</h3>
+<p>Which ecological relationship benefits one organism while the other is neither helped nor harmed?</p>
+<ul>
+<li>A. Mutualism</li>
+<li>B. Parasitism</li>
+<li>C. Commensalism</li>
+<li>D. Predation</li>
+</ul>
+</div>
+
+</section>
+
+
+<!-- =========================
+     OBJECTIVE QUESTIONS (76–100)
+========================= -->
+
+<section class="section" id="objective4">
+
+<h2>📝 WAEC Biology Objective Questions (76–100)</h2>
+
+<div class="question">
+<h3>76.</h3>
+<p>The process by which plants manufacture complex carbohydrates from simple substances using sunlight is called</p>
+<ul>
+<li>A. Respiration</li>
+<li>B. Photosynthesis</li>
+<li>C. Translocation</li>
+<li>D. Fermentation</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>77.</h3>
+<p>Which of the following is NOT a function of the liver?</p>
+<ul>
+<li>A. Production of bile</li>
+<li>B. Detoxification of harmful substances</li>
+<li>C. Storage of glycogen</li>
+<li>D. Production of insulin</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>78.</h3>
+<p>The functional unit of the nervous system is the</p>
+<ul>
+<li>A. Neuron</li>
+<li>B. Nephron</li>
+<li>C. Alveolus</li>
+<li>D. Sarcomere</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>79.</h3>
+<p>Which of the following animals has an exoskeleton?</p>
+<ul>
+<li>A. Fish</li>
+<li>B. Lizard</li>
+<li>C. Cockroach</li>
+<li>D. Toad</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>80.</h3>
+<p>The movement of pollen grains from the anther to the stigma of the same flower is called</p>
+<ul>
+<li>A. Cross-pollination</li>
+<li>B. Self-pollination</li>
+<li>C. Fertilization</li>
+<li>D. Germination</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>81.</h3>
+<p>Which of the following is an abiotic factor in an ecosystem?</p>
+<ul>
+<li>A. Grass</li>
+<li>B. Termite</li>
+<li>C. Temperature</li>
+<li>D. Fungi</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>82.</h3>
+<p>The largest artery in the human body is the</p>
+<ul>
+<li>A. Pulmonary artery</li>
+<li>B. Aorta</li>
+<li>C. Renal artery</li>
+<li>D. Carotid artery</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>83.</h3>
+<p>Which organ is mainly responsible for gaseous exchange in fish?</p>
+<ul>
+<li>A. Skin</li>
+<li>B. Gills</li>
+<li>C. Lungs</li>
+<li>D. Mouth</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>84.</h3>
+<p>The process by which bacteria reproduce is known as</p>
+<ul>
+<li>A. Budding</li>
+<li>B. Binary fission</li>
+<li>C. Conjugation</li>
+<li>D. Sporulation</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>85.</h3>
+<p>Which blood component is responsible for blood clotting?</p>
+<ul>
+<li>A. Plasma</li>
+<li>B. Platelets</li>
+<li>C. White blood cells</li>
+<li>D. Red blood cells</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>86.</h3>
+<p>The movement of food from the mouth to the stomach occurs through the</p>
+<ul>
+<li>A. Trachea</li>
+<li>B. Oesophagus</li>
+<li>C. Duodenum</li>
+<li>D. Ileum</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>87.</h3>
+<p>Which organelle contains digestive enzymes within the cell?</p>
+<ul>
+<li>A. Ribosome</li>
+<li>B. Lysosome</li>
+<li>C. Golgi apparatus</li>
+<li>D. Centriole</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>88.</h3>
+<p>Which of the following is a nitrogenous waste product in humans?</p>
+<ul>
+<li>A. Glucose</li>
+<li>B. Urea</li>
+<li>C. Oxygen</li>
+<li>D. Glycogen</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>89.</h3>
+<p>Which process results in variation among offspring?</p>
+<ul>
+<li>A. Mitosis</li>
+<li>B. Meiosis</li>
+<li>C. Binary fission</li>
+<li>D. Budding</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>90.</h3>
+<p>The transfer of energy from one feeding level to another is best represented by a</p>
+<ul>
+<li>A. Food chain</li>
+<li>B. Food web</li>
+<li>C. Ecological niche</li>
+<li>D. Habitat</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>91.</h3>
+<p>Which disease is caused by a virus?</p>
+<ul>
+<li>A. Tuberculosis</li>
+<li>B. Cholera</li>
+<li>C. Measles</li>
+<li>D. Typhoid fever</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>92.</h3>
+<p>Which structure controls the opening and closing of stomata?</p>
+<ul>
+<li>A. Epidermal cells</li>
+<li>B. Guard cells</li>
+<li>C. Xylem vessels</li>
+<li>D. Root hairs</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>93.</h3>
+<p>Which kingdom includes organisms that lack a true nucleus?</p>
+<ul>
+<li>A. Protista</li>
+<li>B. Fungi</li>
+<li>C. Monera</li>
+<li>D. Plantae</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>94.</h3>
+<p>Which vitamin is essential for normal blood clotting?</p>
+<ul>
+<li>A. Vitamin A</li>
+<li>B. Vitamin C</li>
+<li>C. Vitamin D</li>
+<li>D. Vitamin K</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>95.</h3>
+<p>The longest bone in the human body is the</p>
+<ul>
+<li>A. Tibia</li>
+<li>B. Humerus</li>
+<li>C. Femur</li>
+<li>D. Radius</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>96.</h3>
+<p>Which of the following organisms is a decomposer?</p>
+<ul>
+<li>A. Grasshopper</li>
+<li>B. Mushroom</li>
+<li>C. Goat</li>
+<li>D. Eagle</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>97.</h3>
+<p>The process by which green plants lose water vapour mainly through the stomata is called</p>
+<ul>
+<li>A. Guttation</li>
+<li>B. Translocation</li>
+<li>C. Transpiration</li>
+<li>D. Diffusion</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>98.</h3>
+<p>The exchange of oxygen and carbon dioxide in the lungs occurs by</p>
+<ul>
+<li>A. Active transport</li>
+<li>B. Diffusion</li>
+<li>C. Osmosis</li>
+<li>D. Endocytosis</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>99.</h3>
+<p>Which scientist is most closely associated with the theory of evolution by natural selection?</p>
+<ul>
+<li>A. Gregor Mendel</li>
+<li>B. Louis Pasteur</li>
+<li>C. Charles Darwin</li>
+<li>D. Robert Hooke</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>100.</h3>
+<p>Which of the following best describes ecology?</p>
+<ul>
+<li>A. The study of cells</li>
+<li>B. The study of heredity</li>
+<li>C. The study of organisms and their environment</li>
+<li>D. The study of microorganisms only</li>
+</ul>
+</div>
+
+</section>
+
+<!-- ======================================
+WAEC ADVANCED BIOLOGY OBJECTIVE (101–125)
+======================================= -->
+
+<section class="section" id="objective5">
+
+<h2>🧬 Advanced WAEC Biology Questions (101–125)</h2>
+
+<div class="question">
+<h3>101.</h3>
+<p>Two plants with genotype Tt are crossed. What is the probability that an offspring will be homozygous recessive?</p>
+<ul>
+<li>A. 1/4</li>
+<li>B. 1/2</li>
+<li>C. 3/4</li>
+<li>D. 1</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>102.</h3>
+<p>A red blood cell placed in distilled water will most likely</p>
+<ul>
+<li>A. Shrink</li>
+<li>B. Burst</li>
+<li>C. Remain unchanged</li>
+<li>D. Become dehydrated</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>103.</h3>
+<p>Which sequence correctly represents the flow of energy in an ecosystem?</p>
+<ul>
+<li>A. Consumer → Producer → Sun</li>
+<li>B. Sun → Producer → Consumer</li>
+<li>C. Producer → Sun → Consumer</li>
+<li>D. Consumer → Decomposer → Sun</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>104.</h3>
+<p>Which of the following structures contains the greatest amount of lignin?</p>
+<ul>
+<li>A. Phloem</li>
+<li>B. Xylem vessels</li>
+<li>C. Epidermis</li>
+<li>D. Cortex</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>105.</h3>
+<p>A student observed bubbles escaping from an aquatic plant exposed to bright sunlight. The bubbles were most likely</p>
+<ul>
+<li>A. Nitrogen</li>
+<li>B. Carbon dioxide</li>
+<li>C. Oxygen</li>
+<li>D. Hydrogen</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>106.</h3>
+<p>If both parents have blood group AB, which blood group cannot occur among their children?</p>
+<ul>
+<li>A. A</li>
+<li>B. B</li>
+<li>C. AB</li>
+<li>D. O</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>107.</h3>
+<p>Which process directly increases genetic variation during meiosis?</p>
+<ul>
+<li>A. Cytokinesis</li>
+<li>B. Crossing over</li>
+<li>C. DNA replication</li>
+<li>D. Fertilization</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>108.</h3>
+<p>The kidney maintains water balance mainly through the action of</p>
+<ul>
+<li>A. Insulin</li>
+<li>B. Thyroxine</li>
+<li>C. ADH</li>
+<li>D. Adrenaline</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>109.</h3>
+<p>Which ecological pyramid is most likely to be inverted?</p>
+<ul>
+<li>A. Pyramid of numbers in a forest</li>
+<li>B. Pyramid of energy</li>
+<li>C. Pyramid of biomass in grassland</li>
+<li>D. Pyramid of energy in a pond</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>110.</h3>
+<p>The main advantage of sexual reproduction over asexual reproduction is that it</p>
+<ul>
+<li>A. Produces offspring rapidly</li>
+<li>B. Requires one parent only</li>
+<li>C. Produces genetically varied offspring</li>
+<li>D. Conserves energy</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>111.</h3>
+<p>A plant kept in darkness for several days is unlikely to test positive for starch because</p>
+<ul>
+<li>A. Chlorophyll disappears immediately</li>
+<li>B. Stored starch has been used up in respiration</li>
+<li>C. Water is absent</li>
+<li>D. Carbon dioxide becomes poisonous</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>112.</h3>
+<p>Which chamber of the heart has the thickest muscular wall?</p>
+<ul>
+<li>A. Right atrium</li>
+<li>B. Left atrium</li>
+<li>C. Right ventricle</li>
+<li>D. Left ventricle</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>113.</h3>
+<p>Which statement best explains natural selection?</p>
+<ul>
+<li>A. Every organism survives equally.</li>
+<li>B. Organisms acquire useful characteristics during life.</li>
+<li>C. Individuals with favourable inherited traits leave more offspring.</li>
+<li>D. Evolution occurs because organisms need to change.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>114.</h3>
+<p>Which of the following diseases is caused by a protozoan?</p>
+<ul>
+<li>A. Cholera</li>
+<li>B. Tuberculosis</li>
+<li>C. Malaria</li>
+<li>D. Ringworm</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>115.</h3>
+<p>Which process is responsible for water rising through the xylem of tall trees?</p>
+<ul>
+<li>A. Root pressure only</li>
+<li>B. Transpiration pull aided by cohesion</li>
+<li>C. Diffusion only</li>
+<li>D. Osmosis only</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>116.</h3>
+<p>Which cell organelle is most abundant in actively respiring muscle cells?</p>
+<ul>
+<li>A. Ribosome</li>
+<li>B. Vacuole</li>
+<li>C. Mitochondrion</li>
+<li>D. Golgi apparatus</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>117.</h3>
+<p>Which feature distinguishes arteries from veins?</p>
+<ul>
+<li>A. Thinner walls</li>
+<li>B. Presence of valves throughout</li>
+<li>C. Thick elastic walls</li>
+<li>D. Carry only oxygenated blood</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>118.</h3>
+<p>What would most likely happen if decomposers disappeared from an ecosystem?</p>
+<ul>
+<li>A. Energy flow would increase.</li>
+<li>B. Dead organic matter would accumulate.</li>
+<li>C. Producers would increase indefinitely.</li>
+<li>D. Herbivores would become decomposers.</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>119.</h3>
+<p>The immediate product of photosynthesis is mainly</p>
+<ul>
+<li>A. Protein</li>
+<li>B. Glucose</li>
+<li>C. Fat</li>
+<li>D. Cellulose</li>
+</ul>
+</div>
+
+<div class="question">
+<h3>120.</h3>
+<p>Which scientist is regarded as the father of genetics?</p>
+<ul>
+<li>A. Charles Darwin</li>
+<li>B. Louis Pasteur</li>
+<li>C. Gregor Mendel</li>
+<li>D. Robert Hooke</li>
+</ul>
+</div>
+
+</section>
+
+<!-- ===========================================
+ACADEX ELITE CHALLENGE
+ADVANCED BIOLOGY (121–130)
+=========================================== -->
+
+<section class="section" id="elite-biology">
+
+<h2>🧠 ACADEX Elite Challenge (IQ 300)</h2>
+
+<div class="question">
+<h3>121.</h3>
+<p>A student places identical plant shoots under the following conditions:</p>
+
+<table>
+<tr>
+<th>Plant</th>
+<th>Light</th>
+<th>Water</th>
+<th>CO₂</th>
+</tr>
+
+<tr>
+<td>A</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<td>B</td>
+<td>✓</td>
+<td>✓</td>
+<td>✗</td>
+</tr>
+
+<tr>
+<td>C</td>
+<td>✗</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<td>D</td>
+<td>✓</td>
+<td>✗</td>
+<td>✓</td>
+</tr>
+
+</table>
+
+<p>Which plant would be expected to produce the greatest amount of starch after six hours?</p>
+
+<ul>
+<li>A. A</li>
+<li>B. B</li>
+<li>C. C</li>
+<li>D. D</li>
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>122.</h3>
+
+<p>A farmer repeatedly sprays the same insecticide every season. After several years, the insect population is no longer affected.</p>
+
+<p>The best explanation is that</p>
+
+<ul>
+
+<li>A. insects became immune during their lifetime.</li>
+
+<li>B. resistant insects survived and reproduced.</li>
+
+<li>C. the insecticide changed genetically.</li>
+
+<li>D. all insects adapted equally.</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>123.</h3>
+
+<p>A cell contains 24 chromosomes before meiosis.</p>
+
+<p>How many chromosomes should each gamete contain after meiosis is completed?</p>
+
+<ul>
+
+<li>A. 6</li>
+
+<li>B. 12</li>
+
+<li>C. 24</li>
+
+<li>D. 48</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>124.</h3>
+
+<p>Which event would immediately stop ATP production by oxidative phosphorylation?</p>
+
+<ul>
+
+<li>A. Removal of oxygen</li>
+
+<li>B. Removal of water</li>
+
+<li>C. Increase in glucose</li>
+
+<li>D. Increase in enzymes</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>125.</h3>
+
+<p>During an ecological investigation, the following numbers were recorded.</p>
+
+<table>
+
+<tr>
+
+<th>Trophic Level</th>
+
+<th>Number</th>
+
+</tr>
+
+<tr>
+
+<td>Grass</td>
+
+<td>20,000</td>
+
+</tr>
+
+<tr>
+
+<td>Grasshopper</td>
+
+<td>3,000</td>
+
+</tr>
+
+<tr>
+
+<td>Frog</td>
+
+<td>400</td>
+
+</tr>
+
+<tr>
+
+<td>Snake</td>
+
+<td>40</td>
+
+</tr>
+
+<tr>
+
+<td>Hawk</td>
+
+<td>3</td>
+
+</tr>
+
+</table>
+
+<p>The data BEST represents a</p>
+
+<ul>
+
+<li>A. food web.</li>
+
+<li>B. pyramid of numbers.</li>
+
+<li>C. pyramid of biomass.</li>
+
+<li>D. food chain only.</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>126.</h3>
+
+<p>Two normal parents produce a child with a recessive genetic disorder.</p>
+
+<p>The most reasonable conclusion is that</p>
+
+<ul>
+
+<li>A. both parents are homozygous dominant.</li>
+
+<li>B. one parent mutated after birth.</li>
+
+<li>C. both parents are carriers.</li>
+
+<li>D. the disorder is dominant.</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>127.</h3>
+
+<p>Which process contributes MOST to genetic variation?</p>
+
+<ul>
+
+<li>A. Binary fission</li>
+
+<li>B. Mitosis</li>
+
+<li>C. Crossing over and independent assortment</li>
+
+<li>D. Budding</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>128.</h3>
+
+<p>A scientist removes all decomposers from a forest ecosystem.</p>
+
+<p>Which event would most likely occur first?</p>
+
+<ul>
+
+<li>A. Nutrient recycling would decline.</li>
+
+<li>B. Producers would immediately disappear.</li>
+
+<li>C. The Sun's energy would increase.</li>
+
+<li>D. Rainfall would stop.</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>129.</h3>
+
+<p>Which statement best distinguishes diffusion from active transport?</p>
+
+<ul>
+
+<li>A. Both require ATP.</li>
+
+<li>B. Diffusion can move substances against the concentration gradient.</li>
+
+<li>C. Active transport requires energy to move substances against the concentration gradient.</li>
+
+<li>D. Neither process occurs in living cells.</li>
+
+</ul>
+
+</div>
+
+<div class="question">
+
+<h3>130.</h3>
+
+<p>Which of the following experiments provides the strongest evidence that chlorophyll is essential for photosynthesis?</p>
+
+<ul>
+
+<li>A. Testing a completely green leaf for starch.</li>
+
+<li>B. Comparing starch formation in green and non-green areas of a variegated leaf.</li>
+
+<li>C. Growing plants in darkness.</li>
+
+<li>D. Measuring water loss from leaves.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+<script>
+
+// Search Questions
+function searchQuestions() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const questions = document.querySelectorAll(".question");
+
+    questions.forEach(question => {
+        if (question.innerText.toLowerCase().includes(input)) {
+            question.style.display = "block";
+        } else {
+            question.style.display = "none";
+        }
+    });
+}
+
+// Smooth Scroll Navigation
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// Random Question
+function randomQuestion() {
+    const questions = document.querySelectorAll(".question");
+
+    // Remove previous highlight
+    questions.forEach(q => q.style.border = "none");
+
+    const randomIndex = Math.floor(Math.random() * questions.length);
+
+    questions[randomIndex].scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    questions[randomIndex].style.border = "3px solid gold";
+
+    alert("🎲 A random Biology practical question has been selected!");
+}
+
+// Back to Top
+function backToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+// Display Current Year
+document.addEventListener("DOMContentLoaded", function () {
+    const year = document.getElementById("year");
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
+});
+
+</script>
+
+<footer>
+    <p>
+        &copy; <span id="year"></span> ACADEX |
+        Biology Practical & Past Questions
+    </p>
+
+    <button class="btn" onclick="randomQuestion()">
+        🎲 Random Question
+    </button>
+
+    <button class="btn" onclick="backToTop()">
+        ⬆ Back to Top
+    </button>
+</footer>
+
+</body>
+</html>

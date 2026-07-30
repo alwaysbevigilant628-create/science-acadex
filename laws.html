@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Science Laws & Principles | ACADEX</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="laws.css">
+
+<style>
+  
+  *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:#f5f7fb;
+
+color:#1f2937;
+
+transition:0.4s;
+
+}
+
+
+
+/* HEADER */
+
+header{
+
+background:white;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+position:sticky;
+
+top:0;
+
+z-index:1000;
+
+}
+
+
+.navbar{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:15px 7%;
+
+}
+
+
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+}
+
+
+
+.logo h2{
+
+color:#2563eb;
+
+font-size:26px;
+
+}
+
+
+
+.logo p{
+
+font-size:12px;
+
+color:#64748b;
+
+}
+
+
+
+.nav-links{
+
+display:flex;
+
+gap:25px;
+
+list-style:none;
+
+}
+
+
+
+.nav-links a{
+
+text-decoration:none;
+
+color:#334155;
+
+font-weight:600;
+
+}
+
+
+
+#darkModeBtn{
+
+border:none;
+
+background:#2563eb;
+
+color:white;
+
+padding:10px 14px;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:18px;
+
+}
+
+
+
+
+
+
+
+/* HERO */
+
+
+.hero{
+
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+color:white;
+
+padding:90px 8%;
+
+text-align:center;
+
+}
+
+
+
+.badge{
+
+background:white;
+
+color:#2563eb;
+
+padding:8px 20px;
+
+border-radius:30px;
+
+font-weight:700;
+
+}
+
+
+
+.hero h1{
+
+font-size:52px;
+
+margin:25px 0;
+
+}
+
+
+
+.hero h1 span{
+
+color:#ffe600;
+
+}
+
+
+
+.hero p{
+
+max-width:850px;
+
+margin:auto;
+
+line-height:1.8;
+
+font-size:18px;
+
+}
+
+
+
+.search-box{
+
+margin-top:35px;
+
+}
+
+
+
+.search-box input{
+
+width:80%;
+
+max-width:600px;
+
+padding:18px;
+
+border-radius:40px;
+
+border:none;
+
+outline:none;
+
+font-size:16px;
+
+}
+
+
+
+
+
+
+
+/* INTRO */
+
+
+.intro{
+
+text-align:center;
+
+padding:60px 8%;
+
+}
+
+
+
+.intro h2{
+
+font-size:34px;
+
+color:#2563eb;
+
+margin-bottom:20px;
+
+}
+
+
+
+.intro p{
+
+line-height:1.8;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+
+
+
+
+
+/* SUBJECT SECTIONS */
+
+
+.subject-section{
+
+padding:50px 7%;
+
+}
+
+
+
+.subject-section h2{
+
+text-align:center;
+
+font-size:35px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.physics-title{
+
+color:#ef4444;
+
+}
+
+
+
+.chemistry-title{
+
+color:#10b981;
+
+}
+
+
+
+.biology-title{
+
+color:#8b5cf6;
+
+}
+
+
+
+
+
+/* CARDS */
+
+
+.law-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.law-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+transition:0.4s;
+
+border-left:6px solid #2563eb;
+
+}
+
+
+
+.law-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+.law-card h3{
+
+color:#2563eb;
+
+margin-bottom:15px;
+
+}
+
+
+
+.law-card p{
+
+line-height:1.7;
+
+color:#475569;
+
+}
+
+
+
+.formula{
+
+margin-top:20px;
+
+background:#eff6ff;
+
+padding:15px;
+
+border-radius:12px;
+
+text-align:center;
+
+font-size:20px;
+
+font-weight:700;
+
+color:#2563eb;
+
+}
+
+
+
+
+
+
+/* REVISION */
+
+
+.revision{
+
+background:#eef2ff;
+
+padding:70px 7%;
+
+text-align:center;
+
+}
+
+
+
+.revision h2{
+
+font-size:35px;
+
+margin-bottom:35px;
+
+color:#2563eb;
+
+}
+
+
+
+.formula-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.formula-grid div{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.formula-grid h3{
+
+color:#2563eb;
+
+margin-bottom:15px;
+
+}
+
+
+
+.formula-grid p{
+
+margin:10px;
+
+}
+
+
+
+
+
+
+
+/* CTA */
+
+
+.cta{
+
+background:#111827;
+
+color:white;
+
+text-align:center;
+
+padding:80px 10%;
+
+}
+
+
+
+.cta h2{
+
+font-size:38px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.cta p{
+
+margin-bottom:30px;
+
+}
+
+
+
+.cta a{
+
+background:#2563eb;
+
+color:white;
+
+padding:15px 35px;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-weight:700;
+
+}
+
+
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#020617;
+
+color:white;
+
+text-align:center;
+
+padding:40px;
+
+}
+
+
+
+.footer-links{
+
+margin:20px;
+
+}
+
+
+
+.footer-links a{
+
+color:white;
+
+text-decoration:none;
+
+margin:10px;
+
+}
+
+
+
+
+
+/* DARK MODE */
+
+
+.dark{
+
+background:#020617;
+
+color:white;
+
+}
+
+
+.dark header{
+
+background:#111827;
+
+}
+
+
+.dark .law-card,
+
+.dark .formula-grid div{
+
+background:#111827;
+
+color:white;
+
+}
+
+
+.dark .law-card p{
+
+color:#cbd5e1;
+
+}
+
+
+.dark .revision{
+
+background:#0f172a;
+
+}
+
+
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+
+.nav-links{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+
+.hero p{
+
+font-size:15px;
+
+}
+
+
+.search-box input{
+
+width:100%;
+
+}
+
+
+.subject-section h2{
+
+font-size:28px;
+
+}
+
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+📜
+
+<div>
+<h2>ACADEX</h2>
+<p>Science Laws Library</p>
+</div>
+
+</div>
+
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="quiz.html">Quiz</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+
+<button id="darkModeBtn">
+🌙
+</button>
+
+
+</nav>
+
+</header>
+
+
+
+
+<section class="hero">
+
+
+<div class="hero-content">
+
+
+<span class="badge">
+
+🧠 Science Knowledge Hub
+
+</span>
+
+
+<h1>
+
+Science Laws
+
+<span>& Principles</span>
+
+</h1>
+
+
+<p>
+
+Explore important laws, theories and principles from Physics, Chemistry and Biology. A complete WASSCE science reference library.
+
+</p>
+
+
+<div class="search-box">
+
+<input type="text" id="searchInput" placeholder="Search a law or principle...">
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="intro">
+
+
+<h2>
+
+Master The Foundations Of Science
+
+</h2>
+
+
+<p>
+
+Scientific laws and principles help us understand how nature works. Learn the rules that explain motion, energy, reactions, life processes and the universe.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+<!-- ================= PHYSICS ================= -->
+
+
+<section class="subject-section">
+
+
+<h2 class="physics-title">
+
+⚡ Physics Laws & Principles
+
+</h2>
+
+
+
+<div class="law-grid">
+
+
+
+<div class="law-card">
+
+<h3>Newton's First Law</h3>
+
+<p>
+An object remains at rest or in uniform motion unless acted upon by an external force.
+</p>
+
+<div class="formula">
+Inertia Principle
+</div>
+
+</div>
+
+
+
+<div class="law-card">
+
+<h3>Newton's Second Law</h3>
+
+<p>
+The acceleration of an object depends on the force applied and its mass.
+</p>
+
+<div class="formula">
+F = ma
+</div>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Newton's Third Law</h3>
+
+<p>
+For every action, there is an equal and opposite reaction.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Law of Conservation of Momentum</h3>
+
+<p>
+Total momentum before a collision equals total momentum after the collision.
+</p>
+
+<div class="formula">
+m₁v₁ + m₂v₂ = constant
+</div>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Hooke's Law</h3>
+
+<p>
+Extension of an elastic material is proportional to the applied force within its elastic limit.
+</p>
+
+<div class="formula">
+F = kx
+</div>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Ohm's Law</h3>
+
+<p>
+Current through a conductor is directly proportional to voltage at constant temperature.
+</p>
+
+<div class="formula">
+V = IR
+</div>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Coulomb's Law</h3>
+
+<p>
+The force between two charges depends on their charges and distance apart.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Archimedes' Principle</h3>
+
+<p>
+An immersed object experiences an upward force equal to the weight of fluid displaced.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Pascal's Principle</h3>
+
+<p>
+Pressure applied to a fluid is transmitted equally in all directions.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Law of Reflection</h3>
+
+<p>
+The angle of incidence is equal to the angle of reflection.
+</p>
+
+<div class="formula">
+i = r
+</div>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Law of Conservation of Energy</h3>
+
+<p>
+Energy cannot be created or destroyed but can be converted from one form to another.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- ================= CHEMISTRY ================= -->
+
+
+<section class="subject-section">
+
+
+<h2 class="chemistry-title">
+
+⚗️ Chemistry Laws & Principles
+
+</h2>
+
+
+
+<div class="law-grid">
+
+
+
+<div class="law-card">
+
+<h3>Law of Conservation of Mass</h3>
+
+<p>
+Mass is neither created nor destroyed during a chemical reaction.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Law of Definite Proportions</h3>
+
+<p>
+A compound always contains elements in a fixed ratio by mass.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Law of Multiple Proportions</h3>
+
+<p>
+Elements combine in simple whole number ratios to form compounds.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Boyle's Law</h3>
+
+<p>
+Pressure of a gas is inversely proportional to volume at constant temperature.
+</p>
+
+<div class="formula">
+P₁V₁ = P₂V₂
+</div>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Charles' Law</h3>
+
+<p>
+Volume of a gas increases as temperature increases at constant pressure.
+</p>
+
+<div class="formula">
+V₁/T₁ = V₂/T₂
+</div>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Avogadro's Law</h3>
+
+<p>
+Equal volumes of gases contain equal numbers of molecules at the same conditions.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Hess's Law</h3>
+
+<p>
+The total heat change in a reaction depends only on the initial and final states.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Le Chatelier's Principle</h3>
+
+<p>
+A system at equilibrium adjusts to reduce the effect of a change.
+</p>
+
+</div>
+
+
+
+
+<div class="law-card">
+
+<h3>Collision Theory</h3>
+
+<p>
+Chemical reactions occur when particles collide with sufficient energy.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<!-- ================= BIOLOGY ================= -->
+
+
+<section class="subject-section">
+
+
+<h2 class="biology-title">
+
+🧬 Biology Principles
+
+</h2>
+
+
+
+<div class="law-grid">
+
+
+
+<div class="law-card">
+
+<h3>Cell Theory</h3>
+
+<p>
+All living organisms are made of cells, and the cell is the basic unit of life.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Mendel's First Law (Law of Segregation)</h3>
+
+<p>
+Pairs of alleles separate during gamete formation, so each gamete receives one allele.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Mendel's Second Law (Independent Assortment)</h3>
+
+<p>
+Genes for different traits separate independently during gamete formation.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Chromosome Theory of Inheritance</h3>
+
+<p>
+Genes are located on chromosomes and chromosomes carry hereditary information.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Natural Selection Principle</h3>
+
+<p>
+Organisms with favourable characteristics are more likely to survive and reproduce.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Adaptation Principle</h3>
+
+<p>
+Organisms develop features that help them survive in their environment.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Diffusion Principle</h3>
+
+<p>
+Particles move from a region of higher concentration to a region of lower concentration.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Osmosis Principle</h3>
+
+<p>
+Water molecules move through a selectively permeable membrane from high water potential to low water potential.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Active Transport Principle</h3>
+
+<p>
+Cells move substances against a concentration gradient using energy.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Homeostasis</h3>
+
+<p>
+Living organisms maintain stable internal conditions despite external changes.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Energy Flow Principle</h3>
+
+<p>
+Energy moves through ecosystems from producers to consumers and decomposers.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Food Chain Principle</h3>
+
+<p>
+Shows the transfer of energy and nutrients between organisms in an ecosystem.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Carbon Cycle Principle</h3>
+
+<p>
+Carbon moves continuously between the atmosphere, organisms and the environment.
+</p>
+
+</div>
+
+
+
+
+
+<div class="law-card">
+
+<h3>Nitrogen Cycle Principle</h3>
+
+<p>
+Nitrogen is converted between atmospheric, soil and biological forms.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= QUICK REVISION ================= -->
+
+
+<section class="revision">
+
+
+<h2>
+
+📚 Quick Revision Formulas
+
+</h2>
+
+
+
+<div class="formula-grid">
+
+
+<div>
+
+<h3>Physics</h3>
+
+<p>Force = Mass × Acceleration</p>
+
+<p>V = IR</p>
+
+<p>Work = Force × Distance</p>
+
+</div>
+
+
+
+<div>
+
+<h3>Chemistry</h3>
+
+<p>PV = nRT</p>
+
+<p>Moles = Mass / Molar Mass</p>
+
+<p>Concentration = Moles / Volume</p>
+
+</div>
+
+
+
+<div>
+
+<h3>Biology</h3>
+
+<p>Photosynthesis: Light Energy → Chemical Energy</p>
+
+<p>Respiration: Glucose → Energy</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= CALL TO ACTION ================= -->
+
+
+<section class="cta">
+
+
+<h2>
+
+Ready To Test Your Science Knowledge?
+
+</h2>
+
+
+<p>
+
+Use ACADEX quizzes to practice these laws and principles before examinations.
+
+</p>
+
+
+<a href="quiz.html">
+
+Start Quiz →
+
+</a>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+<footer>
+
+
+<h2>
+
+📚 ACADEX
+
+</h2>
+
+
+<p>
+Science Students' Companion
+</p>
+
+
+<div class="footer-links">
+
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="quiz.html">
+Quiz
+</a>
+
+
+<a href="contact.html">
+Contact
+</a>
+
+
+</div>
+
+
+<p>
+
+© 2026 ACADEX. All Rights Reserved.
+
+</p>
+
+
+</footer>
+
+
+
+
+<script>
+  
+  // ================= SEARCH SYSTEM =================
+
+
+const searchInput = document.getElementById("searchInput");
+
+
+searchInput.addEventListener("keyup", function(){
+
+
+let searchValue = searchInput.value.toLowerCase();
+
+
+let cards = document.querySelectorAll(".law-card");
+
+
+
+cards.forEach(card=>{
+
+
+let content = card.innerText.toLowerCase();
+
+
+
+if(content.includes(searchValue)){
+
+
+card.style.display="block";
+
+
+}
+
+else{
+
+
+card.style.display="none";
+
+
+}
+
+
+
+});
+
+
+});
+
+
+
+
+
+
+
+
+// ================= DARK MODE =================
+
+
+const darkModeBtn = document.getElementById("darkModeBtn");
+
+
+
+darkModeBtn.addEventListener("click",()=>{
+
+
+document.body.classList.toggle("dark");
+
+
+
+if(document.body.classList.contains("dark")){
+
+
+darkModeBtn.innerHTML="☀️";
+
+
+localStorage.setItem("acadexTheme","dark");
+
+
+}
+
+else{
+
+
+darkModeBtn.innerHTML="🌙";
+
+
+localStorage.setItem("acadexTheme","light");
+
+
+}
+
+
+
+});
+
+
+
+
+
+
+
+// ================= LOAD SAVED THEME =================
+
+
+window.addEventListener("load",()=>{
+
+
+let savedTheme = localStorage.getItem("acadexTheme");
+
+
+
+if(savedTheme==="dark"){
+
+
+document.body.classList.add("dark");
+
+
+darkModeBtn.innerHTML="☀️";
+
+
+}
+
+
+
+});
+
+
+
+
+
+
+// ================= CARD ANIMATION =================
+
+
+const cards = document.querySelectorAll(".law-card");
+
+
+const observer = new IntersectionObserver((entries)=>{
+
+
+entries.forEach(entry=>{
+
+
+if(entry.isIntersecting){
+
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform="translateY(0)";
+
+
+}
+
+
+});
+
+
+},{
+
+threshold:0.2
+
+});
+
+
+
+cards.forEach(card=>{
+
+
+card.style.opacity="0";
+
+card.style.transform="translateY(30px)";
+
+card.style.transition="0.5s";
+
+
+observer.observe(card);
+
+
+});
+</script>
+
+
+</body>
+
+</html>

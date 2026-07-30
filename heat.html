@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Heat | ACADEX Physics</title>
+
+<link rel="stylesheet" href="heat.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+  
+  /* ===========================
+   ACADEX - Heat.css
+   Part 1
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f5f7fb;
+color:#222;
+line-height:1.8;
+}
+
+/* Hero */
+
+.hero{
+height:65vh;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:#fff;
+}
+
+.overlay{
+padding:20px;
+max-width:800px;
+}
+
+.hero h1{
+font-size:3rem;
+font-weight:700;
+margin-bottom:15px;
+letter-spacing:2px;
+}
+
+.hero p{
+font-size:1.15rem;
+margin-bottom:30px;
+opacity:.95;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#ff5722;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+box-shadow:0 10px 25px rgba(255,87,34,.35);
+}
+
+.btn:hover{
+background:#e64a19;
+transform:translateY(-4px);
+}
+
+/* Navigation */
+
+.navbar{
+position:sticky;
+top:0;
+z-index:1000;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+padding:15px;
+background:#0d47a1;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.navbar a{
+color:#fff;
+text-decoration:none;
+padding:10px 18px;
+border-radius:30px;
+font-weight:500;
+transition:.3s;
+}
+
+.navbar a:hover{
+background:#1565c0;
+}
+
+/* Main */
+
+main{
+width:90%;
+max-width:1200px;
+margin:40px auto;
+}/* ===========================
+   Cards
+=========================== */
+
+.card{
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:30px;
+margin-bottom:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.35s ease;
+border:1px solid rgba(255,255,255,.4);
+animation:fadeUp .8s ease both;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+.card h2{
+font-size:2rem;
+color:#0d47a1;
+margin-bottom:18px;
+padding-bottom:10px;
+border-bottom:3px solid #ff5722;
+display:inline-block;
+}
+
+.card h3{
+margin-top:25px;
+margin-bottom:12px;
+color:#1565c0;
+font-size:1.35rem;
+}
+
+.card h4{
+margin-top:18px;
+margin-bottom:10px;
+color:#ff5722;
+font-size:1.1rem;
+}
+
+.card p{
+font-size:1rem;
+margin:12px 0;
+text-align:justify;
+color:#444;
+}
+
+/* ===========================
+   Lists
+=========================== */
+
+.card ul{
+margin-top:15px;
+margin-left:25px;
+}
+
+.card li{
+margin:10px 0;
+padding-left:6px;
+}
+
+.card li::marker{
+color:#ff5722;
+font-size:1.1rem;
+}
+
+/* ===========================
+   Tables
+=========================== */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+overflow:hidden;
+border-radius:15px;
+}
+
+table th{
+background:#0d47a1;
+color:#fff;
+padding:15px;
+font-weight:600;
+text-align:center;
+}
+
+table td{
+padding:14px;
+text-align:center;
+border:1px solid #ddd;
+}
+
+table tr:nth-child(even){
+background:#f7f9fc;
+}
+
+table tr:hover{
+background:#e8f2ff;
+transition:.3s;
+}
+
+/* ===========================
+   Formula Box
+=========================== */
+
+.formula{
+background:#e3f2fd;
+border-left:6px solid #1565c0;
+padding:15px 20px;
+margin:18px 0;
+border-radius:10px;
+font-size:1.25rem;
+font-weight:700;
+color:#0d47a1;
+text-align:center;
+letter-spacing:1px;
+}
+
+/* ===========================
+   Topic Blocks
+=========================== */
+
+.topic{
+background:#fafafa;
+border-left:5px solid #ff5722;
+padding:18px;
+margin-top:20px;
+border-radius:12px;
+transition:.3s;
+}
+
+.topic:hover{
+background:#fff7f3;
+transform:translateX(6px);
+}
+
+hr{
+margin:25px 0;
+border:none;
+height:2px;
+background:#eeeeee;
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero -->
+
+<header class="hero">
+
+<div class="overlay">
+
+<h1><i class="fas fa-fire"></i> HEAT</h1>
+
+<p>Complete SHS & WAEC Physics Notes</p>
+
+<a href="#notes" class="btn">
+Start Learning
+</a>
+
+</div>
+
+</header>
+
+<!-- Navigation -->
+
+<nav class="navbar">
+
+<a href="#intro">Introduction</a>
+
+<a href="#transfer">Transfer</a>
+
+<a href="#expansion">Expansion</a>
+
+<a href="#capacity">Heat Capacity</a>
+
+<a href="#thermometers">Thermometers</a>
+
+<a href="#applications">Applications</a>
+
+</nav>
+
+<!-- Notes -->
+
+<main id="notes">
+
+<!-- Introduction -->
+
+<section class="card" id="intro">
+
+<h2>Introduction to Heat</h2>
+
+<p>
+Heat is one of the most important forms of energy in Physics. It plays an essential role in everyday life, industrial production, weather changes, cooking, transportation and many scientific processes. Whenever two objects have different temperatures, heat naturally flows from the hotter object to the colder one until both reach the same temperature.
+</p>
+
+<p>
+Heat is a form of energy transferred because of temperature difference. It is measured in joules (J).
+</p>
+
+</section>
+
+<!-- Definition -->
+
+<section class="card">
+
+<h2>Definition of Heat</h2>
+
+<p>
+Heat is the energy transferred from one body to another due to a difference in temperature.
+</p>
+
+<h3>Important Facts</h3>
+
+<ul>
+
+<li>Heat is energy in transit.</li>
+
+<li>Heat always flows from a hotter body to a colder body.</li>
+
+<li>The SI unit of heat is the Joule (J).</li>
+
+<li>The instrument used to measure heat is the calorimeter.</li>
+
+</ul>
+
+</section>
+
+<!-- Heat vs Temperature -->
+
+<section class="card">
+
+<h2>Difference Between Heat and Temperature</h2>
+
+<table>
+
+<tr>
+
+<th>Heat</th>
+
+<th>Temperature</th>
+
+</tr>
+
+<tr>
+
+<td>Form of energy</td>
+
+<td>Degree of hotness or coldness</td>
+
+</tr>
+
+<tr>
+
+<td>Measured in Joules</td>
+
+<td>Measured in °C or K</td>
+
+</tr>
+
+<tr>
+
+<td>Measured using a calorimeter</td>
+
+<td>Measured using a thermometer</td>
+
+</tr>
+
+<tr>
+
+<td>Depends on quantity of substance</td>
+
+<td>Independent of quantity</td>
+
+</tr>
+
+<tr>
+
+<td>Flows from hot to cold bodies</td>
+
+<td>Does not flow</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- Sources -->
+
+<section class="card">
+
+<h2>Sources of Heat</h2>
+
+<ul>
+
+<li>The Sun</li>
+
+<li>Electric heaters</li>
+
+<li>Burning fuels</li>
+
+<li>Friction</li>
+
+<li>Nuclear reactions</li>
+
+<li>Chemical reactions</li>
+
+<li>Geothermal energy</li>
+
+</ul>
+
+</section>
+
+<!-- Effects -->
+
+<section class="card">
+
+<h2>Effects of Heat</h2>
+
+<ul>
+
+<li>Rise in temperature</li>
+
+<li>Expansion of substances</li>
+
+<li>Change of state</li>
+
+<li>Chemical reactions</li>
+
+<li>Generation of electricity</li>
+
+<li>Melting and boiling</li>
+
+</ul>
+
+</section>
+
+<!-- Heat Transfer -->
+
+<section class="card" id="transfer">
+
+<h2>Modes of Heat Transfer</h2>
+
+<div class="topic">
+
+<h3>1. Conduction</h3>
+
+<p>
+Conduction is the transfer of heat through a substance without the particles moving from one place to another.
+</p>
+
+<h4>Examples</h4>
+
+<ul>
+
+<li>Metal spoon in hot tea.</li>
+
+<li>Iron rod heated at one end.</li>
+
+</ul>
+
+</div>
+
+<div class="topic">
+
+<h3>2. Convection</h3>
+
+<p>
+Convection is the transfer of heat in liquids and gases through the movement of the particles themselves.
+</p>
+
+<h4>Examples</h4>
+
+<ul>
+
+<li>Boiling water.</li>
+
+<li>Sea breeze.</li>
+
+<li>Land breeze.</li>
+
+</ul>
+
+</div>
+
+<div class="topic">
+
+<h3>3. Radiation</h3>
+
+<p>
+Radiation is the transfer of heat through electromagnetic waves without requiring a material medium.
+</p>
+
+<h4>Examples</h4>
+
+<ul>
+
+<li>Heat from the Sun.</li>
+
+<li>Heat from a fire.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- Next -->
+
+<section class="continue">
+
+<h2>Part 2</h2>
+
+<p>
+Thermal Expansion, Conductors and Insulators, Specific Heat Capacity, Heat Capacity, Latent Heat, and Change of State.
+</p>
+
+<button id="nextBtn">
+Continue
+</button>
+
+</section>
+<!-- Conductors and Insulators -->
+
+<section class="card">
+
+<h2>Conductors and Insulators</h2>
+
+<h3>Conductors</h3>
+
+<p>
+Conductors are materials that allow heat to pass through them easily because they contain free electrons that transfer heat rapidly.
+</p>
+
+<h4>Examples</h4>
+
+<ul>
+<li>Copper</li>
+<li>Aluminium</li>
+<li>Silver</li>
+<li>Iron</li>
+<li>Steel</li>
+</ul>
+
+<h3>Uses of Conductors</h3>
+
+<ul>
+<li>Making cooking pots and pans.</li>
+<li>Manufacturing radiators.</li>
+<li>Making kettles.</li>
+<li>Heat exchangers.</li>
+</ul>
+
+<hr>
+
+<h3>Insulators</h3>
+
+<p>
+Insulators are materials that do not allow heat to pass through them easily.
+</p>
+
+<h4>Examples</h4>
+
+<ul>
+<li>Wood</li>
+<li>Plastic</li>
+<li>Rubber</li>
+<li>Cork</li>
+<li>Glass wool</li>
+<li>Air</li>
+</ul>
+
+<h3>Uses of Insulators</h3>
+
+<ul>
+<li>Handles of cooking utensils.</li>
+<li>Walls of refrigerators.</li>
+<li>Thermos flasks.</li>
+<li>Electrical appliances.</li>
+</ul>
+
+</section>
+
+<!-- Thermal Expansion -->
+
+<section class="card" id="expansion">
+
+<h2>Thermal Expansion</h2>
+
+<p>
+Thermal expansion is the increase in the dimensions of a substance when its temperature rises. Almost all substances expand when heated and contract when cooled.
+</p>
+
+<h3>Reasons for Expansion</h3>
+
+<p>
+Heating increases the kinetic energy of particles. The particles vibrate faster and move farther apart, causing the substance to expand.
+</p>
+
+<h3>Types of Thermal Expansion</h3>
+
+<div class="topic">
+
+<h4>1. Linear Expansion</h4>
+
+<p>
+Increase in the length of a solid when heated.
+</p>
+
+</div>
+
+<div class="topic">
+
+<h4>2. Area Expansion</h4>
+
+<p>
+Increase in the surface area of a solid due to heating.
+</p>
+
+</div>
+
+<div class="topic">
+
+<h4>3. Volume Expansion</h4>
+
+<p>
+Increase in the volume of solids, liquids or gases when heated.
+</p>
+
+</div>
+
+</section>
+
+<!-- Applications -->
+
+<section class="card">
+
+<h2>Applications of Thermal Expansion</h2>
+
+<ul>
+
+<li>Expansion joints on railway tracks.</li>
+
+<li>Expansion gaps on bridges.</li>
+
+<li>Overhead electric cables are left slightly loose.</li>
+
+<li>Bimetallic strips in electric irons.</li>
+
+<li>Thermostats in refrigerators.</li>
+
+<li>Fire alarms.</li>
+
+</ul>
+
+</section>
+
+<!-- Advantages -->
+
+<section class="card">
+
+<h2>Advantages of Thermal Expansion</h2>
+
+<ul>
+
+<li>Used in thermometers.</li>
+
+<li>Useful in riveting metals.</li>
+
+<li>Allows automatic temperature control.</li>
+
+<li>Used in fire alarm systems.</li>
+
+<li>Helps in fitting metal tyres onto wheels.</li>
+
+</ul>
+
+</section>
+
+<!-- Disadvantages -->
+
+<section class="card">
+
+<h2>Disadvantages of Thermal Expansion</h2>
+
+<ul>
+
+<li>Railway lines may bend.</li>
+
+<li>Bridges may crack.</li>
+
+<li>Water pipes may burst.</li>
+
+<li>Electric wires may snap during cold weather.</li>
+
+<li>Glass containers may crack.</li>
+
+</ul>
+
+</section>
+
+<!-- Specific Heat Capacity -->
+
+<section class="card" id="capacity">
+
+<h2>Specific Heat Capacity</h2>
+
+<p>
+Specific heat capacity is the quantity of heat required to raise the temperature of one kilogram of a substance by one kelvin (or one degree Celsius).
+</p>
+
+<h3>Formula</h3>
+
+<p class="formula">
+Q = mcΔT
+</p>
+
+<p>
+
+Q = Heat supplied (J)<br>
+
+m = Mass (kg)<br>
+
+c = Specific heat capacity (Jkg⁻¹K⁻¹)<br>
+
+ΔT = Temperature change (°C or K)
+
+</p>
+
+<h3>SI Unit</h3>
+
+<p>Jkg⁻¹K⁻¹</p>
+
+</section>
+
+<!-- Heat Capacity -->
+
+<section class="card">
+
+<h2>Heat Capacity</h2>
+
+<p>
+Heat capacity is the amount of heat required to raise the temperature of an entire body by one degree Celsius or one kelvin.
+</p>
+
+<h3>Formula</h3>
+
+<p class="formula">
+C = Q / ΔT
+</p>
+
+<p>
+
+C = Heat Capacity<br>
+
+Q = Heat supplied<br>
+
+ΔT = Temperature rise
+
+</p>
+
+<h3>Unit</h3>
+
+<p>JK⁻¹</p>
+
+</section>
+
+<!-- Latent Heat -->
+
+<section class="card">
+
+<h2>Latent Heat</h2>
+
+<p>
+Latent heat is the heat absorbed or released during a change of state without any change in temperature.
+</p>
+
+<h3>Types</h3>
+
+<div class="topic">
+
+<h4>Specific Latent Heat of Fusion</h4>
+
+<p>
+Heat required to change one kilogram of a solid into liquid without changing temperature.
+</p>
+
+</div>
+
+<div class="topic">
+
+<h4>Specific Latent Heat of Vaporisation</h4>
+
+<p>
+Heat required to change one kilogram of liquid into vapour without changing temperature.
+</p>
+
+</div>
+
+<h3>Formula</h3>
+
+<p class="formula">
+Q = mL
+</p>
+
+<p>
+
+Q = Heat Energy<br>
+
+m = Mass<br>
+
+L = Specific Latent Heat
+
+</p>
+
+</section>
+
+<!-- Change of State -->
+
+<section class="card">
+
+<h2>Change of State</h2>
+
+<p>
+Matter exists in three common states: solid, liquid and gas. Heat energy causes substances to change from one state to another.
+</p>
+
+<table>
+
+<tr>
+
+<th>Process</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>Melting</td>
+
+<td>Solid → Liquid</td>
+
+</tr>
+
+<tr>
+
+<td>Freezing</td>
+
+<td>Liquid → Solid</td>
+
+</tr>
+
+<tr>
+
+<td>Boiling</td>
+
+<td>Liquid → Gas</td>
+
+</tr>
+
+<tr>
+
+<td>Condensation</td>
+
+<td>Gas → Liquid</td>
+
+</tr>
+
+<tr>
+
+<td>Sublimation</td>
+
+<td>Solid → Gas</td>
+
+</tr>
+
+<tr>
+
+<td>Deposition</td>
+
+<td>Gas → Solid</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- Thermometers -->
+
+<section class="card" id="thermometers">
+
+<h2>Thermometers</h2>
+
+<p>
+A thermometer is an instrument used to measure the temperature of a body or substance. It works based on the principle that some physical properties of substances change uniformly with temperature.
+</p>
+
+<h3>Characteristics of a Good Thermometric Substance</h3>
+
+<ul>
+
+<li>Expands uniformly when heated.</li>
+
+<li>Has a wide temperature range.</li>
+
+<li>Is easily visible.</li>
+
+<li>Does not stick to the walls of the tube.</li>
+
+<li>Responds quickly to temperature changes.</li>
+
+<li>Has a low freezing point and a high boiling point.</li>
+
+</ul>
+
+</section>
+
+<!-- Temperature Scales -->
+
+<section class="card">
+
+<h2>Temperature Scales</h2>
+
+<p>
+Temperature is measured using different scales. The three common scales are Celsius, Kelvin and Fahrenheit.
+</p>
+
+<table>
+
+<tr>
+<th>Scale</th>
+<th>Freezing Point of Water</th>
+<th>Boiling Point of Water</th>
+</tr>
+
+<tr>
+<td>Celsius (°C)</td>
+<td>0°C</td>
+<td>100°C</td>
+</tr>
+
+<tr>
+<td>Kelvin (K)</td>
+<td>273 K</td>
+<td>373 K</td>
+</tr>
+
+<tr>
+<td>Fahrenheit (°F)</td>
+<td>32°F</td>
+<td>212°F</td>
+</tr>
+
+</table>
+
+<h3>Conversions</h3>
+
+<p class="formula">
+K = °C + 273
+</p>
+
+<p class="formula">
+°C = K − 273
+</p>
+
+<p class="formula">
+°F = (9/5 × °C) + 32
+</p>
+
+<p class="formula">
+°C = (5/9)(°F − 32)
+</p>
+
+</section>
+
+<!-- Clinical Thermometer -->
+
+<section class="card">
+
+<h2>Clinical Thermometer</h2>
+
+<p>
+A clinical thermometer is used to measure the temperature of the human body.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+
+<li>Range: 35°C to 42°C.</li>
+
+<li>Contains a constriction (kink).</li>
+
+<li>Usually contains mercury or alcohol.</li>
+
+<li>Graduated in small divisions for accurate readings.</li>
+
+</ul>
+
+<h3>Uses</h3>
+
+<ul>
+
+<li>Hospitals.</li>
+
+<li>Clinics.</li>
+
+<li>Homes.</li>
+
+</ul>
+
+</section>
+
+<!-- Laboratory Thermometer -->
+
+<section class="card">
+
+<h2>Laboratory Thermometer</h2>
+
+<p>
+A laboratory thermometer is used for measuring temperatures during scientific experiments.
+</p>
+
+<h3>Features</h3>
+
+<ul>
+
+<li>Range usually from -10°C to 110°C.</li>
+
+<li>No constriction.</li>
+
+<li>Measures a wider range than the clinical thermometer.</li>
+
+</ul>
+
+<h3>Uses</h3>
+
+<ul>
+
+<li>School laboratories.</li>
+
+<li>Scientific research.</li>
+
+<li>Chemical experiments.</li>
+
+</ul>
+
+</section>
+
+<!-- Maximum and Minimum Thermometer -->
+
+<section class="card">
+
+<h2>Maximum and Minimum Thermometer</h2>
+
+<p>
+This thermometer records the highest and lowest temperatures reached over a period, usually 24 hours.
+</p>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Weather stations.</li>
+
+<li>Meteorological departments.</li>
+
+<li>Agricultural research.</li>
+
+<li>Climate studies.</li>
+
+</ul>
+
+</section>
+
+<!-- Thermocouple Thermometer -->
+
+<section class="card">
+
+<h2>Thermocouple Thermometer</h2>
+
+<p>
+A thermocouple thermometer works by joining two different metals together. When the junction is heated, a small electric voltage is produced, which is used to determine the temperature.
+</p>
+
+<h3>Advantages</h3>
+
+<ul>
+
+<li>Very sensitive.</li>
+
+<li>Measures very high temperatures.</li>
+
+<li>Responds rapidly.</li>
+
+<li>Suitable for industrial use.</li>
+
+</ul>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Steel industries.</li>
+
+<li>Furnaces.</li>
+
+<li>Power plants.</li>
+
+<li>Scientific laboratories.</li>
+
+</ul>
+
+</section>
+
+<!-- Practical Applications -->
+
+<section class="card" id="applications">
+
+<h2>Practical Applications of Heat</h2>
+
+<ul>
+
+<li>Cooking food.</li>
+
+<li>Boiling water.</li>
+
+<li>Generating electricity.</li>
+
+<li>Drying clothes and crops.</li>
+
+<li>Ironing clothes.</li>
+
+<li>Manufacturing cement.</li>
+
+<li>Making glass products.</li>
+
+<li>Smelting metals.</li>
+
+<li>Pasteurisation of milk.</li>
+
+<li>Sterilising medical equipment.</li>
+
+<li>Heating homes in cold countries.</li>
+
+<li>Running steam turbines.</li>
+
+</ul>
+
+</section>
+
+<!-- Heat Safety -->
+
+<section class="card">
+
+<h2>Safety Precautions When Handling Heat</h2>
+
+<ul>
+
+<li>Wear heat-resistant gloves when handling hot objects.</li>
+
+<li>Switch off electrical appliances after use.</li>
+
+<li>Avoid touching hot metals directly.</li>
+
+<li>Keep flammable materials away from naked flames.</li>
+
+<li>Handle boiling liquids carefully.</li>
+
+<li>Use proper laboratory equipment during experiments.</li>
+
+<li>Keep children away from hot appliances.</li>
+
+<li>Store gas cylinders safely.</li>
+
+</ul>
+
+</section>
+
+<!-- WAEC Summary -->
+
+<section class="card">
+
+<h2>WAEC Revision Summary</h2>
+
+<ul>
+
+<li>Heat is a form of energy transferred because of temperature difference.</li>
+
+<li>Heat flows naturally from a hotter body to a colder body.</li>
+
+<li>The three modes of heat transfer are conduction, convection and radiation.</li>
+
+<li>Most substances expand when heated and contract when cooled.</li>
+
+<li>Specific heat capacity is measured in Jkg⁻¹K⁻¹.</li>
+
+<li>Heat capacity is measured in JK⁻¹.</li>
+
+<li>Latent heat causes change of state without temperature change.</li>
+
+<li>A clinical thermometer measures human body temperature.</li>
+
+<li>A laboratory thermometer measures temperatures during experiments.</li>
+
+<li>Thermocouple thermometers are used for very high temperatures.</li>
+
+</ul>
+
+</section>
+
+<!-- Video Lessons -->
+
+<section class="card">
+
+<h2><i class="fab fa-youtube"></i> Recommended YouTube Lessons</h2>
+
+<div class="video-card">
+
+<a href="https://youtu.be/HQllg4GM6GQ" target="_blank">
+📺 Heat and Temperature (WAEC Physics)
+</a>
+
+<a href="https://youtu.be/5RDOd6S8Qp8" target="_blank">
+📺 Modes of Heat Transfer
+</a>
+
+<a href="https://youtu.be/4L0rR6V0J4E" target="_blank">
+📺 Specific Heat Capacity Explained
+</a>
+
+<a href="https://youtu.be/UYQm8M5QnH0" target="_blank">
+📺 Thermal Expansion
+</a>
+
+<a href="https://youtu.be/y4HnQm4jQvY" target="_blank">
+📺 Latent Heat and Change of State
+</a>
+
+</div>
+
+</section>
+j
+
+</main>
+
+<script>
+  // ===============================
+// ACADEX - Heat.js
+// ===============================
+
+// Smooth scroll for navigation links
+
+document.querySelectorAll('.navbar a').forEach(link=>{
+
+link.addEventListener('click',e=>{
+
+e.preventDefault();
+
+const target=document.querySelector(link.getAttribute('href'));
+
+if(target){
+
+target.scrollIntoView({
+
+behavior:'smooth'
+
+});
+
+}
+
+});
+
+});
+
+// Continue Button
+
+const nextBtn=document.getElementById('nextBtn');
+
+if(nextBtn){
+
+nextBtn.addEventListener('click',()=>{
+
+const thermometers=document.getElementById('thermometers');
+
+if(thermometers){
+
+thermometers.scrollIntoView({
+
+behavior:'smooth'
+
+});
+
+}
+
+});
+
+}
+
+// Reveal Cards on Scroll
+
+const cards=document.querySelectorAll('.card');
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('show');
+
+}
+
+});
+
+},{
+
+threshold:0.15
+
+});
+
+cards.forEach(card=>{
+
+card.classList.add('hidden');
+
+observer.observe(card);
+
+});
+
+// Active Navigation
+
+const sections=document.querySelectorAll('section[id]');
+const navLinks=document.querySelectorAll('.navbar a');
+
+window.addEventListener('scroll',()=>{
+
+let current='';
+
+sections.forEach(section=>{
+
+const sectionTop=section.offsetTop-120;
+
+if(pageYOffset>=sectionTop){
+
+current=section.getAttribute('id');
+
+}
+
+});
+
+navLinks.forEach(link=>{
+
+link.classList.remove('active');
+
+if(link.getAttribute('href')=='#'+current){
+
+link.classList.add('active');
+
+}
+
+});
+
+});
+
+// Scroll To Top Button
+
+const topBtn=document.createElement('button');
+
+topBtn.innerHTML='⬆';
+
+topBtn.id='topBtn';
+
+document.body.appendChild(topBtn);
+
+topBtn.style.position='fixed';
+topBtn.style.bottom='25px';
+topBtn.style.right='20px';
+topBtn.style.width='50px';
+topBtn.style.height='50px';
+topBtn.style.border='none';
+topBtn.style.borderRadius='50%';
+topBtn.style.background='#ff5722';
+topBtn.style.color='#fff';
+topBtn.style.fontSize='20px';
+topBtn.style.cursor='pointer';
+topBtn.style.display='none';
+topBtn.style.boxShadow='0 8px 20px rgba(0,0,0,.25)';
+topBtn.style.zIndex='1000';
+
+window.addEventListener('scroll',()=>{
+
+if(window.scrollY>400){
+
+topBtn.style.display='block';
+
+}else{
+
+topBtn.style.display='none';
+
+}
+
+});
+
+topBtn.addEventListener('click',()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:'smooth'
+
+});
+
+});
+
+// Welcome Message
+
+window.addEventListener('load',()=>{
+
+console.log('🔥 ACADEX Heat Notes Loaded Successfully');
+
+});
+</script>
+
+</body>
+</html>

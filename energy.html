@@ -1,0 +1,2552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Work, Energy and Power | ACADEX Physics</title>
+
+<link rel="stylesheet" href="work.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+  /* ===========================
+   ACADEX PHYSICS
+   WORK, ENERGY & POWER
+   =========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:#0d1117;
+
+color:#f5f5f5;
+
+line-height:1.8;
+
+overflow-x:hidden;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#161b22;
+}
+
+::-webkit-scrollbar-thumb{
+background:#00bcd4;
+border-radius:20px;
+}
+
+/* Header */
+
+header{
+
+position:sticky;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:18px 8%;
+
+background:#161b22;
+
+border-bottom:1px solid #30363d;
+
+z-index:1000;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.logo i{
+
+font-size:34px;
+
+color:#00d9ff;
+
+}
+
+.logo h2{
+
+font-size:24px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+/* Navigation */
+
+nav{
+
+display:flex;
+
+gap:25px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#00d9ff;
+
+}
+
+/* Hero */
+
+.hero{
+
+min-height:75vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:50px 20px;
+
+background:
+
+linear-gradient(rgba(0,0,0,.75),
+
+rgba(0,0,0,.75)),
+
+url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.hero h1{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+color:#00e5ff;
+
+}
+
+.hero p{
+
+max-width:850px;
+
+font-size:18px;
+
+margin-bottom:30px;
+
+color:#ddd;
+
+}
+
+.hero button{
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:40px;
+
+background:#00d9ff;
+
+color:#000;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.hero button:hover{
+
+transform:translateY(-5px);
+
+background:white;
+
+}
+
+/* Main */
+
+main{
+
+width:92%;
+
+max-width:1200px;
+
+margin:auto;
+
+padding:40px 0;
+
+}
+
+/* Cards */
+
+.card{
+
+background:#161b22;
+
+padding:35px;
+
+margin-bottom:35px;
+
+border-radius:18px;
+
+border-left:6px solid #00d9ff;
+
+box-shadow:0 8px 25px rgba(0,0,0,.3);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h2{
+
+font-size:32px;
+
+margin-bottom:18px;
+
+color:#00d9ff;
+
+}
+
+.card h3{
+
+margin-top:25px;
+
+margin-bottom:12px;
+
+color:#ffffff;
+
+font-size:24px;
+
+}
+
+.card h4{
+
+margin-top:18px;
+
+margin-bottom:10px;
+
+color:#00d9ff;
+
+}
+
+.card p{
+
+margin-bottom:15px;
+
+font-size:17px;
+
+color:#ddd;
+
+}
+
+.card ul,
+
+.card ol{
+
+padding-left:28px;
+
+margin-top:15px;
+
+}
+
+.card li{
+
+margin-bottom:12px;
+
+}
+
+/* Formula Box */
+
+.formula{
+
+background:#0f172a;
+
+border-left:5px solid #00d9ff;
+
+padding:20px;
+
+margin:20px 0;
+
+font-size:24px;
+
+font-weight:bold;
+
+text-align:center;
+
+border-radius:12px;
+
+color:#00e5ff;
+
+overflow-x:auto;
+
+}
+
+/* Definition */
+
+.definition{
+
+background:#003049;
+
+padding:20px;
+
+border-radius:12px;
+
+border-left:5px solid gold;
+
+margin:20px 0;
+
+}
+
+.definition strong{
+
+color:gold;
+
+}
+
+/* Horizontal Rule */
+
+hr{
+
+margin:30px 0;
+
+border:none;
+
+height:1px;
+
+background:#333;
+
+}
+
+/* Tables */
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+table th{
+
+background:#00bcd4;
+
+color:black;
+
+padding:15px;
+
+text-align:left;
+
+}
+
+table td{
+
+padding:15px;
+
+border:1px solid #333;
+
+}
+
+table tr:nth-child(even){
+
+background:#1b2330;
+
+}
+/* ===========================
+   QUIZ SECTION
+=========================== */
+
+.quiz-box{
+
+background:#0f172a;
+
+padding:30px;
+
+border-radius:15px;
+
+margin-top:20px;
+
+box-shadow:0 6px 20px rgba(0,0,0,.35);
+
+}
+
+#question{
+
+font-size:22px;
+
+font-weight:600;
+
+margin-bottom:25px;
+
+color:#ffffff;
+
+}
+
+#answers{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+margin-bottom:25px;
+
+}
+
+.answer-btn{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:10px;
+
+font-size:16px;
+
+font-family:'Poppins',sans-serif;
+
+text-align:left;
+
+cursor:pointer;
+
+background:#1b2330;
+
+color:#ffffff;
+
+transition:0.3s ease;
+
+}
+
+.answer-btn:hover{
+
+background:#00bcd4;
+
+color:#000;
+
+transform:translateX(5px);
+
+}
+
+.answer-btn.correct{
+
+background:#2ecc71;
+
+color:#fff;
+
+}
+
+.answer-btn.wrong{
+
+background:#e74c3c;
+
+color:#fff;
+
+}
+
+#nextBtn{
+
+display:none;
+
+padding:14px 28px;
+
+border:none;
+
+border-radius:40px;
+
+background:#00d9ff;
+
+color:#000;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+#nextBtn:hover{
+
+background:#ffffff;
+
+transform:translateY(-3px);
+
+}
+
+#score{
+
+margin-top:20px;
+
+font-size:18px;
+
+font-weight:600;
+
+color:#00d9ff;
+
+text-align:center;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+.card a{
+
+color:#00d9ff;
+
+text-decoration:none;
+
+font-weight:500;
+
+}
+
+.card a:hover{
+
+text-decoration:underline;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+margin-top:50px;
+
+padding:35px 20px;
+
+background:#161b22;
+
+text-align:center;
+
+border-top:1px solid #30363d;
+
+}
+
+footer h3{
+
+color:#00d9ff;
+
+font-size:28px;
+
+margin-bottom:12px;
+
+}
+
+footer p{
+
+color:#cccccc;
+
+margin:8px 0;
+
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+.card{
+
+opacity:0;
+
+transform:translateY(40px);
+
+animation:fadeUp .8s ease forwards;
+
+}
+
+.card:nth-child(2){animation-delay:.1s;}
+.card:nth-child(3){animation-delay:.2s;}
+.card:nth-child(4){animation-delay:.3s;}
+.card:nth-child(5){animation-delay:.4s;}
+.card:nth-child(6){animation-delay:.5s;}
+.card:nth-child(7){animation-delay:.6s;}
+.card:nth-child(8){animation-delay:.7s;}
+.card:nth-child(9){animation-delay:.8s;}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.hero h1{
+
+animation:glow 2.5s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:0 0 10px #00d9ff;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 20px #00d9ff,
+
+0 0 40px #00d9ff,
+
+0 0 60px #00d9ff;
+
+}
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+button{
+
+font-family:'Poppins',sans-serif;
+
+}
+
+button:active{
+
+transform:scale(.96);
+
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:900px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:18px;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:15px;
+
+}
+
+.hero{
+
+min-height:60vh;
+
+padding:40px 20px;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.card{
+
+padding:25px;
+
+}
+
+.card h2{
+
+font-size:27px;
+
+}
+
+.card h3{
+
+font-size:21px;
+
+}
+
+.formula{
+
+font-size:20px;
+
+padding:15px;
+
+}
+
+table{
+
+display:block;
+
+overflow-x:auto;
+
+white-space:nowrap;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.logo h2{
+
+font-size:20px;
+
+}
+
+.logo i{
+
+font-size:28px;
+
+}
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.hero button{
+
+width:100%;
+
+max-width:260px;
+
+}
+
+main{
+
+width:95%;
+
+}
+
+.card{
+
+padding:20px;
+
+}
+
+.card h2{
+
+font-size:24px;
+
+}
+
+.card h3{
+
+font-size:19px;
+
+}
+
+.card p,
+
+.card li{
+
+font-size:15px;
+
+}
+
+.formula{
+
+font-size:18px;
+
+}
+
+#question{
+
+font-size:18px;
+
+}
+
+.answer-btn{
+
+font-size:15px;
+
+padding:13px;
+
+}
+
+footer h3{
+
+font-size:22px;
+
+}
+
+footer p{
+
+font-size:14px;
+
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-atom"></i>
+<h2>ACADEX Physics</h2>
+</div>
+
+<nav>
+<a href="physics.html">Home</a>
+<a href="#notes">Notes</a>
+<a href="#formula">Formulae</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>WORK, ENERGY AND POWER</h1>
+
+<p>
+Master one of the most important topics in Mechanics with detailed explanations,
+worked examples, animations, quizzes and WAEC examination tips.
+</p>
+
+<button onclick="scrollToNotes()">
+Start Learning
+</button>
+
+</section>
+
+<main>
+
+<section id="notes" class="card">
+
+<h2>Introduction</h2>
+
+<p>
+
+Every activity involving movement requires energy. When a force moves an object,
+work is said to be done. The ability to do work is called energy, while the rate
+at which work is done is known as power.
+
+These three concepts are closely related and are widely applied in everyday life,
+engineering, sports, transportation and industry.
+
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Learning Objectives</h2>
+
+<ul>
+
+<li>Define work.</li>
+
+<li>State the conditions necessary for work to be done.</li>
+
+<li>Calculate work done.</li>
+
+<li>Explain different forms of energy.</li>
+
+<li>Distinguish between kinetic and potential energy.</li>
+
+<li>State the law of conservation of energy.</li>
+
+<li>Calculate power.</li>
+
+<li>Solve WAEC standard questions.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>What is Work?</h2>
+
+<p>
+
+In Physics, work is done whenever a force causes an object to move through a
+distance in the direction of the applied force.
+
+If there is no movement of the object, no work is done regardless of how much
+force is applied.
+
+</p>
+
+<div class="definition">
+
+<strong>Definition:</strong>
+
+Work is the product of the applied force and the distance moved in the direction
+of the force.
+
+</div>
+
+<h3>Formula</h3>
+
+<div class="formula">
+
+W = F × d
+
+</div>
+
+<table>
+
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+
+<tr>
+<td>W</td>
+<td>Work Done (Joules)</td>
+</tr>
+
+<tr>
+<td>F</td>
+<td>Force (Newtons)</td>
+</tr>
+
+<tr>
+<td>d</td>
+<td>Distance moved (Metres)</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>Conditions Necessary for Work to be Done</h2>
+
+<ol>
+
+<li>A force must be applied.</li>
+
+<li>The object must move.</li>
+
+<li>The movement must have a component in the direction of the applied force.</li>
+
+</ol>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Pushing a trolley and it moves ✔</li>
+
+<li>Lifting a school bag ✔</li>
+
+<li>Holding a heavy bucket without moving ✖ (No work done)</li>
+
+<li>Pushing a wall that does not move ✖ (No work done)</li>
+
+</ul>
+
+</section><section class="card">
+
+<h2>SI Unit of Work</h2>
+
+<p>
+The SI unit of work is the <strong>joule (J)</strong>.
+</p>
+
+<div class="definition">
+<strong>One joule</strong> is the work done when a force of <strong>1 newton</strong> moves an object through a distance of <strong>1 metre</strong> in the direction of the force.
+</div>
+
+<div class="formula">
+1 J = 1 N × 1 m
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Positive, Negative and Zero Work</h2>
+
+<h3>1. Positive Work</h3>
+
+<p>
+Positive work is done when the applied force acts in the same direction as the object's movement.
+</p>
+
+<p><strong>Example:</strong> Pulling a trolley forward.</p>
+
+<hr>
+
+<h3>2. Negative Work</h3>
+
+<p>
+Negative work is done when the force acts opposite to the direction of motion.
+</p>
+
+<p><strong>Example:</strong> Friction acting on a moving vehicle.</p>
+
+<hr>
+
+<h3>3. Zero Work</h3>
+
+<p>
+Zero work is done when:
+</p>
+
+<ul>
+<li>The object does not move.</li>
+<li>The force is perpendicular (90°) to the direction of motion.</li>
+</ul>
+
+<p><strong>Example:</strong> Carrying a bucket on a level road at constant height.</p>
+
+</section>
+
+<section class="card">
+
+<h2>Energy</h2>
+
+<p>
+Energy is the <strong>capacity or ability to do work.</strong>
+</p>
+
+<p>
+Energy cannot be created or destroyed. It can only be transformed from one form into another.
+</p>
+
+<div class="definition">
+<strong>SI Unit:</strong> Joule (J)
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Forms of Energy</h2>
+
+<ul>
+
+<li>Mechanical Energy</li>
+
+<li>Kinetic Energy</li>
+
+<li>Potential Energy</li>
+
+<li>Electrical Energy</li>
+
+<li>Chemical Energy</li>
+
+<li>Heat (Thermal) Energy</li>
+
+<li>Light Energy</li>
+
+<li>Sound Energy</li>
+
+<li>Nuclear Energy</li>
+
+<li>Solar Energy</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Kinetic Energy</h2>
+
+<p>
+Kinetic energy is the energy possessed by a body because of its motion.
+</p>
+
+<div class="formula">
+
+KE = ½mv²
+
+</div>
+
+<table>
+
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+
+<tr>
+<td>KE</td>
+<td>Kinetic Energy (J)</td>
+</tr>
+
+<tr>
+<td>m</td>
+<td>Mass (kg)</td>
+</tr>
+
+<tr>
+<td>v</td>
+<td>Velocity (m/s)</td>
+</tr>
+
+</table>
+
+<h3>Worked Example</h3>
+
+<p>
+Calculate the kinetic energy of a body of mass 4 kg moving at 6 m/s.
+</p>
+
+<p>
+
+Given:
+
+<br>
+
+Mass = 4 kg
+
+<br>
+
+Velocity = 6 m/s
+
+</p>
+
+<div class="formula">
+
+KE = ½ × 4 × 6²
+
+<br><br>
+
+= 2 × 36
+
+<br><br>
+
+= 72 J
+
+</div>
+
+<p><strong>Answer: 72 J</strong></p>
+
+</section>
+
+<section class="card">
+
+<h2>Potential Energy</h2>
+
+<p>
+Potential energy is the energy possessed by an object because of its position or height above the ground.
+</p>
+
+<div class="formula">
+
+PE = mgh
+
+</div>
+
+<table>
+
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+
+<tr>
+<td>PE</td>
+<td>Potential Energy (J)</td>
+</tr>
+
+<tr>
+<td>m</td>
+<td>Mass (kg)</td>
+</tr>
+
+<tr>
+<td>g</td>
+<td>Acceleration due to gravity (9.8 m/s² or 10 m/s²)</td>
+</tr>
+
+<tr>
+<td>h</td>
+<td>Height (m)</td>
+</tr>
+
+</table>
+
+<h3>Worked Example</h3>
+
+<p>
+A body of mass 5 kg is raised to a height of 8 m. Calculate its potential energy. Take g = 10 m/s².
+</p>
+
+<div class="formula">
+
+PE = 5 × 10 × 8
+
+<br><br>
+
+= 400 J
+
+</div>
+
+<p><strong>Answer: 400 J</strong></p>
+
+</section>
+<section class="card">
+
+<h2>SI Unit of Work</h2>
+
+<p>
+The SI unit of work is the <strong>joule (J)</strong>, named after the English physicist
+<strong>James Prescott Joule</strong> for his significant contributions to the study of
+energy and heat.
+</p>
+
+<p>
+One joule is defined as the work done when a force of one newton moves an object
+through a distance of one metre in the direction of the applied force.
+</p>
+
+<div class="formula">
+1 Joule (J) = 1 Newton (N) × 1 metre (m)
+</div>
+
+<p>
+Since work is a form of energy transfer, both work and energy are measured in
+joules.
+</p>
+
+<h3>Other Units of Work and Energy</h3>
+
+<ul>
+
+<li>Kilojoule (kJ)</li>
+
+<li>Megajoule (MJ)</li>
+
+<li>Watt-hour (Wh)</li>
+
+<li>Kilowatt-hour (kWh)</li>
+
+<li>Electron Volt (eV) – mainly used in Atomic Physics.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Nature of Work</h2>
+
+<p>
+Work is a <strong>scalar quantity</strong>. This means it has magnitude only and no
+direction. Although force is a vector quantity, work itself does not possess
+direction because it is obtained from the product of force and displacement in
+the direction of the force.
+</p>
+
+<p>
+The amount of work done depends on three important factors:
+</p>
+
+<ul>
+
+<li>The magnitude of the applied force.</li>
+
+<li>The distance through which the object moves.</li>
+
+<li>The angle between the force and the direction of motion.</li>
+
+</ul>
+
+<p>
+If the applied force increases while the distance remains constant, more work is
+done. Likewise, if the distance moved increases while the force remains
+constant, the work done also increases.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Positive, Negative and Zero Work</h2>
+
+<h3>Positive Work</h3>
+
+<p>
+Positive work is done when the applied force acts in the same direction as the
+movement of the object. In this case, the force supplies energy to the object,
+making it move or increasing its speed.
+</p>
+
+<p><strong>Examples</strong></p>
+
+<ul>
+
+<li>Pushing a shopping trolley forward.</li>
+
+<li>Pulling a suitcase.</li>
+
+<li>Lifting a bucket from the ground.</li>
+
+<li>A crane lifting building materials.</li>
+
+</ul>
+
+<hr>
+
+<h3>Negative Work</h3>
+
+<p>
+Negative work occurs when the applied force acts opposite to the direction of
+motion. Such a force removes energy from the moving object and usually slows it
+down.
+</p>
+
+<p><strong>Examples</strong></p>
+
+<ul>
+
+<li>Friction acting on a moving bicycle.</li>
+
+<li>Air resistance acting on a moving vehicle.</li>
+
+<li>Brakes stopping a moving car.</li>
+
+<li>Gravity acting on a ball thrown vertically upward.</li>
+
+</ul>
+
+<hr>
+
+<h3>Zero Work</h3>
+
+<p>
+Zero work is done when there is no displacement of the object or when the force
+acts at right angles (90°) to the direction of motion.
+</p>
+
+<p><strong>Examples</strong></p>
+
+<ul>
+
+<li>Pushing a rigid wall that does not move.</li>
+
+<li>Holding a heavy suitcase while standing still.</li>
+
+<li>Carrying a bucket horizontally on a level road.</li>
+
+<li>Sitting on a chair while holding a school bag.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Energy</h2>
+
+<p>
+Energy is the ability or capacity of a body to perform work. Every activity in
+daily life, from walking and cooking to operating machines and generating
+electricity, requires energy.
+</p>
+
+<p>
+Energy exists in many forms and can be transformed from one form into another.
+For example, electrical energy may be converted into light energy in an electric
+bulb, while chemical energy stored in food is converted into muscular energy
+during exercise.
+</p>
+
+<p>
+Energy cannot be created from nothing, nor can it be destroyed completely. It
+can only change from one form into another. This important idea forms the basis
+of the Law of Conservation of Energy.
+</p>
+
+<div class="definition">
+
+<strong>Characteristics of Energy</strong>
+
+<ul>
+
+<li>Energy enables work to be done.</li>
+
+<li>Energy can be transferred from one body to another.</li>
+
+<li>Energy can change from one form into another.</li>
+
+<li>The total amount of energy in an isolated system remains constant.</li>
+
+<li>The SI unit of energy is the joule (J).</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Forms of Energy</h2>
+
+<p>
+Energy occurs in different forms depending on its source and how it is used.
+Most machines and natural processes involve the conversion of energy from one
+form to another.
+</p>
+
+<ul>
+
+<li><strong>Mechanical Energy</strong> – Energy possessed due to motion or position.</li>
+
+<li><strong>Kinetic Energy</strong> – Energy due to motion.</li>
+
+<li><strong>Potential Energy</strong> – Energy due to position or shape.</li>
+
+<li><strong>Chemical Energy</strong> – Stored in fuels, food and batteries.</li>
+
+<li><strong>Electrical Energy</strong> – Produced by electric charges.</li>
+
+<li><strong>Heat (Thermal) Energy</strong> – Produced by the motion of particles.</li>
+
+<li><strong>Light Energy</strong> – Energy carried by light waves.</li>
+
+<li><strong>Sound Energy</strong> – Energy transmitted through vibrations.</li>
+
+<li><strong>Nuclear Energy</strong> – Released during nuclear reactions.</li>
+
+<li><strong>Solar Energy</strong> – Energy obtained directly from the Sun.</li>
+
+<li><strong>Wind Energy</strong> – Energy obtained from moving air.</li>
+
+<li><strong>Hydroelectric Energy</strong> – Energy generated from flowing water.</li>
+
+</ul>
+
+</section>
+<section class="card">
+
+<h2>Kinetic Energy</h2>
+
+<p>
+Kinetic energy is the energy possessed by a body because of its motion. Every
+moving object, regardless of its size, possesses kinetic energy. A moving car,
+a rolling football, flowing water, blowing wind and even a flying bird all have
+kinetic energy because they are in motion.
+</p>
+
+<p>
+The amount of kinetic energy possessed by an object depends mainly on two
+factors:
+</p>
+
+<ul>
+<li><strong>Mass of the object:</strong> The greater the mass, the greater the kinetic energy, provided the velocity remains constant.</li>
+
+<li><strong>Velocity (speed) of the object:</strong> The faster an object moves, the greater its kinetic energy. Since velocity is squared in the formula, a small increase in speed produces a large increase in kinetic energy.</li>
+</ul>
+
+<div class="formula">
+KE = ½mv²
+</div>
+
+<p>
+Where:
+</p>
+
+<ul>
+<li><strong>KE</strong> = Kinetic Energy (J)</li>
+<li><strong>m</strong> = Mass (kg)</li>
+<li><strong>v</strong> = Velocity (m/s)</li>
+</ul>
+
+<h3>Characteristics of Kinetic Energy</h3>
+
+<ul>
+<li>It exists only when an object is moving.</li>
+<li>It increases as the speed of an object increases.</li>
+<li>It depends on both mass and velocity.</li>
+<li>Its SI unit is the joule (J).</li>
+<li>It can be transformed into other forms of energy.</li>
+</ul>
+
+<h3>Applications of Kinetic Energy</h3>
+
+<ul>
+<li>Flowing rivers rotate hydroelectric turbines.</li>
+<li>Wind turns windmill blades to generate electricity.</li>
+<li>Moving vehicles transport passengers and goods.</li>
+<li>Industrial machines use moving parts to perform work.</li>
+<li>Sports such as football, athletics and cycling involve kinetic energy.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Potential Energy</h2>
+
+<p>
+Potential energy is the energy possessed by an object because of its position,
+shape or condition. Unlike kinetic energy, an object does not need to be moving
+to possess potential energy.
+</p>
+
+<p>
+The most common type studied in Mechanics is <strong>gravitational potential
+energy</strong>, which depends on the height of an object above the ground.
+</p>
+
+<div class="formula">
+PE = mgh
+</div>
+
+<p>
+Where:
+</p>
+
+<ul>
+<li><strong>PE</strong> = Potential Energy (J)</li>
+<li><strong>m</strong> = Mass (kg)</li>
+<li><strong>g</strong> = Acceleration due to gravity (9.8 m/s² or 10 m/s²)</li>
+<li><strong>h</strong> = Height (m)</li>
+</ul>
+
+<h3>Factors Affecting Potential Energy</h3>
+
+<ul>
+<li>The mass of the object.</li>
+<li>The height above the ground.</li>
+<li>The value of gravitational acceleration.</li>
+</ul>
+
+<h3>Types of Potential Energy</h3>
+
+<h4>1. Gravitational Potential Energy</h4>
+
+<p>
+This is the energy possessed by an object because of its height above the Earth's
+surface. A raised stone, a book placed on a shelf and water stored behind a dam
+all possess gravitational potential energy.
+</p>
+
+<h4>2. Elastic Potential Energy</h4>
+
+<p>
+Elastic potential energy is stored in objects that can be stretched or
+compressed, such as springs, rubber bands and bows. When released, the stored
+energy changes into kinetic energy.
+</p>
+
+<h3>Applications of Potential Energy</h3>
+
+<ul>
+<li>Water stored in dams for hydroelectric power generation.</li>
+<li>Compressed springs in mechanical devices.</li>
+<li>Bows used in archery.</li>
+<li>Roller coaster rides.</li>
+<li>Clock mechanisms using wound springs.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Mechanical Energy</h2>
+
+<p>
+Mechanical energy is the total energy possessed by an object due to its motion
+and position. It is the sum of kinetic energy and potential energy.
+</p>
+
+<div class="formula">
+Mechanical Energy = Kinetic Energy + Potential Energy
+</div>
+
+<p>
+As an object moves, kinetic energy and potential energy continuously change into
+each other. For example, when a ball is thrown vertically upward, its kinetic
+energy gradually decreases while its potential energy increases. At the highest
+point, the potential energy is maximum and the kinetic energy is minimum.
+</p>
+
+<p>
+As the ball falls back to the ground, the potential energy is converted back into
+kinetic energy.
+</p>
+
+<h3>Examples of Mechanical Energy</h3>
+
+<ul>
+<li>A swinging pendulum.</li>
+<li>A moving bicycle.</li>
+<li>A roller coaster.</li>
+<li>A falling coconut.</li>
+<li>Flowing river water.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Transformation of Energy</h2>
+
+<p>
+Energy can neither be created nor destroyed. Instead, it changes from one form
+to another. This process is known as <strong>energy transformation</strong>.
+</p>
+
+<h3>Examples of Energy Transformation</h3>
+
+<ul>
+
+<li>Chemical Energy → Heat Energy (burning firewood)</li>
+
+<li>Chemical Energy → Electrical Energy (battery)</li>
+
+<li>Electrical Energy → Light Energy (electric bulb)</li>
+
+<li>Electrical Energy → Heat Energy (electric iron)</li>
+
+<li>Electrical Energy → Mechanical Energy (electric fan)</li>
+
+<li>Solar Energy → Electrical Energy (solar panels)</li>
+
+<li>Potential Energy → Kinetic Energy (falling object)</li>
+
+<li>Kinetic Energy → Electrical Energy (generator)</li>
+
+<li>Chemical Energy → Mechanical Energy (human body using food)</li>
+
+<li>Wind Energy → Electrical Energy (wind turbine)</li>
+
+</ul>
+
+<p>
+Understanding energy transformation helps engineers design machines, power
+stations and modern technology that use energy efficiently.
+</p>
+
+</section>
+<section class="card">
+
+<h2>Law of Conservation of Energy</h2>
+
+<p>
+The Law of Conservation of Energy states that <strong>energy can neither be
+created nor destroyed; it can only be transformed from one form to another.</strong>
+This means that the total amount of energy in an isolated system remains
+constant, although its form may change continuously.
+</p>
+
+<p>
+This law is one of the most important principles in Physics because it applies
+to almost every physical process in nature. Whether energy changes from
+electrical to heat, chemical to mechanical, or potential to kinetic, the total
+amount of energy before and after the transformation remains the same, provided
+no energy is lost to the surroundings.
+</p>
+
+<h3>Everyday Applications</h3>
+
+<ul>
+
+<li>In a hydroelectric power station, the potential energy of stored water is converted into kinetic energy as it falls, and finally into electrical energy by turbines and generators.</li>
+
+<li>In a moving vehicle, chemical energy stored in fuel is converted into heat energy and then into mechanical energy that moves the vehicle.</li>
+
+<li>When food is eaten, the chemical energy stored in it is converted into muscular energy, heat energy and other useful forms of energy.</li>
+
+<li>In an electric bulb, electrical energy is converted into light energy and heat energy.</li>
+
+<li>When a stretched rubber band is released, elastic potential energy changes into kinetic energy.</li>
+
+</ul>
+
+<p>
+Although some energy appears to be "lost" during these processes, it is usually
+transferred to the surroundings as heat or sound energy rather than being
+destroyed.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Power</h2>
+
+<p>
+Power is the rate at which work is done or the rate at which energy is
+transferred or converted. It tells us how quickly a machine or person performs
+work.
+</p>
+
+<div class="formula">
+
+Power = Work Done ÷ Time Taken
+
+<br><br>
+
+P = W / t
+
+</div>
+
+<p>
+Where:
+</p>
+
+<ul>
+
+<li><strong>P</strong> = Power (Watt)</li>
+
+<li><strong>W</strong> = Work Done (Joule)</li>
+
+<li><strong>t</strong> = Time (Second)</li>
+
+</ul>
+
+<h3>SI Unit of Power</h3>
+
+<p>
+The SI unit of power is the <strong>watt (W)</strong>, named after the Scottish
+engineer <strong>James Watt</strong>.
+</p>
+
+<div class="formula">
+1 Watt = 1 Joule per second (1 W = 1 J/s)
+</div>
+
+<p>
+Larger units include:
+</p>
+
+<ul>
+
+<li>1 kilowatt (kW) = 1,000 W</li>
+
+<li>1 megawatt (MW) = 1,000,000 W</li>
+
+<li>1 gigawatt (GW) = 1,000,000,000 W</li>
+
+</ul>
+
+<h3>Importance of Power</h3>
+
+<ul>
+
+<li>Helps engineers compare the performance of machines.</li>
+
+<li>Determines how quickly work can be completed.</li>
+
+<li>Used to rate electrical appliances.</li>
+
+<li>Measures the output of engines and motors.</li>
+
+<li>Helps consumers estimate electricity consumption.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Efficiency of Machines</h2>
+
+<p>
+No machine is perfectly efficient because part of the input energy is always
+lost to the surroundings, mainly through friction, heat, sound and vibration.
+</p>
+
+<p>
+Efficiency is the ratio of useful output energy (or work) to the total input
+energy (or work), usually expressed as a percentage.
+</p>
+
+<div class="formula">
+
+Efficiency = (Useful Output Energy ÷ Input Energy) × 100%
+
+</div>
+
+<h3>Causes of Energy Loss</h3>
+
+<ul>
+
+<li>Friction between moving parts.</li>
+
+<li>Heat produced during operation.</li>
+
+<li>Sound produced by machines.</li>
+
+<li>Air resistance.</li>
+
+<li>Mechanical vibration.</li>
+
+</ul>
+
+<h3>Ways of Improving Efficiency</h3>
+
+<ul>
+
+<li>Lubricating moving parts.</li>
+
+<li>Using high-quality bearings.</li>
+
+<li>Reducing friction.</li>
+
+<li>Proper maintenance of machines.</li>
+
+<li>Using modern technology and improved designs.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Renewable and Non-renewable Sources of Energy</h2>
+
+<h3>Renewable Energy Sources</h3>
+
+<p>
+Renewable energy sources are naturally replenished and can be used repeatedly
+without being exhausted.
+</p>
+
+<ul>
+
+<li>Solar energy</li>
+
+<li>Wind energy</li>
+
+<li>Hydroelectric energy</li>
+
+<li>Geothermal energy</li>
+
+<li>Biomass energy</li>
+
+<li>Tidal energy</li>
+
+</ul>
+
+<h3>Advantages</h3>
+
+<ul>
+
+<li>Environmentally friendly.</li>
+
+<li>Produce little pollution.</li>
+
+<li>Can be used continuously.</li>
+
+<li>Reduce dependence on fossil fuels.</li>
+
+</ul>
+
+<hr>
+
+<h3>Non-renewable Energy Sources</h3>
+
+<p>
+These are energy sources that exist in limited quantities and cannot be replaced
+within a short period once they are exhausted.
+</p>
+
+<ul>
+
+<li>Coal</li>
+
+<li>Petroleum (Crude Oil)</li>
+
+<li>Natural Gas</li>
+
+<li>Nuclear Fuels (e.g. Uranium)</li>
+
+</ul>
+
+<h3>Disadvantages</h3>
+
+<ul>
+
+<li>Can become exhausted.</li>
+
+<li>Cause environmental pollution.</li>
+
+<li>Contribute to climate change.</li>
+
+<li>Extraction can damage ecosystems.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Applications of Work, Energy and Power</h2>
+
+<ul>
+
+<li>Design and operation of vehicles.</li>
+
+<li>Generation of electricity in power stations.</li>
+
+<li>Construction and operation of cranes and lifts.</li>
+
+<li>Manufacturing and industrial production.</li>
+
+<li>Agricultural machines such as tractors and harvesters.</li>
+
+<li>Sports and physical fitness activities.</li>
+
+<li>Medical equipment including X-ray and MRI machines.</li>
+
+<li>Hydroelectric and wind power generation.</li>
+
+<li>Operation of household electrical appliances.</li>
+
+<li>Space exploration and rocket technology.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Important WAEC Points</h2>
+
+<ul>
+
+<li>Work is done only when a force causes displacement.</li>
+
+<li>Both work and energy are measured in joules.</li>
+
+<li>Power is measured in watts.</li>
+
+<li>Mechanical energy is the sum of kinetic and potential energy.</li>
+
+<li>Energy cannot be created or destroyed.</li>
+
+<li>Friction usually reduces the efficiency of machines.</li>
+
+<li>Renewable energy sources are naturally replenished.</li>
+
+<li>The speed of an object has a greater effect on kinetic energy than its mass because velocity is squared in the kinetic energy equation.</li>
+
+</ul>
+
+</section>
+<section class="card">
+
+<h2>Summary</h2>
+
+<p>
+Work, energy and power are fundamental concepts in Physics that explain how
+forces cause movement and how energy is transferred from one form to another.
+Whenever a force causes an object to move through a distance, work is done.
+Energy is the ability to do work, while power measures how quickly work is done.
+</p>
+
+<p>
+Mechanical energy consists of kinetic energy and potential energy. Throughout
+nature, energy is constantly transformed from one form to another, but according
+to the law of conservation of energy, the total amount of energy remains
+constant. Understanding these concepts helps us explain the operation of
+machines, vehicles, power stations and many natural phenomena.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Glossary of Important Terms</h2>
+
+<table>
+
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+
+<tr>
+<td>Work</td>
+<td>The product of force and displacement in the direction of the force.</td>
+</tr>
+
+<tr>
+<td>Energy</td>
+<td>The capacity or ability to do work.</td>
+</tr>
+
+<tr>
+<td>Power</td>
+<td>The rate at which work is done or energy is transferred.</td>
+</tr>
+
+<tr>
+<td>Kinetic Energy</td>
+<td>Energy possessed by a body due to its motion.</td>
+</tr>
+
+<tr>
+<td>Potential Energy</td>
+<td>Energy possessed because of position or configuration.</td>
+</tr>
+
+<tr>
+<td>Mechanical Energy</td>
+<td>The sum of kinetic and potential energy.</td>
+</tr>
+
+<tr>
+<td>Efficiency</td>
+<td>The percentage of input energy converted into useful output energy.</td>
+</tr>
+
+<tr>
+<td>Renewable Energy</td>
+<td>Energy obtained from sources that are naturally replenished.</td>
+</tr>
+
+<tr>
+<td>Non-renewable Energy</td>
+<td>Energy obtained from finite resources that can be exhausted.</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="card" id="quiz">
+
+<h2>Quick Self-Test</h2>
+
+<p>Test your understanding before moving to the next topic.</p>
+
+<div class="quiz-box">
+
+<p id="question">
+Loading question...
+</p>
+
+<div id="answers"></div>
+
+<button id="nextBtn">
+Next Question
+</button>
+
+<p id="score"></p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Recommended Video Lessons</h2>
+
+<ul>
+
+<li>
+<a href="https://www.youtube.com/results?search_query=Work+Energy+and+Power+Physics"
+target="_blank">
+📺 Work, Energy and Power (Introduction)
+</a>
+</li>
+
+<li>
+<a href="https://www.youtube.com/results?search_query=Kinetic+Energy+Physics"
+target="_blank">
+📺 Kinetic Energy
+</a>
+</li>
+
+<li>
+<a href="https://www.youtube.com/results?search_query=Potential+Energy+Physics"
+target="_blank">
+📺 Potential Energy
+</a>
+</li>
+
+<li>
+<a href="https://www.youtube.com/results?search_query=Law+of+Conservation+of+Energy"
+target="_blank">
+📺 Law of Conservation of Energy
+</a>
+</li>
+
+<li>
+<a href="https://www.youtube.com/results?search_query=Power+and+Efficiency+Physics"
+target="_blank">
+📺 Power and Efficiency
+</a>
+</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Did You Know?</h2>
+
+<ul>
+
+<li>The human heart continuously performs work by pumping blood throughout the body.</li>
+
+<li>Hydroelectric dams convert the potential energy of stored water into electrical energy.</li>
+
+<li>A Formula One racing car can produce power exceeding 700 kW.</li>
+
+<li>The faster an object moves, the more rapidly its kinetic energy increases because velocity is squared in the equation.</li>
+
+<li>Modern wind turbines can generate electricity for thousands of homes using only the kinetic energy of moving air.</li>
+
+</ul>
+
+</section>
+
+<footer>
+
+<h3>ACADEX Physics</h3>
+
+<p>
+Making Physics simple, interactive and enjoyable for every learner.
+</p>
+
+<p>
+© 2026 ACADEX. All Rights Reserved.
+</p>
+
+</footer>
+
+</main>
+
+<script>  // ===============================
+// ACADEX - Work, Energy & Power
+// ===============================
+
+// Smooth scroll from hero button
+function scrollToNotes() {
+    const notes = document.getElementById("notes");
+    if (notes) {
+        notes.scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+}
+
+// ===============================
+// Quiz Questions
+// ===============================
+
+const quiz = [
+
+{
+question: "1. What is work in Physics?",
+answers: [
+{text:"The ability to do work", correct:false},
+{text:"Force × Distance moved in the direction of the force", correct:true},
+{text:"Force × Time", correct:false},
+{text:"Mass × Velocity", correct:false}
+]
+},
+
+{
+question: "2. The SI unit of work is:",
+answers: [
+{text:"Newton", correct:false},
+{text:"Pascal", correct:false},
+{text:"Joule", correct:true},
+{text:"Watt", correct:false}
+]
+},
+
+{
+question: "3. Which of the following is a scalar quantity?",
+answers: [
+{text:"Force", correct:false},
+{text:"Velocity", correct:false},
+{text:"Work", correct:true},
+{text:"Acceleration", correct:false}
+]
+},
+
+{
+question: "4. Energy is the ______.",
+answers: [
+{text:"rate of doing work", correct:false},
+{text:"ability to do work", correct:true},
+{text:"product of force and time", correct:false},
+{text:"product of mass and speed", correct:false}
+]
+},
+
+{
+question: "5. The formula for kinetic energy is:",
+answers: [
+{text:"mgh", correct:false},
+{text:"½mv²", correct:true},
+{text:"Fd", correct:false},
+{text:"P = W/t", correct:false}
+]
+},
+
+{
+question: "6. Potential energy depends mainly on:",
+answers: [
+{text:"Speed", correct:false},
+{text:"Height", correct:true},
+{text:"Colour", correct:false},
+{text:"Pressure", correct:false}
+]
+},
+
+{
+question: "7. The SI unit of power is:",
+answers: [
+{text:"Joule", correct:false},
+{text:"Newton", correct:false},
+{text:"Watt", correct:true},
+{text:"Volt", correct:false}
+]
+},
+
+{
+question: "8. Which law states that energy cannot be created or destroyed?",
+answers: [
+{text:"Newton's First Law", correct:false},
+{text:"Law of Conservation of Energy", correct:true},
+{text:"Ohm's Law", correct:false},
+{text:"Hooke's Law", correct:false}
+]
+},
+
+{
+question: "9. Which of these is a renewable energy source?",
+answers: [
+{text:"Coal", correct:false},
+{text:"Petroleum", correct:false},
+{text:"Solar Energy", correct:true},
+{text:"Natural Gas", correct:false}
+]
+},
+
+{
+question: "10. Power is defined as:",
+answers: [
+{text:"Force × Distance", correct:false},
+{text:"Energy × Time", correct:false},
+{text:"Rate of doing work", correct:true},
+{text:"Mass × Acceleration", correct:false}
+]
+}
+
+];
+
+// ===============================
+// Quiz Logic
+// ===============================
+
+const questionElement = document.getElementById("question");
+const answerButtons = document.getElementById("answers");
+const nextButton = document.getElementById("nextBtn");
+const scoreText = document.getElementById("score");
+
+let currentQuestion = 0;
+let score = 0;
+
+function startQuiz(){
+
+currentQuestion = 0;
+score = 0;
+
+nextButton.innerHTML = "Next Question";
+
+showQuestion();
+
+}
+
+function showQuestion(){
+
+resetState();
+
+let current = quiz[currentQuestion];
+
+questionElement.innerHTML = current.question;
+
+current.answers.forEach(answer=>{
+
+const button = document.createElement("button");
+
+button.innerHTML = answer.text;
+
+button.classList.add("answer-btn");
+
+answerButtons.appendChild(button);
+
+if(answer.correct){
+
+button.dataset.correct = answer.correct;
+
+}
+
+button.addEventListener("click",selectAnswer);
+
+});
+
+}
+
+function resetState(){
+
+nextButton.style.display = "none";
+
+while(answerButtons.firstChild){
+
+answerButtons.removeChild(answerButtons.firstChild);
+
+}
+
+}
+
+function selectAnswer(e){
+
+const selected = e.target;
+
+const correct = selected.dataset.correct === "true";
+
+if(correct){
+
+selected.classList.add("correct");
+
+score++;
+
+}else{
+
+selected.classList.add("wrong");
+
+}
+
+Array.from(answerButtons.children).forEach(button=>{
+
+if(button.dataset.correct==="true"){
+
+button.classList.add("correct");
+
+}
+
+button.disabled = true;
+
+});
+
+nextButton.style.display="inline-block";
+
+}
+
+function showScore(){
+
+resetState();
+
+questionElement.innerHTML =
+`🎉 Quiz Completed!<br><br>Your Score: ${score} / ${quiz.length}`;
+
+let percent = (score/quiz.length)*100;
+
+if(percent>=80){
+
+scoreText.innerHTML =
+"🌟 Excellent! Outstanding performance.";
+
+}else if(percent>=60){
+
+scoreText.innerHTML =
+"👏 Good job! Keep practicing.";
+
+}else{
+
+scoreText.innerHTML =
+"📚 Keep studying and try again.";
+
+}
+
+nextButton.innerHTML="Restart Quiz";
+
+nextButton.style.display="inline-block";
+
+}
+
+function handleNext(){
+
+currentQuestion++;
+
+if(currentQuestion<quiz.length){
+
+showQuestion();
+
+}else{
+
+showScore();
+
+}
+
+}
+
+nextButton.addEventListener("click",()=>{
+
+if(currentQuestion<quiz.length){
+
+handleNext();
+
+}else{
+
+scoreText.innerHTML="";
+
+startQuiz();
+
+}
+
+});
+
+startQuiz();
+
+// ===============================
+// Reveal Animation on Scroll
+// ===============================
+
+const cards = document.querySelectorAll(".card");
+
+const observer = new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0)";
+}
+
+});
+
+},{threshold:0.15});
+
+cards.forEach(card=>observer.observe(card));
+
+// ===============================
+// Footer Year
+// ===============================
+
+const footer = document.querySelector("footer p:last-child");
+
+if(footer){
+
+footer.innerHTML = `© ${new Date().getFullYear()} ACADEX. All Rights Reserved.`;
+
+}
+
+</script>
+
+</body>
+</html>

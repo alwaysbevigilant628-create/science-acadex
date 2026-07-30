@@ -1,0 +1,2244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Organic Chemistry | ACADEX</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================================
+   ACADEX ORGANIC CHEMISTRY
+   PREMIUM SHS CHEMISTRY NOTES
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --primary:#00c6ff;
+    --primary-dark:#0072ff;
+    --dark:#08131d;
+    --dark-2:#0d2236;
+    --card:#10273b;
+    --card-2:#122f46;
+    --text:#ffffff;
+    --muted:#d6e4ef;
+    --border:#28506d;
+    --green:#21c77a;
+    --yellow:#ffc107;
+    --red:#ff5252;
+    --purple:#a855f7;
+}
+
+body{
+    background:var(--dark);
+    color:var(--text);
+    line-height:1.8;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header{
+    background:
+    radial-gradient(circle at top left,rgba(0,198,255,.35),transparent 35%),
+    linear-gradient(135deg,#00c6ff,#0072ff,#003b95);
+
+    padding:70px 20px;
+    text-align:center;
+}
+
+header .badge{
+    display:inline-block;
+    background:rgba(255,255,255,.15);
+    border:1px solid rgba(255,255,255,.3);
+    padding:7px 16px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+header h1{
+    font-size:clamp(32px,6vw,52px);
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:clamp(15px,3vw,19px);
+    opacity:.92;
+}
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav{
+    background:#0b1d2d;
+    padding:15px 10px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #21425c;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+nav::-webkit-scrollbar{
+    height:4px;
+}
+
+nav a{
+    display:inline-block;
+    color:white;
+    text-decoration:none;
+    margin:5px 8px;
+    padding:8px 12px;
+    border-radius:8px;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:var(--primary);
+    color:white;
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.card{
+    background:linear-gradient(145deg,var(--card),#0c2032);
+    padding:30px;
+    margin-bottom:30px;
+    border-radius:18px;
+    border:1px solid var(--border);
+    box-shadow:0 12px 35px rgba(0,0,0,.25);
+}
+
+.card h2{
+    color:var(--primary);
+    font-size:27px;
+    margin-bottom:18px;
+    border-bottom:1px solid #28506d;
+    padding-bottom:10px;
+}
+
+.card h3{
+    color:#7dd3fc;
+    margin-top:25px;
+    margin-bottom:10px;
+}
+
+.card h4{
+    color:#a5e8ff;
+    margin-top:18px;
+}
+
+.card p{
+    margin:10px 0;
+}
+
+.card ul,
+.card ol{
+    margin:12px 0 15px 25px;
+}
+
+.card li{
+    margin-bottom:7px;
+}
+
+/* =========================================================
+   DEFINITION BOX
+========================================================= */
+
+.definition{
+    background:#0b3b58;
+    padding:18px;
+    border-left:5px solid var(--primary);
+    border-radius:10px;
+    margin:18px 0;
+}
+
+.definition strong{
+    color:#7dd3fc;
+}
+
+/* =========================================================
+   NOTE BOX
+========================================================= */
+
+.note{
+    background:#143d2c;
+    padding:18px;
+    border-left:5px solid var(--green);
+    margin:20px 0;
+    border-radius:10px;
+}
+
+.note strong{
+    color:#65f0aa;
+}
+
+/* =========================================================
+   EXAM TIP
+========================================================= */
+
+.exam-tip{
+    background:#3d3212;
+    padding:18px;
+    border-left:5px solid var(--yellow);
+    margin:20px 0;
+    border-radius:10px;
+}
+
+.exam-tip strong{
+    color:#ffd54f;
+}
+
+/* =========================================================
+   WARNING
+========================================================= */
+
+.warning{
+    background:#4b1d1d;
+    padding:18px;
+    border-left:5px solid var(--red);
+    border-radius:10px;
+    margin:20px 0;
+}
+
+.warning strong{
+    color:#ff8585;
+}
+
+/* =========================================================
+   FORMULA BOX
+========================================================= */
+
+.formula{
+    background:#111827;
+    border:1px solid #334155;
+    padding:18px;
+    margin:18px 0;
+    border-radius:12px;
+    text-align:center;
+    font-size:20px;
+    font-weight:700;
+    color:#e0f7ff;
+    overflow-x:auto;
+}
+
+/* =========================================================
+   TABLES
+========================================================= */
+
+.table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    margin:20px 0;
+}
+
+table{
+    width:100%;
+    min-width:650px;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    border:1px solid #345;
+    padding:13px;
+    text-align:left;
+}
+
+table th{
+    background:#0072ff;
+    color:white;
+}
+
+table tr:nth-child(even){
+    background:#0d2538;
+}
+
+table tr:hover{
+    background:#153a54;
+}
+
+/* =========================================================
+   REACTION BOX
+========================================================= */
+
+.reaction{
+    background:#091b29;
+    border:1px solid #2a526e;
+    border-radius:12px;
+    padding:18px;
+    margin:18px 0;
+    overflow-x:auto;
+}
+
+.reaction-title{
+    color:#7dd3fc;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.equation{
+    font-size:18px;
+    font-weight:600;
+    text-align:center;
+    color:#fff;
+    white-space:nowrap;
+}
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+    margin:20px 0;
+}
+
+.mini-card{
+    background:var(--card-2);
+    padding:20px;
+    border-radius:14px;
+    border:1px solid var(--border);
+}
+
+.mini-card h3{
+    margin-top:0;
+}
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.btn{
+    display:inline-block;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:9px;
+    margin-top:15px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,114,255,.35);
+}
+
+/* =========================================================
+   VIDEO
+========================================================= */
+
+iframe{
+    width:100%;
+    height:400px;
+    border:none;
+    border-radius:14px;
+    margin-top:20px;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+    background:#061018;
+    text-align:center;
+    padding:35px 20px;
+    margin-top:50px;
+    border-top:1px solid #18364c;
+}
+
+footer h3{
+    color:var(--primary);
+    margin-bottom:8px;
+}
+
+footer p{
+    color:#cbd5e1;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:700px){
+
+    .container{
+        width:94%;
+        padding:25px 0;
+    }
+
+    .card{
+        padding:20px;
+        border-radius:14px;
+    }
+
+    .card h2{
+        font-size:23px;
+    }
+
+    .card h3{
+        font-size:18px;
+    }
+
+    iframe{
+        height:240px;
+    }
+
+    .formula{
+        font-size:16px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- =======================================================
+     HEADER
+======================================================= -->
+
+<header>
+
+    <div class="badge">ACADEX • SHS CHEMISTRY</div>
+
+    <h1>Organic Chemistry</h1>
+
+    <p>
+        Complete SHS 1–3 Learning Notes for WASSCE &amp; WASSCE Revision
+    </p>
+
+</header>
+
+
+<!-- =======================================================
+     NAVIGATION
+======================================================= -->
+
+<nav>
+
+    <a href="#intro">Introduction</a>
+    <a href="#carbon">Carbon</a>
+    <a href="#hydrocarbons">Hydrocarbons</a>
+    <a href="#homologous">Homologous Series</a>
+    <a href="#naming">IUPAC Naming</a>
+    <a href="#isomerism">Isomerism</a>
+    <a href="#alcohols">Alcohols</a>
+    <a href="#acids">Carboxylic Acids</a>
+    <a href="#esters">Esters</a>
+    <a href="#polymers">Polymers</a>
+    <a href="#crude">Crude Oil</a>
+    <a href="#revision">Revision</a>
+
+</nav>
+
+
+<div class="container">
+
+
+<!-- =======================================================
+     INTRODUCTION
+======================================================= -->
+
+<section class="card" id="intro">
+
+    <h2>1. Introduction to Organic Chemistry</h2>
+
+    <div class="definition">
+
+        <strong>Definition:</strong>
+
+        Organic chemistry is the branch of chemistry that deals mainly
+        with carbon compounds, especially compounds containing carbon
+        and hydrogen.
+
+    </div>
+
+    <p>
+        Carbon is able to form a very large number of compounds.
+        This is because of its special chemical properties.
+    </p>
+
+    <h3>Why is carbon able to form many compounds?</h3>
+
+    <ul>
+
+        <li>
+            <strong>Tetravalency:</strong>
+            Carbon has four valence electrons and can form four covalent bonds.
+        </li>
+
+        <li>
+            <strong>Catenation:</strong>
+            Carbon atoms can bond to one another to form chains and rings.
+        </li>
+
+        <li>
+            Carbon forms single, double and triple covalent bonds.
+        </li>
+
+        <li>
+            Carbon can combine with elements such as hydrogen,
+            oxygen, nitrogen, sulfur and halogens.
+        </li>
+
+        <li>
+            Carbon forms stable covalent bonds with many elements.
+        </li>
+
+    </ul>
+
+    <h3>Importance of Organic Chemistry</h3>
+
+    <div class="grid">
+
+        <div class="mini-card">
+            <h3>Medicine</h3>
+            <p>Organic compounds are used in the manufacture of medicines and drugs.</p>
+        </div>
+
+        <div class="mini-card">
+            <h3>Fuel</h3>
+            <p>Many fuels such as petrol, diesel and natural gas contain hydrocarbons.</p>
+        </div>
+
+        <div class="mini-card">
+            <h3>Plastics</h3>
+            <p>Many plastics are produced from organic compounds.</p>
+        </div>
+
+        <div class="mini-card">
+            <h3>Agriculture</h3>
+            <p>Organic compounds are used in pesticides, herbicides and other agricultural chemicals.</p>
+        </div>
+
+    </div>
+
+    <div class="exam-tip">
+
+        <strong>WASSCE Tip:</strong>
+
+        Remember the two major properties of carbon:
+
+        <strong>tetravalency</strong> and <strong>catenation</strong>.
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     CARBON
+======================================================= -->
+
+<section class="card" id="carbon">
+
+    <h2>2. Carbon and Its Bonding</h2>
+
+    <p>
+        Carbon has atomic number 6 and an electronic configuration of
+        2,4. It therefore has four electrons in its outermost shell.
+    </p>
+
+    <div class="formula">
+        Carbon: 1s² 2s² 2p²
+    </div>
+
+    <h3>Covalent Bonding in Carbon Compounds</h3>
+
+    <p>
+        Carbon usually forms covalent bonds by sharing electrons with
+        other atoms.
+    </p>
+
+    <h3>Types of Carbon-Carbon Bonds</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Bond</th>
+                <th>Example</th>
+                <th>Description</th>
+            </tr>
+
+            <tr>
+                <td>C–C</td>
+                <td>Ethane</td>
+                <td>Single covalent bond</td>
+            </tr>
+
+            <tr>
+                <td>C=C</td>
+                <td>Ethene</td>
+                <td>Double covalent bond</td>
+            </tr>
+
+            <tr>
+                <td>C≡C</td>
+                <td>Ethyne</td>
+                <td>Triple covalent bond</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     HYDROCARBONS
+======================================================= -->
+
+<section class="card" id="hydrocarbons">
+
+    <h2>3. Hydrocarbons</h2>
+
+    <div class="definition">
+
+        <strong>Definition:</strong>
+
+        Hydrocarbons are organic compounds containing only carbon and hydrogen.
+
+    </div>
+
+    <h3>Classification of Hydrocarbons</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Family</th>
+                <th>Bond</th>
+                <th>Nature</th>
+                <th>General Formula</th>
+            </tr>
+
+            <tr>
+                <td>Alkanes</td>
+                <td>C–C</td>
+                <td>Saturated</td>
+                <td>C<sub>n</sub>H<sub>2n+2</sub></td>
+            </tr>
+
+            <tr>
+                <td>Alkenes</td>
+                <td>C=C</td>
+                <td>Unsaturated</td>
+                <td>C<sub>n</sub>H<sub>2n</sub></td>
+            </tr>
+
+            <tr>
+                <td>Alkynes</td>
+                <td>C≡C</td>
+                <td>Unsaturated</td>
+                <td>C<sub>n</sub>H<sub>2n-2</sub></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Alkanes</h3>
+
+    <div class="definition">
+
+        Alkanes are saturated hydrocarbons containing carbon-carbon
+        single bonds only.
+
+    </div>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Alkane</th>
+                <th>Formula</th>
+            </tr>
+
+            <tr>
+                <td>Methane</td>
+                <td>CH<sub>4</sub></td>
+            </tr>
+
+            <tr>
+                <td>Ethane</td>
+                <td>C<sub>2</sub>H<sub>6</sub></td>
+            </tr>
+
+            <tr>
+                <td>Propane</td>
+                <td>C<sub>3</sub>H<sub>8</sub></td>
+            </tr>
+
+            <tr>
+                <td>Butane</td>
+                <td>C<sub>4</sub>H<sub>10</sub></td>
+            </tr>
+
+            <tr>
+                <td>Pentane</td>
+                <td>C<sub>5</sub>H<sub>12</sub></td>
+            </tr>
+
+            <tr>
+                <td>Hexane</td>
+                <td>C<sub>6</sub>H<sub>14</sub></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Combustion of Alkanes</h3>
+
+    <p>
+        Complete combustion occurs when there is sufficient oxygen.
+    </p>
+
+    <div class="reaction">
+
+        <div class="reaction-title">Example: Combustion of Methane</div>
+
+        <div class="equation">
+            CH₄ + 2O₂ → CO₂ + 2H₂O
+        </div>
+
+    </div>
+
+    <div class="warning">
+
+        <strong>Incomplete combustion:</strong>
+
+        When oxygen is insufficient, carbon monoxide and/or carbon
+        (soot) may be formed.
+
+    </div>
+
+
+    <h3>Alkenes</h3>
+
+    <div class="definition">
+
+        Alkenes are unsaturated hydrocarbons containing at least one
+        carbon-carbon double bond.
+
+    </div>
+
+    <p>
+        The first few members are ethene, propene, butene and pentene.
+    </p>
+
+    <div class="reaction">
+
+        <div class="reaction-title">Addition of Hydrogen to Ethene</div>
+
+        <div class="equation">
+            C₂H₄ + H₂ → C₂H₆
+        </div>
+
+        <p>
+            Catalyst: nickel
+        </p>
+
+    </div>
+
+
+    <h3>Test for Unsaturation</h3>
+
+    <p>
+        Alkenes can be tested using bromine water.
+    </p>
+
+    <div class="note">
+
+        <strong>Observation:</strong>
+
+        Bromine water changes from orange/brown to colourless when
+        an alkene is present.
+
+    </div>
+
+
+    <h3>Polymerisation of Alkenes</h3>
+
+    <p>
+        Many alkene molecules can join together to form a large
+        molecule called a polymer.
+    </p>
+
+    <div class="reaction">
+
+        <div class="reaction-title">Example: Ethene Polymerisation</div>
+
+        <div class="equation">
+            nCH₂=CH₂ → (–CH₂–CH₂–)ₙ
+        </div>
+
+        <p>
+            The polymer formed is <strong>polyethene (polyethylene)</strong>.
+        </p>
+
+    </div>
+
+
+    <h3>Alkynes</h3>
+
+    <div class="definition">
+
+        Alkynes are unsaturated hydrocarbons containing at least one
+        carbon-carbon triple bond.
+
+    </div>
+
+    <p>
+        The simplest alkyne is ethyne, C₂H₂.
+    </p>
+
+    <div class="formula">
+        General Formula: C<sub>n</sub>H<sub>2n−2</sub>
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     HOMOLOGOUS SERIES
+======================================================= -->
+
+<section class="card" id="homologous">
+
+    <h2>4. Homologous Series</h2>
+
+    <div class="definition">
+
+        A homologous series is a family of organic compounds with
+        the same functional group, the same general formula and
+        similar chemical properties.
+
+    </div>
+
+    <h3>Characteristics</h3>
+
+    <ol>
+
+        <li>Members have the same functional group.</li>
+
+        <li>Members have the same general formula.</li>
+
+        <li>Successive members differ by CH₂.</li>
+
+        <li>Members have similar chemical properties.</li>
+
+        <li>Physical properties change gradually as molecular mass increases.</li>
+
+    </ol>
+
+    <h3>Examples</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Series</th>
+                <th>General Formula</th>
+                <th>Functional Group</th>
+            </tr>
+
+            <tr>
+                <td>Alkanes</td>
+                <td>C<sub>n</sub>H<sub>2n+2</sub></td>
+                <td>C–C</td>
+            </tr>
+
+            <tr>
+                <td>Alkenes</td>
+                <td>C<sub>n</sub>H<sub>2n</sub></td>
+                <td>C=C</td>
+            </tr>
+
+            <tr>
+                <td>Alkynes</td>
+                <td>C<sub>n</sub>H<sub>2n−2</sub></td>
+                <td>C≡C</td>
+            </tr>
+
+            <tr>
+                <td>Alcohols</td>
+                <td>C<sub>n</sub>H<sub>2n+1</sub>OH</td>
+                <td>–OH</td>
+            </tr>
+
+            <tr>
+                <td>Carboxylic Acids</td>
+                <td>C<sub>n</sub>H<sub>2n+1</sub>COOH</td>
+                <td>–COOH</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="exam-tip">
+
+        <strong>Exam Tip:</strong>
+
+        Successive members of a homologous series differ by
+        <strong>CH₂</strong>, not CH₃.
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     FUNCTIONAL GROUPS
+======================================================= -->
+
+<section class="card">
+
+    <h2>5. Functional Groups</h2>
+
+    <div class="definition">
+
+        A functional group is an atom or group of atoms responsible
+        for the characteristic chemical reactions of an organic compound.
+
+    </div>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Functional Group</th>
+                <th>Family</th>
+                <th>Example</th>
+            </tr>
+
+            <tr>
+                <td>–OH</td>
+                <td>Alcohol</td>
+                <td>Ethanol</td>
+            </tr>
+
+            <tr>
+                <td>–COOH</td>
+                <td>Carboxylic acid</td>
+                <td>Ethanoic acid</td>
+            </tr>
+
+            <tr>
+                <td>–CHO</td>
+                <td>Aldehyde</td>
+                <td>Ethanal</td>
+            </tr>
+
+            <tr>
+                <td>&gt;C=O</td>
+                <td>Ketone</td>
+                <td>Propanone</td>
+            </tr>
+
+            <tr>
+                <td>–COO–</td>
+                <td>Ester</td>
+                <td>Ethyl ethanoate</td>
+            </tr>
+
+            <tr>
+                <td>–NH₂</td>
+                <td>Amine</td>
+                <td>Methylamine</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     IUPAC NAMING
+======================================================= -->
+
+<section class="card" id="naming">
+
+    <h2>6. IUPAC Naming of Organic Compounds</h2>
+
+    <p>
+        IUPAC provides internationally accepted rules for naming
+        organic compounds.
+    </p>
+
+    <h3>Basic Carbon-Chain Prefixes</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Number of Carbon Atoms</th>
+                <th>Prefix</th>
+            </tr>
+
+            <tr><td>1</td><td>Meth-</td></tr>
+            <tr><td>2</td><td>Eth-</td></tr>
+            <tr><td>3</td><td>Prop-</td></tr>
+            <tr><td>4</td><td>But-</td></tr>
+            <tr><td>5</td><td>Pent-</td></tr>
+            <tr><td>6</td><td>Hex-</td></tr>
+            <tr><td>7</td><td>Hept-</td></tr>
+            <tr><td>8</td><td>Oct-</td></tr>
+            <tr><td>9</td><td>Non-</td></tr>
+            <tr><td>10</td><td>Dec-</td></tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Suffixes</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Family</th>
+                <th>Suffix</th>
+                <th>Example</th>
+            </tr>
+
+            <tr>
+                <td>Alkane</td>
+                <td>-ane</td>
+                <td>Ethane</td>
+            </tr>
+
+            <tr>
+                <td>Alkene</td>
+                <td>-ene</td>
+                <td>Ethene</td>
+            </tr>
+
+            <tr>
+                <td>Alkyne</td>
+                <td>-yne</td>
+                <td>Ethyne</td>
+            </tr>
+
+            <tr>
+                <td>Alcohol</td>
+                <td>-ol</td>
+                <td>Ethanol</td>
+            </tr>
+
+            <tr>
+                <td>Carboxylic acid</td>
+                <td>-oic acid</td>
+                <td>Ethanoic acid</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Steps for Naming</h3>
+
+    <ol>
+
+        <li>Find the longest continuous carbon chain.</li>
+
+        <li>Identify the main functional group.</li>
+
+        <li>Identify the type of carbon-carbon bonding.</li>
+
+        <li>Number the carbon chain appropriately.</li>
+
+        <li>Identify substituents.</li>
+
+        <li>Assign numbers to substituents where necessary.</li>
+
+        <li>Combine the prefix, position and suffix to form the name.</li>
+
+    </ol>
+
+
+    <h3>Examples</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Formula</th>
+                <th>IUPAC Name</th>
+            </tr>
+
+            <tr>
+                <td>CH₄</td>
+                <td>Methane</td>
+            </tr>
+
+            <tr>
+                <td>C₂H₆</td>
+                <td>Ethane</td>
+            </tr>
+
+            <tr>
+                <td>C₃H₈</td>
+                <td>Propane</td>
+            </tr>
+
+            <tr>
+                <td>C₄H₁₀</td>
+                <td>Butane</td>
+            </tr>
+
+            <tr>
+                <td>C₂H₄</td>
+                <td>Ethene</td>
+            </tr>
+
+            <tr>
+                <td>C₂H₂</td>
+                <td>Ethyne</td>
+            </tr>
+
+            <tr>
+                <td>C₂H₅OH</td>
+                <td>Ethanol</td>
+            </tr>
+
+            <tr>
+                <td>CH₃COOH</td>
+                <td>Ethanoic acid</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     ISOMERISM
+======================================================= -->
+
+<section class="card" id="isomerism">
+
+    <h2>7. Isomerism</h2>
+
+    <div class="definition">
+
+        Isomerism is the phenomenon in which compounds have the same
+        molecular formula but different structural formulae or
+        different arrangements of atoms.
+
+    </div>
+
+    <h3>Structural Isomerism</h3>
+
+    <p>
+        Structural isomers have the same molecular formula but
+        different structural arrangements of atoms.
+    </p>
+
+    <h3>Example: C₄H₁₀</h3>
+
+    <div class="grid">
+
+        <div class="mini-card">
+
+            <h3>Butane</h3>
+
+            <p>
+                CH₃–CH₂–CH₂–CH₃
+            </p>
+
+        </div>
+
+        <div class="mini-card">
+
+            <h3>2-Methylpropane</h3>
+
+            <p>
+                (CH₃)₃CH
+            </p>
+
+        </div>
+
+    </div>
+
+    <p>
+        Both compounds have the molecular formula C₄H₁₀ but different
+        structural arrangements.
+    </p>
+
+    <h3>Other Types</h3>
+
+    <ul>
+
+        <li>
+            <strong>Positional isomerism:</strong>
+            the position of a functional group or multiple bond differs.
+        </li>
+
+        <li>
+            <strong>Functional group isomerism:</strong>
+            compounds have the same molecular formula but different functional groups.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<!-- =======================================================
+     ALCOHOLS
+======================================================= -->
+
+<section class="card" id="alcohols">
+
+    <h2>8. Alcohols</h2>
+
+    <div class="definition">
+
+        Alcohols are organic compounds containing the hydroxyl
+        functional group, –OH, attached to a carbon atom.
+
+    </div>
+
+    <div class="formula">
+        General Formula: C<sub>n</sub>H<sub>2n+1</sub>OH
+    </div>
+
+    <h3>Examples</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Alcohol</th>
+                <th>Formula</th>
+            </tr>
+
+            <tr>
+                <td>Methanol</td>
+                <td>CH₃OH</td>
+            </tr>
+
+            <tr>
+                <td>Ethanol</td>
+                <td>C₂H₅OH</td>
+            </tr>
+
+            <tr>
+                <td>Propanol</td>
+                <td>C₃H₇OH</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Preparation of Ethanol</h3>
+
+    <h4>1. Fermentation</h4>
+
+    <p>
+        Ethanol can be produced by fermentation of sugars using
+        microorganisms such as yeast under suitable conditions.
+    </p>
+
+    <div class="reaction">
+
+        <div class="reaction-title">Fermentation Equation</div>
+
+        <div class="equation">
+            C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂
+        </div>
+
+    </div>
+
+    <h4>2. Hydration of Ethene</h4>
+
+    <p>
+        Ethene reacts with steam in the presence of a suitable
+        catalyst to produce ethanol.
+    </p>
+
+    <div class="reaction">
+
+        <div class="equation">
+            C₂H₄ + H₂O → C₂H₅OH
+        </div>
+
+    </div>
+
+
+    <h3>Uses of Ethanol</h3>
+
+    <ul>
+
+        <li>Used as a solvent.</li>
+        <li>Used in the manufacture of chemicals.</li>
+        <li>Used as a fuel or fuel component.</li>
+        <li>Used in some laboratory processes.</li>
+
+    </ul>
+
+</section>
+
+
+<!-- =======================================================
+     CARBOXYLIC ACIDS
+======================================================= -->
+
+<section class="card" id="acids">
+
+    <h2>9. Carboxylic Acids</h2>
+
+    <div class="definition">
+
+        Carboxylic acids are organic compounds containing the
+        carboxyl functional group, –COOH.
+
+    </div>
+
+    <h3>Examples</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Common Name</th>
+                <th>IUPAC Name</th>
+                <th>Formula</th>
+            </tr>
+
+            <tr>
+                <td>Formic acid</td>
+                <td>Methanoic acid</td>
+                <td>HCOOH</td>
+            </tr>
+
+            <tr>
+                <td>Acetic acid</td>
+                <td>Ethanoic acid</td>
+                <td>CH₃COOH</td>
+            </tr>
+
+            <tr>
+                <td>Propionic acid</td>
+                <td>Propanoic acid</td>
+                <td>C₂H₅COOH</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Reaction with Metals</h3>
+
+    <p>
+        Carboxylic acids react with some reactive metals to form
+        a salt and hydrogen gas.
+    </p>
+
+    <div class="reaction">
+
+        <div class="equation">
+            2CH₃COOH + 2Na → 2CH₃COONa + H₂
+        </div>
+
+    </div>
+
+
+    <h3>Reaction with Carbonates</h3>
+
+    <p>
+        Carboxylic acids react with carbonates to produce a salt,
+        water and carbon dioxide.
+    </p>
+
+    <div class="reaction">
+
+        <div class="equation">
+            2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     ESTERS
+======================================================= -->
+
+<section class="card" id="esters">
+
+    <h2>10. Esters</h2>
+
+    <div class="definition">
+
+        Esters are organic compounds containing the functional group
+        –COO–. Many esters have pleasant fruity smells.
+
+    </div>
+
+    <h3>Esterification</h3>
+
+    <p>
+        An ester can be produced by reacting an alcohol with a
+        carboxylic acid in the presence of concentrated sulfuric acid
+        and heat.
+    </p>
+
+    <div class="reaction">
+
+        <div class="reaction-title">
+            Ethanol + Ethanoic Acid
+        </div>
+
+        <div class="equation">
+            CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
+        </div>
+
+        <p>
+            Products: Ethyl ethanoate + water
+        </p>
+
+    </div>
+
+    <h3>Uses of Esters</h3>
+
+    <ul>
+
+        <li>Perfumes and fragrances.</li>
+
+        <li>Flavourings.</li>
+
+        <li>Solvents.</li>
+
+        <li>Manufacture of some polymers and materials.</li>
+
+    </ul>
+
+</section>
+
+
+<!-- =======================================================
+     CRUDE OIL
+======================================================= -->
+
+<section class="card" id="crude">
+
+    <h2>11. Crude Oil and Fractional Distillation</h2>
+
+    <div class="definition">
+
+        Crude oil is a naturally occurring mixture of hydrocarbons
+        found beneath the Earth's surface.
+
+    </div>
+
+    <h3>Fractional Distillation</h3>
+
+    <p>
+        Crude oil is separated into fractions based mainly on
+        differences in boiling points.
+    </p>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Fraction</th>
+                <th>Approximate Main Use</th>
+            </tr>
+
+            <tr>
+                <td>Refinery gases</td>
+                <td>Cooking gas and heating</td>
+            </tr>
+
+            <tr>
+                <td>Petrol</td>
+                <td>Fuel for cars</td>
+            </tr>
+
+            <tr>
+                <td>Naphtha</td>
+                <td>Petrochemical feedstock</td>
+            </tr>
+
+            <tr>
+                <td>Kerosene</td>
+                <td>Jet fuel and heating</td>
+            </tr>
+
+            <tr>
+                <td>Diesel oil</td>
+                <td>Fuel for diesel engines</td>
+            </tr>
+
+            <tr>
+                <td>Lubricating fractions</td>
+                <td>Lubricants and related products</td>
+            </tr>
+
+            <tr>
+                <td>Bitumen</td>
+                <td>Road construction</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Cracking</h3>
+
+    <div class="definition">
+
+        Cracking is the breaking down of large hydrocarbon molecules
+        into smaller, more useful molecules.
+
+    </div>
+
+    <p>
+        Cracking can produce smaller alkanes and alkenes.
+    </p>
+
+    <div class="reaction">
+
+        <div class="equation">
+            Long-chain hydrocarbon → smaller alkane + alkene
+        </div>
+
+    </div>
+
+    <div class="exam-tip">
+
+        <strong>WASSCE Tip:</strong>
+
+        Cracking is important because it produces more useful
+        short-chain hydrocarbons and alkenes used as chemical
+        feedstocks.
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     POLYMERS
+======================================================= -->
+
+<section class="card" id="polymers">
+
+    <h2>12. Polymers</h2>
+
+    <div class="definition">
+
+        A polymer is a very large molecule formed from many
+        repeating smaller molecules called monomers.
+
+    </div>
+
+    <h3>Important Terms</h3>
+
+    <ul>
+
+        <li>
+            <strong>Monomer:</strong>
+            a small molecule that joins with others to form a polymer.
+        </li>
+
+        <li>
+            <strong>Polymer:</strong>
+            a large molecule made up of repeating units.
+        </li>
+
+        <li>
+            <strong>Polymerisation:</strong>
+            the chemical process by which monomers join to form polymers.
+        </li>
+
+    </ul>
+
+
+    <h3>Addition Polymerisation</h3>
+
+    <p>
+        Addition polymerisation occurs when unsaturated monomers,
+        usually alkenes, join together without eliminating a small molecule.
+    </p>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Monomer</th>
+                <th>Polymer</th>
+            </tr>
+
+            <tr>
+                <td>Ethene</td>
+                <td>Polyethene</td>
+            </tr>
+
+            <tr>
+                <td>Propene</td>
+                <td>Polypropene</td>
+            </tr>
+
+            <tr>
+                <td>Chloroethene</td>
+                <td>PVC</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <h3>Environmental Problems of Plastics</h3>
+
+    <ul>
+
+        <li>Many plastics decompose slowly.</li>
+
+        <li>Plastic waste can block drainage systems.</li>
+
+        <li>Improper disposal can pollute land and water.</li>
+
+        <li>Burning some plastics can release harmful substances.</li>
+
+    </ul>
+
+</section>
+
+
+<!-- =======================================================
+     PREPARATION SUMMARY
+======================================================= -->
+
+<section class="card">
+
+    <h2>13. Preparation of Important Organic Compounds</h2>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Compound/Family</th>
+                <th>Method</th>
+            </tr>
+
+            <tr>
+                <td>Alkanes</td>
+                <td>Fractional distillation of crude oil; hydrogenation of alkenes</td>
+            </tr>
+
+            <tr>
+                <td>Alkenes</td>
+                <td>Cracking of hydrocarbons; dehydration of alcohols</td>
+            </tr>
+
+            <tr>
+                <td>Alkynes</td>
+                <td>Suitable reactions involving calcium carbide and other industrial methods</td>
+            </tr>
+
+            <tr>
+                <td>Ethanol</td>
+                <td>Fermentation; hydration of ethene</td>
+            </tr>
+
+            <tr>
+                <td>Esters</td>
+                <td>Esterification of alcohols and carboxylic acids</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     CHEMICAL PROPERTIES
+======================================================= -->
+
+<section class="card">
+
+    <h2>14. Chemical Properties at a Glance</h2>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Family</th>
+                <th>Important Reaction</th>
+                <th>Key Point</th>
+            </tr>
+
+            <tr>
+                <td>Alkanes</td>
+                <td>Substitution</td>
+                <td>Relatively less reactive because of strong C–C and C–H bonds</td>
+            </tr>
+
+            <tr>
+                <td>Alkenes</td>
+                <td>Addition</td>
+                <td>Double bond makes them more reactive</td>
+            </tr>
+
+            <tr>
+                <td>Alkynes</td>
+                <td>Addition</td>
+                <td>Triple bond allows addition reactions</td>
+            </tr>
+
+            <tr>
+                <td>Alcohols</td>
+                <td>Oxidation / combustion</td>
+                <td>Contain –OH</td>
+            </tr>
+
+            <tr>
+                <td>Carboxylic acids</td>
+                <td>Neutralisation</td>
+                <td>Contain –COOH</td>
+            </tr>
+
+            <tr>
+                <td>Esters</td>
+                <td>Hydrolysis</td>
+                <td>Often have characteristic fruity odours</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     ORGANIC REACTION SUMMARY
+======================================================= -->
+
+<section class="card">
+
+    <h2>15. Important Organic Reactions to Remember</h2>
+
+    <div class="reaction">
+
+        <div class="reaction-title">Combustion</div>
+
+        <div class="equation">
+            Hydrocarbon + Oxygen → Carbon dioxide + Water
+        </div>
+
+    </div>
+
+
+    <div class="reaction">
+
+        <div class="reaction-title">Alkene Hydrogenation</div>
+
+        <div class="equation">
+            Alkene + H₂ → Alkane
+        </div>
+
+    </div>
+
+
+    <div class="reaction">
+
+        <div class="reaction-title">Alkene Hydration</div>
+
+        <div class="equation">
+            Alkene + H₂O → Alcohol
+        </div>
+
+    </div>
+
+
+    <div class="reaction">
+
+        <div class="reaction-title">Esterification</div>
+
+        <div class="equation">
+            Alcohol + Carboxylic Acid ⇌ Ester + Water
+        </div>
+
+    </div>
+
+
+    <div class="reaction">
+
+        <div class="reaction-title">Cracking</div>
+
+        <div class="equation">
+            Long-chain Hydrocarbon → Smaller Hydrocarbons
+        </div>
+
+    </div>
+
+
+    <div class="reaction">
+
+        <div class="reaction-title">Addition Polymerisation</div>
+
+        <div class="equation">
+            Many Alkene Molecules → Polymer
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     TESTS
+======================================================= -->
+
+<section class="card">
+
+    <h2>16. Important Tests in Organic Chemistry</h2>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Substance / Property</th>
+                <th>Test</th>
+                <th>Observation</th>
+            </tr>
+
+            <tr>
+                <td>Unsaturation</td>
+                <td>Add bromine water</td>
+                <td>Orange/brown colour disappears</td>
+            </tr>
+
+            <tr>
+                <td>Carboxylic acid</td>
+                <td>Add carbonate</td>
+                <td>Effervescence due to CO₂</td>
+            </tr>
+
+            <tr>
+                <td>Combustion</td>
+                <td>Burn substance where appropriate</td>
+                <td>Products depend on availability of oxygen</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     ENVIRONMENT
+======================================================= -->
+
+<section class="card">
+
+    <h2>17. Environmental Effects of Organic Compounds</h2>
+
+    <ul>
+
+        <li>
+            Burning fossil fuels releases carbon dioxide,
+            a greenhouse gas.
+        </li>
+
+        <li>
+            Incomplete combustion can produce poisonous carbon monoxide.
+        </li>
+
+        <li>
+            Oil spills can damage aquatic and terrestrial ecosystems.
+        </li>
+
+        <li>
+            Improper disposal of plastics contributes to pollution.
+        </li>
+
+        <li>
+            Some hydrocarbon emissions contribute to air pollution.
+        </li>
+
+    </ul>
+
+    <div class="note">
+
+        <strong>Remember:</strong>
+
+        Organic chemistry is not only about reactions in the laboratory.
+        Organic compounds are important in energy, medicine, agriculture,
+        materials and everyday life.
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     EXAM QUESTIONS
+======================================================= -->
+
+<section class="card">
+
+    <h2>18. WASSCE-Style Quick Questions</h2>
+
+    <h3>Question 1</h3>
+
+    <p>
+        What is a hydrocarbon?
+    </p>
+
+    <div class="note">
+
+        <strong>Answer:</strong>
+
+        A hydrocarbon is an organic compound containing only carbon
+        and hydrogen.
+
+    </div>
+
+
+    <h3>Question 2</h3>
+
+    <p>
+        State two reasons why carbon forms many compounds.
+    </p>
+
+    <div class="note">
+
+        <strong>Answer:</strong>
+
+        Carbon shows tetravalency and catenation.
+
+    </div>
+
+
+    <h3>Question 3</h3>
+
+    <p>
+        What is the general formula of an alkane?
+    </p>
+
+    <div class="formula">
+        C<sub>n</sub>H<sub>2n+2</sub>
+    </div>
+
+
+    <h3>Question 4</h3>
+
+    <p>
+        Which type of hydrocarbon decolourises bromine water?
+    </p>
+
+    <div class="note">
+
+        <strong>Answer:</strong>
+
+        An unsaturated hydrocarbon such as an alkene.
+
+    </div>
+
+
+    <h3>Question 5</h3>
+
+    <p>
+        What is the difference between a monomer and a polymer?
+    </p>
+
+    <div class="note">
+
+        <strong>Answer:</strong>
+
+        A monomer is a small molecule that can join with other
+        monomers, while a polymer is a large molecule made from
+        repeating monomer units.
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     REVISION SUMMARY
+======================================================= -->
+
+<section class="card" id="revision">
+
+    <h2>19. WASSCE Revision Summary</h2>
+
+    <ul>
+
+        <li>Organic chemistry deals mainly with carbon compounds.</li>
+
+        <li>Carbon is tetravalent.</li>
+
+        <li>Catenation is the ability of carbon atoms to bond to one another.</li>
+
+        <li>Hydrocarbons contain only carbon and hydrogen.</li>
+
+        <li>Alkanes are saturated hydrocarbons.</li>
+
+        <li>Alkenes contain carbon-carbon double bonds.</li>
+
+        <li>Alkynes contain carbon-carbon triple bonds.</li>
+
+        <li>Alkanes have the general formula CₙH₂ₙ₊₂.</li>
+
+        <li>Alkenes have the general formula CₙH₂ₙ.</li>
+
+        <li>Alkynes have the general formula CₙH₂ₙ₋₂.</li>
+
+        <li>Successive members of a homologous series differ by CH₂.</li>
+
+        <li>Functional groups determine characteristic chemical reactions.</li>
+
+        <li>Alkenes undergo addition reactions.</li>
+
+        <li>Alkanes commonly undergo substitution reactions.</li>
+
+        <li>Alkenes decolourise bromine water.</li>
+
+        <li>Ethanol can be prepared by fermentation.</li>
+
+        <li>Carboxylic acids contain the –COOH functional group.</li>
+
+        <li>Esters can be formed by esterification.</li>
+
+        <li>Crude oil is separated by fractional distillation.</li>
+
+        <li>Cracking produces smaller hydrocarbons, including alkenes.</li>
+
+        <li>Polymers are large molecules made from repeating units.</li>
+
+        <li>Complete combustion of hydrocarbons produces carbon dioxide and water.</li>
+
+        <li>Incomplete combustion can produce carbon monoxide and/or carbon.</li>
+
+    </ul>
+
+</section>
+
+
+<!-- =======================================================
+     MEMORY TABLE
+======================================================= -->
+
+<section class="card">
+
+    <h2>20. Organic Chemistry Memory Table</h2>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Remember</th>
+                <th>Key Information</th>
+            </tr>
+
+            <tr>
+                <td>Alkane</td>
+                <td>Single bond → saturated → CₙH₂ₙ₊₂</td>
+            </tr>
+
+            <tr>
+                <td>Alkene</td>
+                <td>Double bond → unsaturated → CₙH₂ₙ</td>
+            </tr>
+
+            <tr>
+                <td>Alkyne</td>
+                <td>Triple bond → unsaturated → CₙH₂ₙ₋₂</td>
+            </tr>
+
+            <tr>
+                <td>Alcohol</td>
+                <td>–OH → suffix “-ol”</td>
+            </tr>
+
+            <tr>
+                <td>Carboxylic acid</td>
+                <td>–COOH → suffix “-oic acid”</td>
+            </tr>
+
+            <tr>
+                <td>Alkene test</td>
+                <td>Bromine water → decolourisation</td>
+            </tr>
+
+            <tr>
+                <td>Esterification</td>
+                <td>Alcohol + Acid → Ester + Water</td>
+            </tr>
+
+            <tr>
+                <td>Polymerisation</td>
+                <td>Many monomers → Polymer</td>
+            </tr>
+
+            <tr>
+                <td>Cracking</td>
+                <td>Large hydrocarbons → Smaller hydrocarbons</td>
+            </tr>
+
+            <tr>
+                <td>Fractional distillation</td>
+                <td>Separates crude oil into fractions according to boiling points</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =======================================================
+     VIDEOS
+======================================================= -->
+
+<section class="card" id="videos">
+
+    <h2>21. Recommended Video Lessons</h2>
+
+    <p>
+        Use video lessons alongside these notes to strengthen your
+        understanding of structures, reactions and mechanisms.
+    </p>
+
+    <iframe
+        src="https://www.youtube.com/embed/4xM1A8QqQ7k"
+        title="Organic Chemistry Introduction"
+        allowfullscreen>
+    </iframe>
+
+    <iframe
+        src="https://www.youtube.com/embed/LwRk4v4P9dQ"
+        title="Hydrocarbons"
+        allowfullscreen>
+    </iframe>
+
+    <iframe
+        src="https://www.youtube.com/embed/R0Z2T0Qj8lY"
+        title="IUPAC Naming"
+        allowfullscreen>
+    </iframe>
+
+
+    <a class="btn" href="chemistry.html">
+        ⬅ Back to Chemistry Notes
+    </a>
+
+</section>
+
+
+</div>
+
+
+<!-- =======================================================
+     FOOTER
+======================================================= -->
+
+<footer>
+
+    <h3>ACADEX Chemistry Notes</h3>
+
+    <p>
+        Organic Chemistry • SHS 1–3 • WASSCE Revision
+    </p>
+
+    <p>
+        Learn. Practise. Master.
+    </p>
+
+    <p>
+        Developed for students to learn anywhere, anytime.
+    </p>
+
+</footer>
+
+
+</body>
+</html>

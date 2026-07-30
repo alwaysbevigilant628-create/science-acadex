@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ACADEX | Science Students' Companion</title>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+
+<!-- ================================
+     SUPPORT CSS
+================================= -->
+
+<style>
+
+.support-section{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:50px 20px;
+
+}
+
+
+.support-card{
+
+    width:100%;
+    max-width:500px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:#ffffff;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,.12);
+
+}
+
+
+.support-icon{
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+    animation:
+        heartGlow 1.8s infinite alternate;
+
+}
+
+
+.support-card h2{
+
+    font-family:Poppins,Arial,sans-serif;
+
+    font-size:28px;
+
+    margin:10px 0;
+
+    color:#111;
+
+}
+
+
+.support-card p{
+
+    font-family:Poppins,Arial,sans-serif;
+
+    color:#555;
+
+    line-height:1.7;
+
+}
+
+
+/* ================================
+   GLOWING BUTTON
+================================ */
+
+.support-btn{
+
+    position:relative;
+
+    margin-top:20px;
+
+    padding:16px 30px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffcc00,
+            #ff9900
+        );
+
+    color:#111;
+
+    font-family:Poppins,Arial,sans-serif;
+
+    font-size:16px;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 0 10px rgba(255,204,0,.8),
+        0 0 25px rgba(255,204,0,.6),
+        0 0 50px rgba(255,204,0,.4);
+
+    animation:
+        buttonGlow 2s infinite alternate;
+
+    transition:.3s ease;
+
+}
+
+
+.support-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:70%;
+    height:100%;
+
+    background:
+        linear-gradient(
+            120deg,
+            transparent,
+            rgba(255,255,255,.8),
+            transparent
+        );
+
+    transform:skewX(-25deg);
+
+    animation:
+        shine 3s infinite;
+
+}
+
+
+.support-btn:hover{
+
+    transform:
+        translateY(-4px)
+        scale(1.04);
+
+}
+
+
+.support-btn:active{
+
+    transform:scale(.95);
+
+}
+
+
+/* ================================
+   SUPPORT MODAL
+================================ */
+
+.support-modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:99999;
+
+    inset:0;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    background:
+        rgba(0,0,0,.65);
+
+    backdrop-filter:
+        blur(8px);
+
+}
+
+
+.support-modal-content{
+
+    position:relative;
+
+    width:100%;
+    max-width:420px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.3);
+
+    animation:
+        popup .35s ease;
+
+}
+
+
+.close-btn{
+
+    position:absolute;
+
+    top:12px;
+    right:15px;
+
+    width:35px;
+    height:35px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#f2f2f2;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+}
+
+
+.momo-logo{
+
+    display:inline-flex;
+
+    justify-content:center;
+    align-items:center;
+
+    width:70px;
+    height:70px;
+
+    margin-bottom:15px;
+
+    border-radius:50%;
+
+    background:#ffcc00;
+
+    color:#111;
+
+    font-family:Arial,sans-serif;
+
+    font-size:16px;
+
+    font-weight:900;
+
+}
+
+
+.support-modal-content h2{
+
+    margin:10px 0;
+
+    font-family:Poppins,Arial,sans-serif;
+
+    color:#111;
+
+}
+
+
+.support-modal-content p{
+
+    font-family:Poppins,Arial,sans-serif;
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+
+.momo-details{
+
+    margin:20px 0;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:#fff8d6;
+
+    border:2px solid #ffcc00;
+
+}
+
+
+.momo-details span{
+
+    display:block;
+
+    font-family:Poppins,Arial,sans-serif;
+
+    font-size:13px;
+
+    color:#666;
+
+}
+
+
+.momo-details strong{
+
+    display:block;
+
+    margin:8px 0;
+
+    font-family:Poppins,Arial,sans-serif;
+
+    font-size:25px;
+
+    color:#111;
+
+}
+
+
+.momo-details small{
+
+    font-family:Poppins,Arial,sans-serif;
+
+    color:#777;
+
+}
+
+
+.thank-you{
+
+    font-weight:600;
+
+}
+
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes buttonGlow{
+
+    from{
+
+        box-shadow:
+            0 0 8px rgba(255,204,0,.6),
+            0 0 20px rgba(255,204,0,.4);
+
+    }
+
+    to{
+
+        box-shadow:
+            0 0 15px rgba(255,204,0,.9),
+            0 0 35px rgba(255,204,0,.7),
+            0 0 65px rgba(255,204,0,.45);
+
+    }
+
+}
+
+
+@keyframes shine{
+
+    0%{
+        left:-120%;
+    }
+
+    50%,
+    100%{
+        left:150%;
+    }
+
+}
+
+
+@keyframes heartGlow{
+
+    from{
+
+        transform:scale(1);
+
+        filter:
+            drop-shadow(
+                0 0 3px #ffcc00
+            );
+
+    }
+
+    to{
+
+        transform:scale(1.1);
+
+        filter:
+            drop-shadow(
+                0 0 15px #ffcc00
+            );
+
+    }
+
+}
+
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            scale(.8)
+            translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            scale(1)
+            translateY(0);
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<nav class="navbar">
+
+
+<!-- LOGO -->
+
+<div class="logo">
+
+    📚
+
+    <div>
+
+        <h2>ACADEX</h2>
+
+        <p>Science Students' Companion</p>
+
+    </div>
+
+</div>
+
+
+<!-- NAVIGATION LINKS -->
+
+<ul class="nav-links">
+
+    <li>
+        <a href="index.html" class="active">
+            Home
+        </a>
+    </li>
+
+    <li>
+        <a href="quiz.html">
+            Quiz
+        </a>
+    </li>
+
+    <li>
+        <a href="contact.html">
+            Contact
+        </a>
+    </li>
+
+</ul>
+
+
+<!-- NAV BUTTONS -->
+
+<div class="nav-buttons">
+
+    <button id="darkModeBtn">
+        🌙
+    </button>
+
+</div>
+
+
+</nav>
+
+</header>
+
+
+
+<!-- ================= ANNOUNCEMENT ================= -->
+
+<section class="announcement">
+
+<marquee>
+
+🎉 Welcome to ACADEX! Learn smarter with AI-powered learning,
+quizzes, revision notes and WASSCE preparation.
+
+</marquee>
+
+</section>
+
+
+
+<!-- ================= GREETING ================= -->
+
+<section class="greeting">
+
+<h2 id="greetingText">
+
+👋 Welcome to ACADEX
+
+</h2>
+
+<p></p>
+
+</section>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+
+<span class="hero-badge">
+
+🚀 Ghana's Smart Science Learning Platform
+
+</span>
+
+
+<h1>
+
+Learn Smarter With
+
+<span>ACADEX</span>
+
+</h1>
+
+
+<p>
+
+The complete learning platform for Senior High School Science students.
+
+Study anywhere, revise faster, test yourself with quizzes and prepare
+confidently for WASSCE.
+
+</p>
+
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search..."
+>
+
+<button id="searchBtn">
+
+🔍 Search
+
+</button>
+
+</div>
+
+
+<button
+    class="support-btn"
+    onclick="openMoMo()"
+>
+    💛 Support ACADEX
+</button>
+
+<script>
+
+function openMoMo(){
+
+    window.location.href =
+        "https://mtnmymomo.onelink.me/XJOt/ODC";
+
+}
+
+</script>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= SUBJECTS ================= -->
+
+<section
+class="subjects"
+id="subjects"
+>
+
+<h2>
+
+Science Subjects
+
+</h2>
+
+<p>
+
+Choose a subject below to begin learning.
+
+</p>
+
+
+<div class="subject-grid">
+
+
+<a href="biology.html" class="card">
+
+<div class="icon">
+🧬
+</div>
+
+<h3>
+Biology
+</h3>
+
+<p>
+Study living organisms, genetics, ecology and human biology.
+</p>
+
+</a>
+
+
+<a href="chemistry.html" class="card">
+
+<div class="icon">
+⚗️
+</div>
+
+<h3>
+Chemistry
+</h3>
+
+<p>
+Master chemical reactions, calculations and practical chemistry.
+</p>
+
+</a>
+
+
+<a href="physics.html" class="card">
+
+<div class="icon">
+⚡
+</div>
+
+<h3>
+Physics
+</h3>
+
+<p>
+Understand motion, electricity, energy, waves and mechanics.
+</p>
+
+</a>
+
+
+<a href="addmaths.html" class="card">
+
+<div class="icon">
+📐
+</div>
+
+<h3>
+Additional Mathematics
+</h3>
+
+<p>
+Build strong mathematical skills with advanced topics and exercises.
+</p>
+
+</a>
+
+
+<a href="laws.html" class="card">
+
+<div class="icon">
+📜
+</div>
+
+<h3>
+Science Laws & Principles
+</h3>
+
+<p>
+Explore important laws, theories and principles in Physics,
+Chemistry and Biology for deeper understanding and WASSCE preparation.
+</p>
+
+</a>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= WHY STUDENTS LOVE ACADEX ================= -->
+
+<section class="benefits">
+
+<h2>
+
+Why Students Love ACADEX
+
+</h2>
+
+
+<div class="feature-grid">
+
+
+<div class="feature">
+
+🎯
+
+<h3>
+Easy to Understand
+</h3>
+
+<p>
+Simple explanations that make difficult science concepts easier to learn.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+🤖
+
+<h3>
+AI Powered Learning
+</h3>
+
+<p>
+Receive intelligent explanations and step-by-step guidance.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+📈
+
+<h3>
+Boost Performance
+</h3>
+
+<p>
+Practice regularly and improve your confidence before examinations.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+⏰
+
+<h3>
+Study Anytime
+</h3>
+
+<p>
+Access your notes, quizzes and learning resources anytime, anywhere.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+🏆
+
+<h3>
+Exam Focused
+</h3>
+
+<p>
+Study materials are carefully prepared to help you excel in WASSCE.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+📚
+
+<h3>
+Complete Learning Platform
+</h3>
+
+<p>
+Everything you need—from notes to quizzes—is available in one place.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+💡
+
+<h3>
+Smart Revision
+</h3>
+
+<p>
+Revise efficiently with organized notes and carefully selected
+practice questions.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+<h2>
+
+Why Choose ACADEX?
+
+</h2>
+
+<p>
+
+ACADEX is built specifically for Senior High School Science students.
+
+Our mission is to simplify learning by combining quality notes,
+interactive quizzes, AI-powered assistance and WASSCE-focused
+preparation into one modern platform.
+
+Whether you are preparing for a class test, mock examination or WASSCE,
+ACADEX helps you understand concepts faster and perform with confidence.
+
+</p>
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="benefits">
+
+<h2>
+
+What Makes ACADEX Different?
+
+</h2>
+
+
+<div class="feature-grid">
+
+
+<div class="feature">
+
+🚀
+
+<h3>
+Fast & Responsive
+</h3>
+
+<p>
+Quick loading pages make learning smooth and enjoyable.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+🤖
+
+<h3>
+Future AI Assistant
+</h3>
+
+<p>
+Soon you'll be able to ask science questions and receive detailed
+explanations powered by AI.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+📱
+
+<h3>
+Works Everywhere
+</h3>
+
+<p>
+Use ACADEX comfortably on phones, tablets and computers.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+🎓
+
+<h3>
+Designed for Students
+</h3>
+
+<p>
+Every feature is created to improve your learning experience
+and academic performance.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+🔒
+
+<h3>
+Simple & Reliable
+</h3>
+
+<p>
+A clean interface that lets you focus on learning without distractions.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+🌍
+
+<h3>
+Learn at Your Own Pace
+</h3>
+
+<p>
+Study whenever and wherever it suits your schedule.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= CALL TO ACTION ================= -->
+
+<section class="cta">
+
+<h2>
+
+Ready to Become a Top Science Student?
+
+</h2>
+
+<p>
+
+Join learners using ACADEX to prepare smarter for WASSCE
+and build confidence in science.
+
+</p>
+
+
+<a href="quiz.html" class="cta-btn">
+
+Start Learning →
+
+</a>
+
+</section>
+
+
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button
+id="backToTop"
+title="Back to Top"
+>
+
+⬆️
+
+</button>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="footer-content">
+
+
+<h2>
+📚 ACADEX
+</h2>
+
+
+<p>
+Science Students' Companion
+</p>
+
+
+<p>
+
+Helping Senior High School Science students learn smarter
+through technology, interactive quizzes and quality learning resources.
+
+</p>
+
+
+<div class="footer-links">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="quiz.html">
+Quiz
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+<a href="privacy.html">
+Privacy Policy
+</a>
+
+<a href="terms.html">
+Terms & Conditions
+</a>
+
+<a href="support.html">
+Support
+</a>
+
+</div>
+
+
+<div class="social-links">
+
+<a href="#" title="Facebook">
+📘
+</a>
+
+<a href="#" title="Instagram">
+📷
+</a>
+
+<a href="#" title="YouTube">
+▶️
+</a>
+
+<a href="#" title="TikTok">
+🎵
+</a>
+
+</div>
+
+
+<p class="copyright">
+
+© 2026 ACADEX. All Rights Reserved.
+
+</p>
+
+
+</div>
+
+</footer>
+
+
+
+<!-- ================================
+     SUPPORT POPUP
+================================= -->
+
+<div
+class="support-modal"
+id="supportModal"
+>
+
+<div class="support-modal-content">
+
+
+<button
+class="close-btn"
+onclick="closeSupport()"
+>
+
+×
+
+</button>
+
+
+<div class="momo-logo">
+
+MTN
+
+</div>
+
+
+<h2>
+
+Support ACADEX 💛
+
+</h2>
+
+
+<p>
+
+You can support the development and maintenance
+of ACADEX through MTN Mobile Money.
+
+</p>
+
+
+<div class="momo-details">
+
+<span>
+
+MTN Mobile Money
+
+</span>
+
+
+<strong>
+
+0241435467
+
+</strong>
+
+
+<small>
+
+Thank you for supporting ACADEX.
+
+</small>
+
+</div>
+
+
+<p class="thank-you">
+
+Every contribution helps ACADEX grow. 🚀
+
+</p>
+
+
+</div>
+
+</div>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+
+// -------- Greeting --------
+
+const greeting =
+document.getElementById("greetingText");
+
+
+const hour =
+new Date().getHours();
+
+
+if(hour < 12){
+
+    greeting.innerHTML =
+    "☀️ Good Morning, Welcome to ACADEX!";
+
+}
+
+else if(hour < 18){
+
+    greeting.innerHTML =
+    "🌤️ Good Afternoon, Welcome to ACADEX!";
+
+}
+
+else{
+
+    greeting.innerHTML =
+    "🌙 Good Evening, Welcome to ACADEX!";
+
+}
+
+
+
+// ========================================
+// ACADEX SUPPORT POPUP
+// ========================================
+
+function openSupport() {
+
+    const modal = document.getElementById("supportModal");
+
+    if (modal) {
+        modal.style.display = "flex";
+    }
+
+}
+
+
+function closeSupport() {
+
+    const modal = document.getElementById("supportModal");
+
+    if (modal) {
+        modal.style.display = "none";
+    }
+
+}
+
+
+// Close popup when user clicks outside it
+
+window.addEventListener("click", function(event) {
+
+    const modal = document.getElementById("supportModal");
+
+    if (
+        modal &&
+        event.target === modal
+    ) {
+
+        closeSupport();
+
+    }
+
+});
+
+
+
+
+
+
+
+// ========================================
+// BACK TO TOP
+// ========================================
+
+const backToTop =
+    document.getElementById("backToTop");
+
+
+if (backToTop) {
+
+    window.addEventListener("scroll", function() {
+
+        if (
+            window.scrollY > 300
+        ) {
+
+            backToTop.style.display = "block";
+
+        } else {
+
+            backToTop.style.display = "none";
+
+        }
+
+    });
+
+
+    backToTop.addEventListener("click", function() {
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
+
+    });
+
+}
+
+
+</script>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

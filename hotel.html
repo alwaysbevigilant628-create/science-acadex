@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Crown Hotel</title>
+
+  <style>
+    
+    /* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+}
+
+/* Header */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo h2{
+    color:#d4af37;
+    font-size:30px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#d4af37;
+}
+
+.book-btn{
+    text-decoration:none;
+    background:#d4af37;
+    color:black;
+    padding:12px 28px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.book-btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:url("images/hotel.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    background:rgba(0,0,0,.65);
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.overlay h1{
+    font-size:60px;
+    color:#d4af37;
+}
+
+.overlay p{
+    width:70%;
+    margin:20px 0;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.hero-btn{
+    text-decoration:none;
+    background:#d4af37;
+    color:black;
+    padding:15px 35px;
+    border-radius:35px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.hero-btn:hover{
+    background:white;
+}
+
+/* Sections */
+
+section{
+    padding:90px 8%;
+}
+
+section h2{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+/* About */
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    color:#ddd;
+}
+
+/* Rooms */
+
+.room-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.room-card{
+    background:#1c1c1c;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.room-card:hover{
+    transform:translateY(-10px);
+}
+
+.room-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.room-card h3{
+    margin:20px;
+    color:#d4af37;
+}
+
+.room-card p{
+    margin:0 20px 20px;
+    color:#ccc;
+}
+
+.room-card a{
+    display:inline-block;
+    margin:0 20px 20px;
+    color:#d4af37;
+    text-decoration:none;
+}
+
+/* Services */
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.service-grid div{
+    background:#1c1c1c;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+}
+
+.service-grid div:hover{
+    background:#d4af37;
+    color:black;
+}
+
+/* Gallery */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    color:#ddd;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+    color:#aaa;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin:20px 0;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.overlay h1{
+    font-size:40px;
+}
+
+.overlay p{
+    width:95%;
+}
+
+}
+  </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>Royal Crown</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <a href="#" class="book-btn">Book Now</a>
+
+</header>
+
+
+<section class="hero" id="home">
+
+    <div class="overlay">
+
+        <h1>Luxury Beyond Expectations</h1>
+
+        <p>
+            Experience world-class hospitality,
+            elegant rooms and unforgettable comfort.
+        </p>
+
+        <a href="#" class="hero-btn">Reserve Your Stay</a>
+
+    </div>
+
+</section>
+
+
+<section class="about">
+
+    <h2>Welcome to Royal Crown Hotel</h2>
+
+    <p>
+
+        Discover elegance, comfort and excellent hospitality.
+        Our hotel provides luxurious accommodation,
+        fine dining and premium services that make every
+        stay memorable.
+
+    </p>
+
+</section>
+
+
+<section class="rooms" id="rooms">
+
+<h2>Our Rooms</h2>
+
+<div class="room-container">
+
+<div class="room-card">
+
+<img src="images/room1.jpg">
+
+<h3>Standard Room</h3>
+
+<p>
+Perfect for business and leisure travellers.
+</p>
+
+<a href="#">View Details</a>
+
+</div>
+
+<div class="room-card">
+
+<img src="images/room2.jpg">
+
+<h3>Executive Suite</h3>
+
+<p>
+Spacious luxury with premium comfort.
+</p>
+
+<a href="#">View Details</a>
+
+</div>
+
+<div class="room-card">
+
+<img src="images/room3.jpg">
+
+<h3>Presidential Suite</h3>
+
+<p>
+Luxury at its highest level.
+</p>
+
+<a href="#">View Details</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="services" id="services">
+
+<h2>Our Services</h2>
+
+<div class="service-grid">
+
+<div>
+<h3>Free Wi-Fi</h3>
+<p>High-speed internet throughout the hotel.</p>
+</div>
+
+<div>
+<h3>Restaurant</h3>
+<p>Delicious local and international dishes.</p>
+</div>
+
+<div>
+<h3>Swimming Pool</h3>
+<p>Relax in our luxurious outdoor pool.</p>
+</div>
+
+<div>
+<h3>Conference Hall</h3>
+<p>Modern facilities for meetings and events.</p>
+</div>
+
+<div>
+<h3>Airport Pickup</h3>
+<p>Convenient transport for guests.</p>
+</div>
+
+<div>
+<h3>24/7 Reception</h3>
+<p>Professional assistance at any time.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="gallery" id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery-grid">
+
+<img src="images/g1.jpg">
+<img src="images/g2.jpg">
+<img src="images/g3.jpg">
+<img src="images/g4.jpg">
+<img src="images/g5.jpg">
+<img src="images/g6.jpg">
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p><strong>Location:</strong> Accra, Ghana</p>
+
+<p><strong>Phone:</strong> +233 XX XXX XXXX</p>
+
+<p><strong>Email:</strong> info@royalcrownhotel.com</p>
+
+<a href="#" class="book-btn">
+Book Your Stay
+</a>
+
+</section>
+
+
+<footer>
+
+<p>
+
+© 2026 Royal Crown Hotel.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script> 
+
+// ==============================
+// Royal Crown Hotel JavaScript
+// ==============================
+
+// Smooth scrolling for navigation links
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute('href'));
+
+        if (target) {
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    });
+});
+
+
+// Fade-in animation on scroll
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+
+        }
+
+    });
+
+}, {
+    threshold: 0.2
+});
+
+sections.forEach(section => {
+
+    section.style.opacity = "0";
+    section.style.transform = "translateY(50px)";
+    section.style.transition = "1s";
+
+    observer.observe(section);
+
+});
+
+
+// Scroll-to-top button
+const topBtn = document.createElement("button");
+
+topBtn.innerHTML = "↑";
+
+topBtn.style.position = "fixed";
+topBtn.style.bottom = "20px";
+topBtn.style.right = "20px";
+topBtn.style.width = "50px";
+topBtn.style.height = "50px";
+topBtn.style.border = "none";
+topBtn.style.borderRadius = "50%";
+topBtn.style.background = "#d4af37";
+topBtn.style.color = "#000";
+topBtn.style.fontSize = "22px";
+topBtn.style.cursor = "pointer";
+topBtn.style.display = "none";
+topBtn.style.zIndex = "999";
+
+document.body.appendChild(topBtn);
+
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 300) {
+
+        topBtn.style.display = "block";
+
+    } else {
+
+        topBtn.style.display = "none";
+
+    }
+
+});
+
+
+topBtn.onclick = () => {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+};
+
+
+// Loading message
+window.addEventListener("load", () => {
+
+    console.log("Royal Crown Hotel Website Loaded Successfully");
+
+});
+
+
+// Current year in footer
+const footer = document.querySelector("footer p");
+
+if (footer) {
+
+    footer.innerHTML =
+    `© ${new Date().getFullYear()} Royal Crown Hotel. All Rights Reserved.`;
+
+}
+
+
+</script>
+
+</body>
+</html>

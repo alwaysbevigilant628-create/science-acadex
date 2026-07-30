@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Genetics and Heredity | ACADEX Biology</title>
+
+
+
+<style>
+/* ==========================
+   ACADEX GLOBAL STYLESHEET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#07131f;
+    color:#ffffff;
+    line-height:1.8;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#3b82f6,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+}
+
+header h1{
+    font-size:2.3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    opacity:.9;
+}
+
+/* Navigation */
+
+nav{
+    background:#102235;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#1b3a57;
+    padding:10px 18px;
+    border-radius:8px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#00b894;
+}
+
+/* Main Container */
+
+.container{
+    width:95%;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+/* Cards */
+
+.card{
+    background:#102235;
+    margin:25px 0;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 18px rgba(0,0,0,.35);
+}
+
+.card h2{
+    color:#00d9ff;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#7dd3fc;
+    margin:18px 0 10px;
+}
+
+.card h4{
+    color:#a5f3fc;
+    margin-top:15px;
+}
+
+.card p{
+    margin:10px 0;
+}
+
+/* Lists */
+
+ul,
+ol{
+    margin-left:25px;
+}
+
+li{
+    margin:8px 0;
+}
+
+/* Tables */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#0b5d76;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #34516b;
+    padding:12px;
+    text-align:left;
+}
+
+/* Highlight */
+
+.highlight{
+    background:#083344;
+    border-left:5px solid #00d9ff;
+    padding:15px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+/* Notes */
+
+.note{
+    background:#5b3d00;
+    border-left:5px solid orange;
+    padding:15px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+/* Buttons */
+
+button{
+    background:#00b894;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+    margin:8px;
+}
+
+button:hover{
+    background:#019875;
+    transform:translateY(-2px);
+}
+
+/* Links */
+
+a{
+    color:#7dd3fc;
+}
+
+a:hover{
+    color:#00ffff;
+}
+
+/* Quiz */
+
+#result{
+    font-weight:bold;
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    background:#04101a;
+    text-align:center;
+    padding:35px 20px;
+    margin-top:40px;
+}
+
+footer h2{
+    color:#00d9ff;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#07131f;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00b894;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#00d9ff;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:1.8rem;
+}
+
+nav{
+    flex-direction:column;
+    align-items:center;
+}
+
+nav a{
+    width:90%;
+    text-align:center;
+}
+
+table{
+    font-size:14px;
+}
+
+.card{
+    padding:18px;
+}
+
+button{
+    width:100%;
+}
+
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#07131f;
+color:white;
+line-height:1.8;
+}
+
+header{
+background:linear-gradient(135deg,#7b2cbf,#3a86ff);
+padding:30px;
+text-align:center;
+}
+
+header h1{
+font-size:2rem;
+}
+
+header p{
+margin-top:10px;
+}
+
+nav{
+background:#0d2235;
+padding:15px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+background:#1b3a57;
+padding:10px 18px;
+border-radius:8px;
+transition:.3s;
+}
+
+nav a:hover{
+background:#7b2cbf;
+}
+
+.container{
+width:95%;
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#102235;
+padding:20px;
+margin:20px 0;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+.card h2{
+color:#8ec5ff;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-top:20px;
+color:#00d4ff;
+}
+
+.highlight{
+background:#073b4c;
+padding:15px;
+border-left:5px solid #00e5ff;
+margin-top:20px;
+border-radius:8px;
+}
+
+.note{
+background:#5a3b00;
+padding:15px;
+border-left:5px solid orange;
+margin-top:20px;
+border-radius:8px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+
+table th,
+table td{
+border:1px solid #36506d;
+padding:12px;
+text-align:left;
+}
+
+table th{
+background:#114b75;
+}
+
+footer{
+background:#04101a;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+align-items:center;
+}
+
+header h1{
+font-size:1.5rem;
+}
+
+table{
+font-size:14px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Genetics and Heredity</h1>
+
+<p>ACADEX Biology Notes (WASSCE Standard)</p>
+
+</header>
+
+<nav>
+
+<a href="#intro">Introduction</a>
+
+<a href="#definitions">Definitions</a>
+
+<a href="#terms">Key Terms</a>
+
+<a href="#importance">Importance</a>
+
+<a href="#mendel">Mendel</a>
+
+</nav>
+
+<div class="container">
+
+<section id="intro" class="card">
+
+<h2>Introduction</h2>
+
+<p>
+
+Every living organism resembles its parents because certain characteristics are passed from one generation to another. These inherited characteristics include eye colour, blood group, skin colour, height and many other traits. The branch of Biology that studies how these traits are transmitted is known as <strong>Genetics</strong>.
+
+</p>
+
+<p>
+
+Genetics explains why children resemble their parents but are not exactly identical. It also helps scientists understand inherited diseases, improve crops and livestock, solve crimes using DNA technology and develop modern medicines.
+
+</p>
+
+<div class="highlight">
+
+<b>WAEC Key Point:</b><br>
+
+Genetics is the study of heredity and variation in living organisms.
+
+</div>
+
+</section>
+
+<section id="definitions" class="card">
+
+<h2>Definitions</h2>
+
+<h3>Genetics</h3>
+
+<p>
+
+Genetics is the branch of Biology that studies heredity and variation among organisms.
+
+</p>
+
+<h3>Heredity</h3>
+
+<p>
+
+Heredity is the transmission of characteristics from parents to their offspring through genes.
+
+</p>
+
+<h3>Variation</h3>
+
+<p>
+
+Variation refers to the differences that exist among individuals of the same species.
+
+</p>
+
+<h3>Inheritance</h3>
+
+<p>
+
+Inheritance is the process through which offspring receive genes from their parents.
+
+</p>
+
+<div class="note">
+
+Remember:
+
+Heredity explains resemblance, while variation explains differences among members of the same species.
+
+</div>
+
+</section>
+
+<section id="terms" class="card">
+
+<h2>Important Genetic Terms</h2>
+
+<table>
+
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+
+<tr>
+<td>Gene</td>
+<td>The basic unit of heredity found on chromosomes.</td>
+</tr>
+
+<tr>
+<td>Allele</td>
+<td>Alternative forms of the same gene.</td>
+</tr>
+
+<tr>
+<td>Chromosome</td>
+<td>Thread-like structures carrying genetic information.</td>
+</tr>
+
+<tr>
+<td>DNA</td>
+<td>Deoxyribonucleic Acid; the molecule that stores hereditary information.</td>
+</tr>
+
+<tr>
+<td>Genome</td>
+<td>The complete set of genetic material in an organism.</td>
+</tr>
+
+<tr>
+<td>Genotype</td>
+<td>The genetic makeup of an organism.</td>
+</tr>
+
+<tr>
+<td>Phenotype</td>
+<td>The physical appearance or observable characteristics of an organism.</td>
+</tr>
+
+<tr>
+<td>Locus</td>
+<td>The specific position of a gene on a chromosome.</td>
+</tr>
+
+<tr>
+<td>Trait</td>
+<td>A characteristic inherited from parents.</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>Branches of Genetics</h2>
+
+<ul>
+
+<li>Classical (Mendelian) Genetics</li>
+
+<li>Molecular Genetics</li>
+
+<li>Population Genetics</li>
+
+<li>Cytogenetics</li>
+
+<li>Genetic Engineering</li>
+
+<li>Medical Genetics</li>
+
+</ul>
+
+</section>
+
+<section id="importance" class="card">
+
+<h2>Importance of Genetics</h2>
+
+<ul>
+
+<li>Helps improve crop production.</li>
+
+<li>Improves livestock breeding.</li>
+
+<li>Helps diagnose inherited diseases.</li>
+
+<li>Used in DNA fingerprinting and forensic science.</li>
+
+<li>Assists in paternity testing.</li>
+
+<li>Supports biotechnology and genetic engineering.</li>
+
+<li>Helps conserve endangered species.</li>
+
+<li>Provides knowledge for disease prevention.</li>
+
+</ul>
+
+</section>
+
+<section id="mendel" class="card">
+
+<h2>Gregor Mendel – Father of Genetics</h2>
+
+<p>
+
+Gregor Johann Mendel was an Austrian monk who discovered the basic principles of inheritance through experiments on garden pea plants (<i>Pisum sativum</i>).
+
+</p>
+
+<h3>Why Mendel Used Pea Plants</h3>
+
+<ul>
+
+<li>Easy to cultivate.</li>
+
+<li>Short life cycle.</li>
+
+<li>Produces many offspring.</li>
+
+<li>Has clear contrasting characteristics.</li>
+
+<li>Can self-pollinate and cross-pollinate.</li>
+
+</ul>
+
+<h3>Mendel's Laws of Inheritance</h3>
+
+<h4>1. Law of Dominance</h4>
+
+<p>
+When two contrasting traits are crossed, only the dominant trait is expressed in the first filial (F₁) generation.
+</p>
+
+<h4>2. Law of Segregation</h4>
+
+<p>
+The two alleles controlling a trait separate during gamete formation, so each gamete carries only one allele.
+</p>
+
+<h4>3. Law of Independent Assortment</h4>
+
+<p>
+Genes controlling different traits are inherited independently of one another, provided they are located on different chromosomes.
+</p>
+
+<div class="highlight">
+
+<b>WAEC Tip:</b><br>
+
+Be able to state and explain all three of Mendel's laws with suitable examples.
+
+</div>
+
+</section>
+
+<section id="dominance" class="card">
+
+<h2>Dominant and Recessive Traits</h2>
+
+<p>
+Traits are controlled by genes that occur in pairs called <b>alleles</b>. One allele may mask the effect of another.
+</p>
+
+<table>
+
+<tr>
+<th>Dominant Trait</th>
+<th>Recessive Trait</th>
+</tr>
+
+<tr>
+<td>Expressed even when only one dominant allele is present.</td>
+<td>Expressed only when two recessive alleles are present.</td>
+</tr>
+
+<tr>
+<td>Represented by a capital letter (e.g. A).</td>
+<td>Represented by a small letter (e.g. a).</td>
+</tr>
+
+<tr>
+<td>Example: Tall plant (T)</td>
+<td>Example: Dwarf plant (t)</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="monohybrid" class="card">
+
+<h2>Monohybrid Cross</h2>
+
+<p>
+A monohybrid cross is a genetic cross involving only one pair of contrasting characteristics.
+</p>
+
+<h3>Example</h3>
+
+<p>
+
+Parents:<br>
+TT (Tall) × tt (Dwarf)
+
+</p>
+
+<p>
+
+Gametes:<br>
+T, T and t, t
+
+</p>
+
+<div class="highlight">
+
+Result:<br>
+
+All offspring are <b>Tt</b> (Tall).
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Punnett Square</h2>
+
+<p>
+A Punnett square is a diagram used to predict the possible genotypes and phenotypes of offspring.
+</p>
+
+<table>
+
+<tr>
+<th></th>
+<th>T</th>
+<th>T</th>
+</tr>
+
+<tr>
+<th>t</th>
+<td>Tt</td>
+<td>Tt</td>
+</tr>
+
+<tr>
+<th>t</th>
+<td>Tt</td>
+<td>Tt</td>
+</tr>
+
+</table>
+
+<p>
+
+<b>Genotypic Ratio:</b> 100% Tt
+
+</p>
+
+<p>
+
+<b>Phenotypic Ratio:</b> 100% Tall
+
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Second Filial Generation (F₂)</h2>
+
+<p>
+
+Cross:<br>
+
+Tt × Tt
+
+</p>
+
+<table>
+
+<tr>
+<th></th>
+<th>T</th>
+<th>t</th>
+</tr>
+
+<tr>
+<th>T</th>
+<td>TT</td>
+<td>Tt</td>
+</tr>
+
+<tr>
+<th>t</th>
+<td>Tt</td>
+<td>tt</td>
+</tr>
+
+</table>
+
+<p>
+
+<b>Genotypic Ratio:</b>
+
+1 TT : 2 Tt : 1 tt
+
+</p>
+
+<p>
+
+<b>Phenotypic Ratio:</b>
+
+3 Tall : 1 Dwarf
+
+</p>
+
+<div class="note">
+
+The 3:1 phenotypic ratio is one of the most common WAEC examination questions.
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Test Cross</h2>
+
+<p>
+
+A test cross is carried out to determine whether an organism showing a dominant trait is homozygous or heterozygous.
+
+</p>
+
+<p>
+
+The unknown organism is crossed with a homozygous recessive organism.
+
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Incomplete Dominance</h2>
+
+<p>
+
+Incomplete dominance occurs when neither allele is completely dominant over the other, producing an intermediate offspring.
+
+</p>
+
+<h3>Example</h3>
+
+<ul>
+
+<li>Red flower × White flower = Pink flower</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Codominance</h2>
+
+<p>
+
+Codominance occurs when both alleles are fully expressed in the offspring.
+
+</p>
+
+<h3>Example</h3>
+
+<ul>
+
+<li>Human Blood Group AB</li>
+
+<li>Both A and B alleles are expressed equally.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Sex Determination</h2>
+
+<p>
+
+In humans, sex is determined by the sex chromosomes.
+
+</p>
+
+<table>
+
+<tr>
+<th>Female</th>
+<th>Male</th>
+</tr>
+
+<tr>
+<td>XX</td>
+<td>XY</td>
+</tr>
+
+</table>
+
+<p>
+
+The father determines the sex of the child because he produces both X and Y sperm cells, while the mother produces only X egg cells.
+
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Sex-linked Inheritance</h2>
+
+<p>
+
+Sex-linked traits are controlled by genes found on the sex chromosomes, especially the X chromosome.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Colour blindness</li>
+
+<li>Haemophilia</li>
+
+</ul>
+
+<table>
+
+<tr>
+<th>Characteristic</th>
+<th>Explanation</th>
+</tr>
+
+<tr>
+<td>Colour Blindness</td>
+<td>Difficulty distinguishing certain colours, especially red and green.</td>
+</tr>
+
+<tr>
+<td>Haemophilia</td>
+<td>A disorder in which blood fails to clot normally.</td>
+</tr>
+
+</table>
+
+<div class="highlight">
+
+<b>WAEC Note:</b><br>
+
+Males are more likely to express sex-linked recessive disorders because they have only one X chromosome (XY).
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Blood Group Inheritance</h2>
+
+<p>
+Human blood groups are controlled by three alleles: <strong>IA</strong>, <strong>IB</strong> and <strong>i</strong>.
+</p>
+
+<table>
+
+<tr>
+<th>Genotype</th>
+<th>Blood Group</th>
+</tr>
+
+<tr>
+<td>IAIA or IAi</td>
+<td>A</td>
+</tr>
+
+<tr>
+<td>IBIB or IBi</td>
+<td>B</td>
+</tr>
+
+<tr>
+<td>IAIB</td>
+<td>AB</td>
+</tr>
+
+<tr>
+<td>ii</td>
+<td>O</td>
+</tr>
+
+</table>
+
+<div class="note">
+<b>WAEC Note:</b> Blood group inheritance follows codominance for A and B alleles, while both are dominant over O.
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Mutation</h2>
+
+<p>
+A mutation is a sudden, permanent change in the DNA sequence or chromosome structure of an organism.
+</p>
+
+<h3>Causes of Mutation</h3>
+
+<ul>
+<li>Radiation (X-rays, gamma rays)</li>
+<li>Certain chemicals</li>
+<li>Errors during DNA replication</li>
+<li>Some viruses</li>
+</ul>
+
+<h3>Types of Mutation</h3>
+
+<ul>
+<li>Gene mutation</li>
+<li>Chromosomal mutation</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Genetic Disorders</h2>
+
+<table>
+
+<tr>
+<th>Disorder</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td>Sickle Cell Anaemia</td>
+<td>Red blood cells become sickle-shaped, reducing oxygen transport.</td>
+</tr>
+
+<tr>
+<td>Albinism</td>
+<td>Little or no melanin pigment is produced.</td>
+</tr>
+
+<tr>
+<td>Haemophilia</td>
+<td>Blood does not clot normally.</td>
+</tr>
+
+<tr>
+<td>Colour Blindness</td>
+<td>Difficulty distinguishing certain colours.</td>
+</tr>
+
+<tr>
+<td>Down Syndrome</td>
+<td>Caused by an extra copy of chromosome 21 (Trisomy 21).</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>Variation</h2>
+
+<p>
+Variation refers to the differences that exist among individuals of the same species.
+</p>
+
+<h3>Types of Variation</h3>
+
+<ul>
+<li><b>Continuous Variation</b> – Height, weight, skin colour.</li>
+<li><b>Discontinuous Variation</b> – Blood group, tongue rolling, sex.</li>
+</ul>
+
+<h3>Importance of Variation</h3>
+
+<ul>
+<li>Helps organisms adapt to environmental changes.</li>
+<li>Provides the raw material for evolution.</li>
+<li>Increases survival of a species.</li>
+<li>Useful in selective breeding.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Practical Activity</h2>
+
+<h3>Aim</h3>
+
+<p>To investigate inherited traits among students.</p>
+
+<h3>Procedure</h3>
+
+<ol>
+<li>Observe classmates for traits such as tongue rolling, attached or free earlobes, dimples and widow's peak.</li>
+<li>Record the number of students showing each trait.</li>
+<li>Present the results in a table or bar chart.</li>
+<li>Discuss which traits appear dominant.</li>
+</ol>
+
+</section>
+
+<section class="card">
+
+<h2>WAEC Examination Tips</h2>
+
+<ul>
+<li>Define genetics, heredity and variation correctly.</li>
+<li>Know Mendel's three laws of inheritance.</li>
+<li>Solve monohybrid cross questions using Punnett squares.</li>
+<li>Differentiate genotype from phenotype.</li>
+<li>Study blood group inheritance carefully.</li>
+<li>Know examples of sex-linked disorders.</li>
+<li>Differentiate incomplete dominance from codominance.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Summary</h2>
+
+<p>
+
+Genetics is the study of heredity and variation. Characteristics are passed from parents to offspring through genes located on chromosomes. Gregor Mendel established the basic laws of inheritance using pea plants. Traits may be dominant or recessive, while inheritance patterns include complete dominance, incomplete dominance and codominance. Mutations and genetic disorders arise from changes in genes or chromosomes, and variation enables organisms to adapt and evolve.
+
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Quick Quiz</h2>
+
+<p><b>1. Who is known as the Father of Genetics?</b></p>
+
+<input type="radio" name="q1"> Charles Darwin<br>
+<input type="radio" id="correct"> Gregor Mendel<br>
+<input type="radio" name="q1"> Louis Pasteur<br><br>
+
+<button onclick="checkAnswer()">Check Answer</button>
+
+<p id="result"></p>
+
+</section>
+
+<section class="card">
+
+<h2>Recommended YouTube Lessons</h2>
+
+<ul>
+<li><a href="https://www.youtube.com/results?search_query=Genetics+and+Heredity+WAEC" target="_blank">Genetics and Heredity (WAEC)</a></li>
+
+<li><a href="https://www.youtube.com/results?search_query=Mendel+laws+of+inheritance" target="_blank">Mendel's Laws of Inheritance</a></li>
+
+<li><a href="https://www.youtube.com/results?search_query=Punnett+Square+Biology" target="_blank">Punnett Square Explained</a></li>
+
+<li><a href="https://www.youtube.com/results?search_query=Blood+group+inheritance+biology" target="_blank">Blood Group Inheritance</a></li>
+
+</ul>
+
+</section>
+
+<div style="text-align:center;margin:40px 0;">
+
+<button onclick="location.href='Growth and Development.html'">
+⬅ Previous Topic
+</button>
+
+<button onclick="location.href='biology.html'">
+🏠 Biology Home
+</button>
+
+<button onclick="markComplete()">
+✔ Mark as Completed
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<h2>ACADEX Biology</h2>
+
+<p>Comprehensive WASSCE Biology Notes for Senior High School Students.</p>
+
+<br>
+
+<p><strong>Developed by Debug Vigilant</strong></p>
+
+<p><em>ALWAYS BE VIGILANT</em></p>
+
+<p>&copy; 2026 ACADEX. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function checkAnswer(){
+
+const answer = document.getElementById("correct");
+const result = document.getElementById("result");
+
+if(answer.checked){
+    result.innerHTML = "✅ Correct! Gregor Mendel is the Father of Genetics.";
+    result.style.color = "lime";
+}else{
+    result.innerHTML = "❌ Incorrect. Try again.";
+    result.style.color = "red";
+}
+
+}
+
+function markComplete(){
+
+alert("🎉 Congratulations! You have completed the Genetics and Heredity lesson.");
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,3707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Force | ACADEX Physics</title>
+
+<link rel="stylesheet" href="force.css">
+<style>   /* ==========================================
+   ACADEX Physics - Force Notes
+   Developed by Debug Vigilant
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --primary:#1565C0;
+    --secondary:#1E88E5;
+    --accent:#00BCD4;
+    --dark:#07131F;
+    --card:#10263B;
+    --card2:#18344E;
+    --white:#ffffff;
+    --text:#EAF4FF;
+    --note:#0D47A1;
+    --formula:#1B5E20;
+    --important:#8E0000;
+    --definition:#4A148C;
+    --border:rgba(255,255,255,.12);
+    --shadow:0 8px 20px rgba(0,0,0,.35);
+
+}
+
+body{
+
+    background:var(--dark);
+    color:var(--text);
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.8;
+
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.hero{
+
+    background:linear-gradient(135deg,#0D47A1,#1565C0,#42A5F5);
+    text-align:center;
+    padding:70px 20px;
+    box-shadow:var(--shadow);
+
+}
+
+.hero h1{
+
+    font-size:3rem;
+    letter-spacing:2px;
+    margin-bottom:15px;
+
+}
+
+.hero p{
+
+    font-size:1.15rem;
+    opacity:.95;
+
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:#081725;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:15px 25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.4);
+
+}
+
+.logo{
+
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#4FC3F7;
+
+}
+
+nav ul{
+
+    list-style:none;
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+
+}
+
+nav ul li a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--accent);
+
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+#searchInput{
+
+    width:280px;
+    max-width:100%;
+    padding:12px 15px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+    font-size:15px;
+    background:#18344E;
+    color:white;
+
+}
+
+#searchInput::placeholder{
+
+    color:#b0cbe6;
+
+}
+
+/* =========================
+   PROGRESS BAR
+========================= */
+
+#progressBar{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:0%;
+    height:5px;
+    background:#00E5FF;
+    z-index:2000;
+
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    width:92%;
+    max-width:1250px;
+    margin:auto;
+    padding:40px 0;
+
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+    background:var(--card);
+    border-radius:18px;
+    padding:30px;
+    margin-bottom:30px;
+    border:1px solid var(--border);
+    box-shadow:var(--shadow);
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.card h2{
+
+    color:#4FC3F7;
+    margin-bottom:20px;
+    border-left:6px solid var(--accent);
+    padding-left:15px;
+
+}
+
+.card h3{
+
+    color:#81D4FA;
+    margin-top:25px;
+    margin-bottom:12px;
+
+}
+
+.card p{
+
+    margin-bottom:16px;
+    text-align:justify;
+
+}
+
+.card ul{
+
+    margin-left:25px;
+    margin-top:10px;
+
+}
+
+.card li{
+
+    margin-bottom:10px;
+
+}
+/* ===========================
+   TABLES
+=========================== */
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+    overflow:hidden;
+
+}
+
+table th{
+
+    background:var(--primary);
+    color:white;
+    padding:15px;
+    text-align:left;
+    font-size:16px;
+
+}
+
+table td{
+
+    padding:14px;
+    border:1px solid var(--border);
+
+}
+
+table tr:nth-child(even){
+
+    background:rgba(255,255,255,.04);
+
+}
+
+table tr:hover{
+
+    background:rgba(255,255,255,.08);
+
+}
+
+/* ===========================
+   FORMULA BOX
+=========================== */
+
+.formula{
+
+    background:var(--formula);
+    border-left:6px solid #66BB6A;
+    padding:18px;
+    margin:20px 0;
+    border-radius:10px;
+    font-weight:bold;
+    font-size:1.05rem;
+
+}
+
+/* ===========================
+   DEFINITION BOX
+=========================== */
+
+.definition{
+
+    background:var(--definition);
+    border-left:6px solid #CE93D8;
+    padding:18px;
+    margin:20px 0;
+    border-radius:10px;
+
+}
+
+/* ===========================
+   NOTE BOX
+=========================== */
+
+.note{
+
+    background:var(--note);
+    border-left:6px solid cyan;
+    padding:18px;
+    margin:20px 0;
+    border-radius:10px;
+
+}
+
+/* ===========================
+   IMPORTANT BOX
+=========================== */
+
+.important{
+
+    background:var(--important);
+    border-left:6px solid #FF5252;
+    padding:18px;
+    margin:20px 0;
+    border-radius:10px;
+    font-weight:bold;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    display:inline-block;
+    margin:8px 8px 8px 0;
+    padding:12px 22px;
+    background:var(--secondary);
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:var(--accent);
+    color:#000;
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   HORIZONTAL LINE
+=========================== */
+
+hr{
+
+    border:none;
+    height:1px;
+    background:rgba(255,255,255,.15);
+    margin:25px 0;
+
+}
+
+/* ===========================
+   IMAGES
+=========================== */
+
+img{
+
+    max-width:100%;
+    display:block;
+    margin:20px auto;
+    border-radius:12px;
+    box-shadow:var(--shadow);
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    text-align:center;
+    padding:35px 20px;
+    background:#081725;
+    border-top:1px solid var(--border);
+
+}
+
+footer p{
+
+    margin:8px 0;
+
+}
+
+/* ===========================
+   TEXT SELECTION
+=========================== */
+
+::selection{
+
+    background:#00BCD4;
+    color:#000;
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#07131F;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#1565C0;
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#42A5F5;
+
+}
+
+/* ===========================
+   REVEAL ANIMATION
+=========================== */
+
+.card{
+
+    opacity:0;
+    transform:translateY(40px);
+    animation:fadeUp .8s ease forwards;
+
+}
+
+.card:nth-child(2){animation-delay:.1s;}
+.card:nth-child(3){animation-delay:.2s;}
+.card:nth-child(4){animation-delay:.3s;}
+.card:nth-child(5){animation-delay:.4s;}
+.card:nth-child(6){animation-delay:.5s;}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:900px){
+
+nav{
+
+    flex-direction:column;
+    align-items:flex-start;
+
+}
+
+nav ul{
+
+    flex-direction:column;
+    width:100%;
+
+}
+
+nav ul li{
+
+    width:100%;
+
+}
+
+nav ul li a{
+
+    display:block;
+    padding:8px 0;
+
+}
+
+#searchInput{
+
+    width:100%;
+
+}
+
+.hero h1{
+
+    font-size:2.3rem;
+
+}
+
+.card{
+
+    padding:22px;
+
+}
+
+table{
+
+    display:block;
+    overflow-x:auto;
+
+}
+
+}
+
+/* ===========================
+   SMALL PHONES
+=========================== */
+
+@media(max-width:500px){
+
+.hero{
+
+    padding:55px 15px;
+
+}
+
+.hero h1{
+
+    font-size:2rem;
+
+}
+
+.hero p{
+
+    font-size:1rem;
+
+}
+
+.container{
+
+    width:95%;
+
+}
+
+.card{
+
+    padding:18px;
+
+}
+
+.card h2{
+
+    font-size:1.4rem;
+
+}
+
+.card h3{
+
+    font-size:1.1rem;
+
+}
+
+body{
+
+    font-size:15px;
+
+}
+
+}
+
+/* ===========================
+   PRINT MODE
+=========================== */
+
+@media print{
+
+nav,
+#progressBar,
+.btn,
+footer{
+
+    display:none;
+
+}
+
+body{
+
+    background:white;
+    color:black;
+
+}
+
+.card{
+
+    box-shadow:none;
+    border:1px solid #ccc;
+    break-inside:avoid;
+
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>FORCE</h1>
+        <p>ACADEX Physics | Complete SHS 1–3 Notes</p>
+    </div>
+</header>
+
+<nav>
+    <div class="logo">ACADEX</div>
+
+    <input type="text" id="searchInput" placeholder="Search notes...">
+
+    <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#nature">Nature of Force</a></li>
+        <li><a href="#classification">Classification</a></li>
+        <li><a href="#effects">Effects</a></li>
+        <li><a href="#resultant">Resultant Force</a></li>
+    </ul>
+</nav>
+
+<div id="progressBar"></div>
+
+<main class="container">
+
+<!-- ================================================= -->
+<!-- INTRODUCTION -->
+<!-- ================================================= -->
+
+<section class="card" id="introduction">
+
+<h2>1. Introduction to Force</h2>
+
+<p>
+
+Force is a push or a pull exerted on a body due to the interaction between two objects. It is one of the fundamental concepts in Physics because nearly every physical activity involves forces. Whenever an object starts moving, stops moving, speeds up, slows down or changes direction, one or more forces are acting on it.
+
+</p>
+
+<p>
+
+A force may act through direct physical contact, such as pushing a box across the floor, or without physical contact, such as the gravitational attraction between the Earth and the Moon.
+
+</p>
+
+<div class="definition">
+
+<h3>Definition</h3>
+
+<p>
+
+Force is a vector quantity that changes or tends to change the state of rest or uniform motion of a body.
+
+</p>
+
+</div>
+
+<div class="formula">
+
+<strong>SI Unit:</strong> Newton (N)
+
+</div>
+
+<div class="formula">
+
+<strong>Dimension:</strong>
+
+MLT<sup>-2</sup>
+
+</div>
+
+<div class="note">
+
+One Newton is the force required to produce an acceleration of 1 m/s² in a body of mass 1 kilogram.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- NATURE OF FORCE -->
+<!-- ================================================= -->
+
+<section class="card" id="nature">
+
+<h2>2. Nature of Force</h2>
+
+<p>
+
+Force possesses both magnitude and direction. Since both are required to describe it completely, force is classified as a vector quantity.
+
+</p>
+
+<h3>Characteristics of Force</h3>
+
+<ul>
+
+<li>It has magnitude.</li>
+
+<li>It has direction.</li>
+
+<li>It can change the speed of an object.</li>
+
+<li>It can change the direction of motion.</li>
+
+<li>It may change the shape or size of an object.</li>
+
+<li>It can produce rotational motion.</li>
+
+<li>It may either be balanced or unbalanced.</li>
+
+</ul>
+
+<div class="important">
+
+A force cannot exist independently. Every force results from an interaction between two bodies.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- SCALARS AND VECTORS -->
+<!-- ================================================= -->
+
+<section class="card">
+
+<h2>3. Scalars and Vectors</h2>
+
+<p>
+
+Before studying forces in detail, it is important to understand the difference between scalar and vector quantities.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Scalar Quantity</th>
+
+<th>Vector Quantity</th>
+
+</tr>
+
+<tr>
+
+<td>Has magnitude only.</td>
+
+<td>Has magnitude and direction.</td>
+
+</tr>
+
+<tr>
+
+<td>Added using ordinary algebra.</td>
+
+<td>Added using vector methods.</td>
+
+</tr>
+
+<tr>
+
+<td>Examples: Mass, Time, Temperature, Distance, Energy.</td>
+
+<td>Examples: Force, Velocity, Weight, Momentum, Displacement.</td>
+
+</tr>
+
+</table>
+
+<p>
+
+Because force is a vector, changing its direction changes its effect even if its magnitude remains the same.
+
+</p>
+
+</section>
+
+<!-- ================================================= -->
+<!-- CLASSIFICATION -->
+<!-- ================================================= -->
+
+<section class="card" id="classification">
+
+<h2>4. Classification of Forces</h2>
+
+<p>
+
+Forces are generally classified into two broad groups depending on whether physical contact between objects is required.
+
+</p>
+
+<h3>Contact Forces</h3>
+
+<p>
+
+These forces act only when two objects are in direct contact.
+
+</p>
+
+<ul>
+
+<li>Applied force</li>
+
+<li>Frictional force</li>
+
+<li>Tension</li>
+
+<li>Normal reaction</li>
+
+<li>Air resistance (Drag)</li>
+
+<li>Upthrust (Buoyancy)</li>
+
+<li>Spring force</li>
+
+</ul>
+
+<h3>Non-contact Forces</h3>
+
+<p>
+
+These forces act over a distance without physical contact.
+
+</p>
+
+<ul>
+
+<li>Gravitational force</li>
+
+<li>Electrostatic force</li>
+
+<li>Magnetic force</li>
+
+</ul>
+
+<table>
+
+<tr>
+
+<th>Contact Forces</th>
+
+<th>Non-contact Forces</th>
+
+</tr>
+
+<tr>
+
+<td>Require physical contact.</td>
+
+<td>Act through a field.</td>
+
+</tr>
+
+<tr>
+
+<td>Cannot act through vacuum without contact.</td>
+
+<td>Can act through vacuum.</td>
+
+</tr>
+
+<tr>
+
+<td>Examples include friction and tension.</td>
+
+<td>Examples include gravity and magnetism.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================================================= -->
+<!-- EFFECTS -->
+<!-- ================================================= -->
+
+<section class="card" id="effects">
+
+<h2>5. Effects of Force</h2>
+
+<p>
+
+The action of a force depends on its magnitude, direction and point of application. A force can produce several observable effects on an object.
+
+</p>
+
+<ul>
+
+<li>Set a stationary object into motion.</li>
+
+<li>Stop a moving object.</li>
+
+<li>Increase the speed of an object.</li>
+
+<li>Decrease the speed of an object.</li>
+
+<li>Change the direction of motion.</li>
+
+<li>Cause an object to rotate.</li>
+
+<li>Stretch or compress an object.</li>
+
+<li>Change the shape of a body.</li>
+
+<li>Produce acceleration.</li>
+
+<li>Maintain equilibrium when balanced by other forces.</li>
+
+</ul>
+
+<div class="note">
+
+In everyday life, many objects experience several forces simultaneously. The overall effect depends on the resultant force acting on the object.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- RESULTANT FORCE -->
+<!-- ================================================= -->
+
+<section class="card" id="resultant">
+
+<h2>6. Resultant Force</h2>
+
+<p>
+
+When two or more forces act on the same object, they combine to produce a single force known as the resultant force or net force.
+
+</p>
+
+<p>
+
+The resultant force is the single force that has the same effect as all the individual forces acting together.
+
+</p>
+
+<div class="formula">
+
+Resultant Force = Sum of all Forces
+
+</div>
+
+<h3>If Forces Act in the Same Direction</h3>
+
+<p>
+
+Their magnitudes are added together.
+
+</p>
+
+<div class="formula">
+
+F = F₁ + F₂ + F₃ + ...
+
+</div>
+
+<h3>If Forces Act in Opposite Directions</h3>
+
+<p>
+
+Subtract the smaller force from the larger force. The resultant acts in the direction of the larger force.
+
+</p>
+
+<div class="important">
+
+If the resultant force is zero, the forces are said to be balanced. If the resultant force is not zero, the forces are unbalanced.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- BALANCED AND UNBALANCED FORCES -->
+<!-- ================================================= -->
+
+<section class="card" id="balanced">
+
+<h2>7. Balanced and Unbalanced Forces</h2>
+
+<p>
+
+When two or more forces act on an object, the combined effect depends on the magnitude and direction of the forces. They may either balance each other or produce a net force.
+
+</p>
+
+<h3>Balanced Forces</h3>
+
+<p>
+
+Balanced forces are forces that are equal in magnitude but opposite in direction. Their resultant force is zero.
+
+</p>
+
+<ul>
+
+<li>The resultant force is zero.</li>
+
+<li>No acceleration is produced.</li>
+
+<li>An object at rest remains at rest.</li>
+
+<li>A moving object continues moving with constant velocity in a straight line.</li>
+
+<li>The forces cancel one another.</li>
+
+</ul>
+
+<div class="important">
+
+Balanced forces do not mean that no forces are acting. It means the forces acting cancel one another completely.
+
+</div>
+
+<h3>Examples of Balanced Forces</h3>
+
+<ul>
+
+<li>A book resting on a table.</li>
+
+<li>A person standing still on the ground.</li>
+
+<li>A picture hanging on a wall.</li>
+
+<li>A car moving with constant speed on a straight road.</li>
+
+</ul>
+
+<h3>Unbalanced Forces</h3>
+
+<p>
+
+Unbalanced forces occur when the forces acting on an object are not equal. The resultant force is therefore not zero.
+
+</p>
+
+<ul>
+
+<li>The object accelerates.</li>
+
+<li>The object may speed up.</li>
+
+<li>The object may slow down.</li>
+
+<li>The object may change direction.</li>
+
+<li>The object may begin to rotate.</li>
+
+</ul>
+
+<h3>Examples of Unbalanced Forces</h3>
+
+<ul>
+
+<li>Kicking a football.</li>
+
+<li>A rocket taking off.</li>
+
+<li>Pushing a trolley.</li>
+
+<li>A falling stone.</li>
+
+<li>A cyclist applying the brakes.</li>
+
+</ul>
+
+<table>
+
+<tr>
+
+<th>Balanced Forces</th>
+
+<th>Unbalanced Forces</th>
+
+</tr>
+
+<tr>
+
+<td>Resultant force is zero.</td>
+
+<td>Resultant force is not zero.</td>
+
+</tr>
+
+<tr>
+
+<td>No acceleration.</td>
+
+<td>Acceleration occurs.</td>
+
+</tr>
+
+<tr>
+
+<td>Motion does not change.</td>
+
+<td>Motion changes.</td>
+
+</tr>
+
+<tr>
+
+<td>Forces are equal.</td>
+
+<td>Forces are unequal.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================================================= -->
+<!-- FREE BODY DIAGRAM -->
+<!-- ================================================= -->
+
+<section class="card" id="fbd">
+
+<h2>8. Free-Body Diagram (FBD)</h2>
+
+<p>
+
+A free-body diagram is a simplified drawing that shows all the forces acting on an isolated object.
+
+</p>
+
+<p>
+
+It is widely used in mechanics to analyse the motion of bodies and determine the resultant force.
+
+</p>
+
+<h3>Common Forces Shown on a Free-Body Diagram</h3>
+
+<ul>
+
+<li>Weight (W)</li>
+
+<li>Normal Reaction (R or N)</li>
+
+<li>Tension (T)</li>
+
+<li>Friction (F)</li>
+
+<li>Applied Force</li>
+
+<li>Air Resistance (Drag)</li>
+
+<li>Upthrust (U)</li>
+
+</ul>
+
+<div class="note">
+
+Each force is represented by an arrow. The length of the arrow indicates the magnitude of the force, while the arrowhead indicates its direction.
+
+</div>
+
+<h3>Importance of Free-Body Diagrams</h3>
+
+<ul>
+
+<li>Help identify all forces acting on a body.</li>
+
+<li>Make solving mechanics problems easier.</li>
+
+<li>Help determine the resultant force.</li>
+
+<li>Assist in applying Newton's Laws correctly.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- NEWTON'S FIRST LAW -->
+<!-- ================================================= -->
+
+<section class="card" id="firstlaw">
+
+<h2>9. Newton's First Law of Motion</h2>
+
+<p>
+
+Newton's First Law of Motion describes the behaviour of bodies when no unbalanced force acts on them.
+
+</p>
+
+<div class="definition">
+
+A body remains at rest or continues to move with uniform velocity in a straight line unless acted upon by an external unbalanced force.
+
+</div>
+
+<p>
+
+This law is also called the <strong>Law of Inertia</strong> because it explains the tendency of bodies to resist changes in their motion.
+
+</p>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Seat belts protect passengers.</li>
+
+<li>Headrests reduce neck injuries.</li>
+
+<li>Dust leaves a carpet when it is beaten.</li>
+
+<li>Passengers lean backward when a bus starts suddenly.</li>
+
+<li>Passengers move forward when a moving vehicle stops suddenly.</li>
+
+<li>Shaking fruit trees causes ripe fruits to fall.</li>
+
+</ul>
+
+<div class="important">
+
+An object cannot change its state of motion unless an external unbalanced force acts on it.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- INERTIA -->
+<!-- ================================================= -->
+
+<section class="card" id="inertia">
+
+<h2>10. Inertia</h2>
+
+<p>
+
+Inertia is the natural tendency of a body to resist any change in its state of rest or uniform motion.
+
+</p>
+
+<p>
+
+Every object possesses inertia because it has mass. The greater the mass of an object, the greater its inertia.
+
+</p>
+
+<h3>Types of Inertia</h3>
+
+<h3>1. Inertia of Rest</h3>
+
+<p>
+
+The tendency of a body at rest to remain at rest.
+
+</p>
+
+<h3>2. Inertia of Motion</h3>
+
+<p>
+
+The tendency of a moving body to continue moving with constant velocity.
+
+</p>
+
+<h3>3. Inertia of Direction</h3>
+
+<p>
+
+The tendency of a body to continue moving in the same direction unless acted upon by an external force.
+
+</p>
+
+<h3>Factors Affecting Inertia</h3>
+
+<ul>
+
+<li>Mass of the body.</li>
+
+<li>Distribution of mass.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A loaded truck is harder to stop than an empty truck.</li>
+
+<li>A heavy stone is harder to push than a small stone.</li>
+
+<li>A coin falls vertically into a glass when the card beneath it is pulled quickly.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- NEWTON'S SECOND LAW -->
+<!-- ================================================= -->
+
+<section class="card" id="secondlaw">
+
+<h2>11. Newton's Second Law of Motion</h2>
+
+<p>
+
+Newton's Second Law states that the rate of change of momentum of a body is directly proportional to the applied force and occurs in the direction of the force.
+
+</p>
+
+<p>
+
+For a body of constant mass, the law is expressed mathematically as:
+
+</p>
+
+<div class="formula">
+
+F = ma
+
+</div>
+
+<h3>Where</h3>
+
+<ul>
+
+<li>F = Force (N)</li>
+
+<li>m = Mass (kg)</li>
+
+<li>a = Acceleration (m/s²)</li>
+
+</ul>
+
+<h3>Implications of the Law</h3>
+
+<ul>
+
+<li>A larger force produces a greater acceleration.</li>
+
+<li>A larger mass requires more force to produce the same acceleration.</li>
+
+<li>Acceleration is directly proportional to force.</li>
+
+<li>Acceleration is inversely proportional to mass.</li>
+
+</ul>
+
+<div class="note">
+
+The SI unit of force (Newton) is defined from Newton's Second Law.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- NEWTON'S THIRD LAW -->
+<!-- ================================================= -->
+
+<section class="card" id="thirdlaw">
+
+<h2>12. Newton's Third Law of Motion</h2>
+
+<p>
+
+Newton's Third Law explains how forces always occur in pairs.
+
+</p>
+
+<div class="definition">
+
+For every action, there is an equal and opposite reaction.
+
+</div>
+
+<p>
+
+The action and reaction forces act on different bodies, have equal magnitude and opposite direction, and occur simultaneously.
+
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>They are equal in magnitude.</li>
+
+<li>They act in opposite directions.</li>
+
+<li>They act on different bodies.</li>
+
+<li>They occur at the same time.</li>
+
+</ul>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Walking.</li>
+
+<li>Swimming.</li>
+
+<li>Flying of birds.</li>
+
+<li>Rocket propulsion.</li>
+
+<li>Gun recoil.</li>
+
+<li>Rowing a canoe.</li>
+
+<li>Jumping from a boat.</li>
+
+</ul>
+
+<div class="important">
+
+Action and reaction forces never cancel each other because they act on different objects.
+
+</div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- MOMENTUM -->
+<!-- ================================================= -->
+
+<section class="card" id="momentum">
+
+<h2>13. Momentum</h2>
+
+<p>
+
+Momentum is the quantity of motion possessed by a moving body. It depends on both the mass of the body and its velocity. A stationary object has zero momentum because its velocity is zero.
+
+</p>
+
+<p>
+
+Momentum is a vector quantity because it has both magnitude and direction. The direction of momentum is always the same as the direction of motion of the body.
+
+</p>
+
+<div class="formula">
+
+Momentum (p) = Mass × Velocity
+
+<br><br>
+
+p = mv
+
+</div>
+
+<h3>Where</h3>
+
+<ul>
+
+<li><strong>p</strong> = Momentum (kg m/s)</li>
+
+<li><strong>m</strong> = Mass (kg)</li>
+
+<li><strong>v</strong> = Velocity (m/s)</li>
+
+</ul>
+
+<h3>Factors Affecting Momentum</h3>
+
+<ul>
+
+<li>Mass of the object.</li>
+
+<li>Velocity of the object.</li>
+
+</ul>
+
+<p>
+
+An increase in either the mass or the velocity of a body increases its momentum.
+
+</p>
+
+<div class="note">
+
+Heavy vehicles travelling at high speeds possess very large momentum, making them more difficult to stop than lighter vehicles.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- IMPULSE -->
+<!-- ================================================= -->
+
+<section class="card" id="impulse">
+
+<h2>14. Impulse</h2>
+
+<p>
+
+Impulse is the product of a force and the time during which the force acts. It is also equal to the change in momentum produced by the force.
+
+</p>
+
+<div class="formula">
+
+Impulse = Force × Time
+
+<br><br>
+
+J = Ft
+
+</div>
+
+<div class="formula">
+
+Impulse = Change in Momentum
+
+<br><br>
+
+J = Δp
+
+</div>
+
+<h3>SI Unit</h3>
+
+<p>
+
+Newton-second (N·s) or kilogram metre per second (kg m/s).
+
+</p>
+
+<h3>Applications of Impulse</h3>
+
+<ul>
+
+<li>Airbags reduce injuries during accidents.</li>
+
+<li>Seat belts increase the time taken to stop a passenger.</li>
+
+<li>Goalkeepers pull their hands backward while catching a ball.</li>
+
+<li>Gymnasts bend their knees after landing.</li>
+
+<li>Crumple zones in vehicles reduce collision impact.</li>
+
+</ul>
+
+<div class="important">
+
+Increasing the time of impact reduces the force experienced during a collision.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- CONSERVATION OF MOMENTUM -->
+<!-- ================================================= -->
+
+<section class="card" id="conservation">
+
+<h2>15. Principle of Conservation of Linear Momentum</h2>
+
+<p>
+
+The principle of conservation of linear momentum states that the total momentum of an isolated system remains constant provided no external resultant force acts on the system.
+
+</p>
+
+<p>
+
+This principle is one of the most important laws in mechanics and is widely applied in collisions and explosions.
+
+</p>
+
+<div class="formula">
+
+Total Momentum Before Collision = Total Momentum After Collision
+
+</div>
+
+<h3>Conditions for Conservation of Momentum</h3>
+
+<ul>
+
+<li>No external resultant force acts on the system.</li>
+
+<li>The system is isolated.</li>
+
+</ul>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Rocket propulsion.</li>
+
+<li>Gun recoil.</li>
+
+<li>Jet aircraft movement.</li>
+
+<li>Explosion of fireworks.</li>
+
+<li>Collisions between vehicles.</li>
+
+<li>Playing billiards.</li>
+
+</ul>
+
+<div class="note">
+
+Although momentum is conserved during collisions, kinetic energy may or may not be conserved depending on the type of collision.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- MASS -->
+<!-- ================================================= -->
+
+<section class="card" id="mass">
+
+<h2>16. Mass</h2>
+
+<p>
+
+Mass is the quantity of matter contained in a body. It also measures the inertia of the body.
+
+</p>
+
+<p>
+
+Unlike weight, mass remains constant irrespective of the location of the object.
+
+</p>
+
+<h3>Characteristics of Mass</h3>
+
+<ul>
+
+<li>Scalar quantity.</li>
+
+<li>SI unit is kilogram (kg).</li>
+
+<li>Measured using a beam balance.</li>
+
+<li>Independent of gravity.</li>
+
+<li>Measures inertia.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- WEIGHT -->
+<!-- ================================================= -->
+
+<section class="card" id="weight">
+
+<h2>17. Weight</h2>
+
+<p>
+
+Weight is the gravitational force with which the Earth attracts a body.
+
+</p>
+
+<div class="formula">
+
+Weight = Mass × Gravitational Field Strength
+
+<br><br>
+
+W = mg
+
+</div>
+
+<h3>Where</h3>
+
+<ul>
+
+<li><strong>W</strong> = Weight (N)</li>
+
+<li><strong>m</strong> = Mass (kg)</li>
+
+<li><strong>g</strong> = Acceleration due to gravity (≈ 9.8 m/s² or 10 m/s²)</li>
+
+</ul>
+
+<p>
+
+Since gravitational field strength varies slightly from one place to another, the weight of a body also varies from place to place.
+
+</p>
+
+<h3>Characteristics of Weight</h3>
+
+<ul>
+
+<li>Vector quantity.</li>
+
+<li>Acts vertically downward.</li>
+
+<li>Measured in Newton (N).</li>
+
+<li>Measured using a spring balance.</li>
+
+<li>Depends on gravity.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- DIFFERENCES -->
+<!-- ================================================= -->
+
+<section class="card">
+
+<h2>18. Differences Between Mass and Weight</h2>
+
+<table>
+
+<tr>
+
+<th>Mass</th>
+
+<th>Weight</th>
+
+</tr>
+
+<tr>
+
+<td>Amount of matter in a body.</td>
+
+<td>Gravitational force acting on a body.</td>
+
+</tr>
+
+<tr>
+
+<td>Scalar quantity.</td>
+
+<td>Vector quantity.</td>
+
+</tr>
+
+<tr>
+
+<td>Measured in kilogram (kg).</td>
+
+<td>Measured in Newton (N).</td>
+
+</tr>
+
+<tr>
+
+<td>Constant everywhere.</td>
+
+<td>Varies from place to place.</td>
+
+</tr>
+
+<tr>
+
+<td>Measured using a beam balance.</td>
+
+<td>Measured using a spring balance.</td>
+
+</tr>
+
+<tr>
+
+<td>Independent of gravity.</td>
+
+<td>Depends on gravity.</td>
+
+</tr>
+
+<tr>
+
+<td>Measures inertia.</td>
+
+<td>Measures gravitational pull.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================================================= -->
+<!-- GRAVITATIONAL FORCE -->
+<!-- ================================================= -->
+
+<section class="card" id="gravity">
+
+<h2>19. Gravitational Force</h2>
+
+<p>
+
+Gravitational force is the mutual force of attraction that exists between any two bodies possessing mass.
+
+</p>
+
+<p>
+
+Every object in the universe attracts every other object through gravity, although the force is usually very small except when one of the objects has a very large mass, such as the Earth or the Sun.
+
+</p>
+
+<h3>Characteristics of Gravitational Force</h3>
+
+<ul>
+
+<li>It is always attractive.</li>
+
+<li>It is a non-contact force.</li>
+
+<li>It acts through the centre of mass of bodies.</li>
+
+<li>Its strength decreases with increasing distance.</li>
+
+<li>It has infinite range.</li>
+
+</ul>
+
+<h3>Effects of Gravity</h3>
+
+<ul>
+
+<li>Causes objects to fall towards the Earth.</li>
+
+<li>Keeps the Moon in orbit around the Earth.</li>
+
+<li>Keeps planets in orbit around the Sun.</li>
+
+<li>Produces tides in oceans.</li>
+
+<li>Gives bodies weight.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- UNIVERSAL LAW OF GRAVITATION -->
+<!-- ================================================= -->
+
+<section class="card" id="universal">
+
+<h2>20. Universal Law of Gravitation</h2>
+
+<p>
+
+Sir Isaac Newton stated that every particle of matter attracts every other particle with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres.
+
+</p>
+
+<div class="formula">
+
+F = G(m₁m₂)/r²
+
+</div>
+
+<h3>Where</h3>
+
+<ul>
+
+<li><strong>F</strong> = Gravitational force (N)</li>
+
+<li><strong>G</strong> = Universal gravitational constant</li>
+
+<li><strong>m₁</strong> = First mass (kg)</li>
+
+<li><strong>m₂</strong> = Second mass (kg)</li>
+
+<li><strong>r</strong> = Distance between their centres (m)</li>
+
+</ul>
+
+<div class="note">
+
+The gravitational force becomes stronger when the masses increase and weaker as the distance between the bodies increases.
+
+</div>
+
+</section>
+<!-- ================================================= -->
+<!-- 21. FRICTION -->
+<!-- ================================================= -->
+
+<section class="card" id="friction">
+
+<h2>21. Friction</h2>
+
+<p>
+
+Friction is the force that opposes the relative motion or the tendency of motion between two surfaces in contact. It acts parallel to the surfaces in contact and in a direction opposite to the motion or attempted motion.
+
+</p>
+
+<p>
+
+Friction arises because even surfaces that appear smooth have microscopic irregularities. When two surfaces are pressed together, these irregularities interlock and resist movement.
+
+</p>
+
+<div class="important">
+
+Friction is a contact force. It cannot act between two bodies that are not in physical contact.
+
+</div>
+
+<h3>Characteristics of Friction</h3>
+
+<ul>
+
+<li>Acts parallel to the contact surface.</li>
+
+<li>Always opposes motion or attempted motion.</li>
+
+<li>Depends on the nature (roughness or smoothness) of the surfaces.</li>
+
+<li>Depends on the force pressing the surfaces together (normal reaction).</li>
+
+<li>Produces heat when work is done against it.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 22. TYPES OF FRICTION -->
+<!-- ================================================= -->
+
+<section class="card" id="types-friction">
+
+<h2>22. Types of Friction</h2>
+
+<h3>1. Static Friction</h3>
+
+<p>
+
+Static friction acts between two surfaces that are in contact but not moving relative to each other. It prevents motion from starting.
+
+</p>
+
+<p>
+
+The value of static friction increases with the applied force until it reaches a maximum value called the limiting friction.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A heavy cupboard that refuses to move when pushed gently.</li>
+
+<li>A parked vehicle on a slope.</li>
+
+<li>A ladder resting against a wall.</li>
+
+</ul>
+
+<hr>
+
+<h3>2. Limiting Friction</h3>
+
+<p>
+
+Limiting friction is the maximum value of static friction that acts just before an object begins to move.
+
+</p>
+
+<div class="formula">
+
+Limiting Friction = μR
+
+</div>
+
+<p>
+
+Where:
+
+</p>
+
+<ul>
+
+<li><strong>μ</strong> = Coefficient of friction</li>
+
+<li><strong>R</strong> = Normal reaction</li>
+
+</ul>
+
+<hr>
+
+<h3>3. Kinetic (Sliding) Friction</h3>
+
+<p>
+
+Kinetic friction acts when one surface slides over another.
+
+</p>
+
+<p>
+
+Its magnitude is generally smaller than the limiting friction, making it easier to keep an object moving than to start its motion.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Sliding a book across a table.</li>
+
+<li>Dragging a box along the floor.</li>
+
+</ul>
+
+<hr>
+
+<h3>4. Rolling Friction</h3>
+
+<p>
+
+Rolling friction occurs when a body rolls over a surface.
+
+</p>
+
+<p>
+
+Rolling friction is much smaller than sliding friction, which is why wheels are used in vehicles and machines.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Vehicle tyres.</li>
+
+<li>Bicycle wheels.</li>
+
+<li>Ball bearings.</li>
+
+<li>Trolleys.</li>
+
+</ul>
+
+<hr>
+
+<h3>5. Fluid Friction (Drag)</h3>
+
+<p>
+
+Fluid friction is the resistance offered by liquids or gases to the motion of objects moving through them.
+
+</p>
+
+<p>
+
+Air resistance and water resistance are common examples of fluid friction.
+
+</p>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 23. ADVANTAGES OF FRICTION -->
+<!-- ================================================= -->
+
+<section class="card">
+
+<h2>23. Advantages of Friction</h2>
+
+<ul>
+
+<li>Enables people to walk without slipping.</li>
+
+<li>Allows vehicles to move and stop safely.</li>
+
+<li>Permits writing on paper and blackboards.</li>
+
+<li>Provides grip between tyres and roads.</li>
+
+<li>Allows nails and screws to remain fixed.</li>
+
+<li>Helps belts transmit motion in machines.</li>
+
+<li>Enables lighting of a matchstick.</li>
+
+<li>Allows climbers to grip rocks.</li>
+
+<li>Prevents objects from sliding on slightly inclined surfaces.</li>
+
+<li>Improves control while driving.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 24. DISADVANTAGES OF FRICTION -->
+<!-- ================================================= -->
+
+<section class="card">
+
+<h2>24. Disadvantages of Friction</h2>
+
+<ul>
+
+<li>Produces unwanted heat.</li>
+
+<li>Causes wear and tear of machine parts.</li>
+
+<li>Reduces the efficiency of machines.</li>
+
+<li>Increases fuel consumption.</li>
+
+<li>Produces noise in moving machines.</li>
+
+<li>Slows down moving bodies.</li>
+
+<li>Requires additional force to overcome.</li>
+
+<li>May cause overheating of engines.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 25. METHODS OF REDUCING FRICTION -->
+<!-- ================================================= -->
+
+<section class="card">
+
+<h2>25. Methods of Reducing Friction</h2>
+
+<ul>
+
+<li>Lubricating moving parts with oil or grease.</li>
+
+<li>Using ball bearings and roller bearings.</li>
+
+<li>Polishing contact surfaces.</li>
+
+<li>Using wheels instead of dragging objects.</li>
+
+<li>Designing streamlined vehicles and aircraft.</li>
+
+<li>Using low-friction materials such as Teflon.</li>
+
+<li>Separating moving surfaces with air cushions.</li>
+
+</ul>
+
+<div class="note">
+
+Engine oil reduces friction between moving engine parts, thereby reducing wear and increasing the life of the engine.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 26. AIR RESISTANCE -->
+<!-- ================================================= -->
+
+<section class="card" id="drag">
+
+<h2>26. Air Resistance (Drag)</h2>
+
+<p>
+
+Air resistance is a frictional force exerted by air on objects moving through it.
+
+</p>
+
+<p>
+
+It always acts opposite to the direction of motion and increases with speed.
+
+</p>
+
+<h3>Factors Affecting Air Resistance</h3>
+
+<ul>
+
+<li>Speed of the object.</li>
+
+<li>Surface area exposed to the air.</li>
+
+<li>Shape of the object.</li>
+
+<li>Density of the air.</li>
+
+</ul>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Parachutes increase air resistance to slow descent.</li>
+
+<li>Racing cars are streamlined to reduce drag.</li>
+
+<li>Aeroplanes have streamlined bodies.</li>
+
+<li>Cyclists wear streamlined helmets and clothing.</li>
+
+</ul>
+
+<div class="important">
+
+Streamlining reduces air resistance and improves speed and fuel efficiency.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 27. TENSION -->
+<!-- ================================================= -->
+
+<section class="card" id="tension">
+
+<h2>27. Tension</h2>
+
+<p>
+
+Tension is the pulling force transmitted through a stretched rope, string, chain or cable.
+
+</p>
+
+<p>
+
+It acts along the length of the rope and pulls equally on the objects attached to its ends.
+
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Acts only in stretched ropes or cables.</li>
+
+<li>Always acts away from the object.</li>
+
+<li>Acts along the length of the rope.</li>
+
+<li>Measured in Newtons (N).</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Pulling water from a well.</li>
+
+<li>Towing a vehicle.</li>
+
+<li>Suspension bridges.</li>
+
+<li>Elevator cables.</li>
+
+<li>Crane lifting heavy loads.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 28. NORMAL REACTION -->
+<!-- ================================================= -->
+
+<section class="card" id="reaction">
+
+<h2>28. Normal Reaction</h2>
+
+<p>
+
+The normal reaction is the force exerted by a surface on an object in contact with it.
+
+</p>
+
+<p>
+
+It always acts perpendicular (normal) to the surface.
+
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Acts at right angles to the surface.</li>
+
+<li>Is a contact force.</li>
+
+<li>Balances the weight of an object resting on a horizontal surface.</li>
+
+<li>Measured in Newtons.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A book resting on a table.</li>
+
+<li>A person standing on the ground.</li>
+
+<li>A box placed on the floor.</li>
+
+</ul>
+
+<div class="note">
+
+On a horizontal surface where no other vertical forces act, the normal reaction is equal in magnitude to the weight of the object.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 29. ELASTIC FORCE -->
+<!-- ================================================= -->
+
+<section class="card" id="elastic">
+
+<h2>29. Elastic Force</h2>
+
+<p>
+
+Elastic force is the restoring force exerted by an elastic material when it is stretched or compressed.
+
+</p>
+
+<p>
+
+It acts in a direction opposite to the stretching or compressing force and tends to restore the material to its original shape and size.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Spring balances.</li>
+
+<li>Rubber bands.</li>
+
+<li>Bungee cords.</li>
+
+<li>Vehicle suspension systems.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 30. HOOKE'S LAW -->
+<!-- ================================================= -->
+
+<section class="card" id="hooke">
+
+<h2>30. Hooke's Law</h2>
+
+<p>
+
+Hooke's Law states that, provided the elastic limit is not exceeded, the extension of an elastic material is directly proportional to the applied force.
+
+</p>
+
+<div class="formula">
+
+F ∝ x
+
+</div>
+
+<div class="formula">
+
+F = kx
+
+</div>
+
+<p>
+
+Where:</p>
+
+<ul>
+
+<li><strong>F</strong> = Applied force (N)</li>
+
+<li><strong>x</strong> = Extension (m)</li>
+
+<li><strong>k</strong> = Spring constant (N/m)</li>
+
+</ul>
+
+<h3>Elastic Limit</h3>
+
+<p>
+
+The elastic limit is the maximum force or extension beyond which a material can no longer return to its original shape after the force is removed.
+
+</p>
+
+<div class="important">
+
+Hooke's Law is valid only as long as the elastic limit of the material is not exceeded.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 31. UPTHRUST (BUOYANCY) -->
+<!-- ================================================= -->
+
+<section class="card" id="upthrust">
+
+<h2>31. Upthrust (Buoyancy)</h2>
+
+<p>
+
+Upthrust, also known as <strong>buoyancy</strong>, is the upward force exerted by a fluid (liquid or gas) on a body that is partially or completely immersed in it. This upward force opposes the weight of the body and is responsible for floating.
+
+</p>
+
+<p>
+
+Upthrust occurs because the pressure exerted by a fluid increases with depth. The pressure acting on the lower surface of an immersed object is greater than the pressure acting on its upper surface, producing a net upward force.
+
+</p>
+
+<div class="definition">
+
+<strong>Definition:</strong> Upthrust is the upward force exerted by a fluid on an immersed object due to differences in fluid pressure.
+
+</div>
+
+<h3>Characteristics of Upthrust</h3>
+
+<ul>
+
+<li>Acts vertically upward.</li>
+
+<li>Is exerted by liquids and gases.</li>
+
+<li>Opposes the weight of the object.</li>
+
+<li>Depends on the volume of fluid displaced.</li>
+
+<li>Depends on the density of the fluid.</li>
+
+<li>Depends on the acceleration due to gravity.</li>
+
+</ul>
+
+<div class="note">
+
+The greater the volume of fluid displaced, the greater the upthrust acting on the object.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 32. FACTORS AFFECTING UPTHRUST -->
+<!-- ================================================= -->
+
+<section class="card" id="factors-upthrust">
+
+<h2>32. Factors Affecting Upthrust</h2>
+
+<p>
+
+The magnitude of the buoyant force acting on an object depends on several factors.
+
+</p>
+
+<h3>1. Density of the Fluid</h3>
+
+<p>
+
+Denser fluids exert greater upthrust than less dense fluids. This is why it is easier to float in seawater than in fresh water.
+
+</p>
+
+<h3>2. Volume of Fluid Displaced</h3>
+
+<p>
+
+An object that displaces a larger volume of fluid experiences a greater upthrust.
+
+</p>
+
+<h3>3. Acceleration Due to Gravity</h3>
+
+<p>
+
+Since upthrust depends on weight, changes in gravitational field strength affect the magnitude of the buoyant force.
+
+</p>
+
+<h3>4. Shape of the Object</h3>
+
+<p>
+
+Although the shape does not directly determine upthrust, it affects the volume of fluid displaced, thereby influencing whether an object floats or sinks.
+
+</p>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 33. ARCHIMEDES' PRINCIPLE -->
+<!-- ================================================= -->
+
+<section class="card" id="archimedes">
+
+<h2>33. Archimedes' Principle</h2>
+
+<p>
+
+Archimedes' Principle is one of the most important principles involving fluids.
+
+</p>
+
+<div class="definition">
+
+A body wholly or partially immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced.
+
+</div>
+
+<p>
+
+This principle explains why objects float, sink or remain suspended in fluids.
+
+</p>
+
+<div class="formula">
+
+Upthrust = Weight of Fluid Displaced
+
+</div>
+
+<h3>Applications of Archimedes' Principle</h3>
+
+<ul>
+
+<li>Design of ships and boats.</li>
+
+<li>Construction of submarines.</li>
+
+<li>Hydrometers for measuring density.</li>
+
+<li>Hot-air balloons.</li>
+
+<li>Life jackets.</li>
+
+<li>Fishing floats.</li>
+
+</ul>
+
+<div class="important">
+
+An object floats when the upthrust is equal to its weight.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 34. FLOATING, SINKING AND SUSPENSION -->
+<!-- ================================================= -->
+
+<section class="card" id="floating">
+
+<h2>34. Floating, Sinking and Suspension</h2>
+
+<h3>Floating</h3>
+
+<p>
+
+An object floats when the upthrust acting on it is equal to its weight.
+
+</p>
+
+<h3>Sinking</h3>
+
+<p>
+
+An object sinks when its weight is greater than the upthrust provided by the fluid.
+
+</p>
+
+<h3>Suspension</h3>
+
+<p>
+
+An object remains suspended in a fluid when its density is equal to the density of the surrounding fluid.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Condition</th>
+
+<th>Behaviour</th>
+
+</tr>
+
+<tr>
+
+<td>Weight = Upthrust</td>
+
+<td>Object floats.</td>
+
+</tr>
+
+<tr>
+
+<td>Weight > Upthrust</td>
+
+<td>Object sinks.</td>
+
+</tr>
+
+<tr>
+
+<td>Density of object = Density of fluid</td>
+
+<td>Object remains suspended.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 35. CENTRE OF GRAVITY -->
+<!-- ================================================= -->
+
+<section class="card" id="centre">
+
+<h2>35. Centre of Gravity</h2>
+
+<p>
+
+The centre of gravity of a body is the point through which the entire weight of the body appears to act.
+
+</p>
+
+<p>
+
+For a body of uniform density and regular shape, the centre of gravity usually lies at its geometric centre.
+
+</p>
+
+<h3>Importance</h3>
+
+<ul>
+
+<li>Determines the stability of bodies.</li>
+
+<li>Helps engineers design safe structures.</li>
+
+<li>Important in vehicle construction.</li>
+
+<li>Important in sports and gymnastics.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>A cube has its centre of gravity at its centre.</li>
+
+<li>A sphere has its centre of gravity at its centre.</li>
+
+<li>The centre of gravity of an irregular object can be found by suspension.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 36. STABILITY -->
+<!-- ================================================= -->
+
+<section class="card" id="stability">
+
+<h2>36. Stability of Bodies</h2>
+
+<p>
+
+Stability is the ability of a body to return to its original position after being slightly disturbed.
+
+</p>
+
+<h3>Factors Affecting Stability</h3>
+
+<ul>
+
+<li>Position of the centre of gravity.</li>
+
+<li>Width of the base.</li>
+
+<li>Distribution of mass.</li>
+
+</ul>
+
+<h3>How to Increase Stability</h3>
+
+<ul>
+
+<li>Lower the centre of gravity.</li>
+
+<li>Increase the width of the base.</li>
+
+<li>Distribute the mass evenly.</li>
+
+</ul>
+
+<div class="note">
+
+Vehicles such as buses and trucks are designed with a relatively low centre of gravity to reduce the risk of overturning while negotiating bends.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 37. TYPES OF EQUILIBRIUM -->
+<!-- ================================================= -->
+
+<section class="card" id="equilibrium">
+
+<h2>37. Types of Equilibrium</h2>
+
+<p>
+
+A body is said to be in equilibrium when the resultant force and the resultant moment acting on it are zero.
+
+</p>
+
+<h3>1. Stable Equilibrium</h3>
+
+<p>
+
+After being slightly disturbed, the body returns to its original position.
+
+</p>
+
+<p>
+
+Examples include a cone resting on its base and a marble at the bottom of a bowl.
+
+</p>
+
+<hr>
+
+<h3>2. Unstable Equilibrium</h3>
+
+<p>
+
+After a slight disturbance, the body moves farther away from its original position.
+
+</p>
+
+<p>
+
+Examples include a cone balanced on its tip and a marble placed on top of a hill.
+
+</p>
+
+<hr>
+
+<h3>3. Neutral Equilibrium</h3>
+
+<p>
+
+After being disturbed, the body comes to rest in its new position.
+
+</p>
+
+<p>
+
+Examples include a ball resting on a horizontal surface and a cylinder lying on its curved surface.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Type</th>
+
+<th>Behaviour After Disturbance</th>
+
+</tr>
+
+<tr>
+
+<td>Stable</td>
+
+<td>Returns to original position.</td>
+
+</tr>
+
+<tr>
+
+<td>Unstable</td>
+
+<td>Moves farther away.</td>
+
+</tr>
+
+<tr>
+
+<td>Neutral</td>
+
+<td>Remains in the new position.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 38. CONDITIONS FOR EQUILIBRIUM -->
+<!-- ================================================= -->
+
+<section class="card">
+
+<h2>38. Conditions Necessary for Equilibrium</h2>
+
+<p>
+
+For a body to remain in equilibrium, two important conditions must be satisfied.
+
+</p>
+
+<h3>1. Translational Equilibrium</h3>
+
+<p>
+
+The resultant force acting on the body must be zero.
+
+</p>
+
+<div class="formula">
+
+ΣF = 0
+
+</div>
+
+<h3>2. Rotational Equilibrium</h3>
+
+<p>
+
+The resultant moment about any point must also be zero.
+
+</p>
+
+<div class="formula">
+
+ΣM = 0
+
+</div>
+
+<div class="important">
+
+A body cannot remain in complete equilibrium unless both conditions are satisfied simultaneously.
+
+</div>
+
+</section>
+<!-- ================================================= -->
+<!-- 39. MOMENT OF A FORCE (TORQUE) -->
+<!-- ================================================= -->
+
+<section class="card" id="moment">
+
+<h2>39. Moment of a Force (Torque)</h2>
+
+<p>
+
+The moment of a force, also called <strong>torque</strong>, is the turning effect produced by a force about a fixed point known as the pivot, fulcrum or axis of rotation.
+
+</p>
+
+<p>
+
+The turning effect depends on two factors: the magnitude of the applied force and the perpendicular distance between the line of action of the force and the pivot.
+
+</p>
+
+<div class="formula">
+
+Moment = Force × Perpendicular Distance
+
+<br><br>
+
+M = F × d
+
+</div>
+
+<h3>Where</h3>
+
+<ul>
+
+<li><strong>M</strong> = Moment or Torque (N·m)</li>
+
+<li><strong>F</strong> = Force (N)</li>
+
+<li><strong>d</strong> = Perpendicular distance from the pivot (m)</li>
+
+</ul>
+
+<div class="note">
+
+The perpendicular distance is the shortest distance between the pivot and the line of action of the force.
+
+</div>
+
+<h3>SI Unit</h3>
+
+<p>
+
+Newton metre (N·m)
+
+</p>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 40. DIRECTION OF MOMENTS -->
+<!-- ================================================= -->
+
+<section class="card" id="direction">
+
+<h2>40. Direction of Moments</h2>
+
+<p>
+
+A force can rotate a body either in a clockwise or an anticlockwise direction about a pivot.
+
+</p>
+
+<h3>Clockwise Moment</h3>
+
+<p>
+
+A clockwise moment causes the body to rotate in the same direction as the hands of a clock.
+
+</p>
+
+<h3>Anticlockwise Moment</h3>
+
+<p>
+
+An anticlockwise moment causes the body to rotate opposite to the direction of the hands of a clock.
+
+</p>
+
+<div class="important">
+
+When solving problems involving moments, choose one direction (clockwise or anticlockwise) as positive and remain consistent throughout the calculation.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 41. PRINCIPLE OF MOMENTS -->
+<!-- ================================================= -->
+
+<section class="card" id="principle">
+
+<h2>41. Principle of Moments</h2>
+
+<p>
+
+The Principle of Moments states that when a body is in equilibrium, the sum of the clockwise moments about a pivot is equal to the sum of the anticlockwise moments about the same pivot.
+
+</p>
+
+<div class="formula">
+
+Sum of Clockwise Moments = Sum of Anticlockwise Moments
+
+</div>
+
+<p>
+
+This principle is widely used in engineering, construction and machine design.
+
+</p>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Balancing a seesaw.</li>
+
+<li>Beam balance.</li>
+
+<li>Construction of bridges.</li>
+
+<li>Design of cranes.</li>
+
+<li>Design of weighing machines.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 42. COUPLE -->
+<!-- ================================================= -->
+
+<section class="card" id="couple">
+
+<h2>42. Couple</h2>
+
+<p>
+
+A couple consists of two equal, opposite and parallel forces acting on a body along different lines of action.
+
+</p>
+
+<p>
+
+Unlike ordinary forces, a couple produces rotation without causing the body to move in a straight line.
+
+</p>
+
+<h3>Characteristics of a Couple</h3>
+
+<ul>
+
+<li>The two forces are equal.</li>
+
+<li>The forces act in opposite directions.</li>
+
+<li>The forces are parallel.</li>
+
+<li>The lines of action are different.</li>
+
+<li>The resultant force is zero.</li>
+
+<li>Only rotational motion is produced.</li>
+
+</ul>
+
+<div class="formula">
+
+Moment of a Couple = One Force × Perpendicular Distance Between the Forces
+
+</div>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Turning a steering wheel.</li>
+
+<li>Opening a bottle cap.</li>
+
+<li>Turning a water tap.</li>
+
+<li>Using a screwdriver.</li>
+
+<li>Rotating a door knob.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 43. PARALLEL FORCES -->
+<!-- ================================================= -->
+
+<section class="card" id="parallel">
+
+<h2>43. Parallel Forces</h2>
+
+<p>
+
+Parallel forces are forces whose lines of action remain parallel to one another.
+
+</p>
+
+<h3>Like Parallel Forces</h3>
+
+<p>
+
+These act in the same direction.
+
+</p>
+
+<h3>Unlike Parallel Forces</h3>
+
+<p>
+
+These act in opposite directions.
+
+</p>
+
+<p>
+
+Parallel forces are important in the study of equilibrium, bridges, roof trusses and beam structures.
+
+</p>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 44. APPLICATIONS OF MOMENTS -->
+<!-- ================================================= -->
+
+<section class="card" id="applications">
+
+<h2>44. Practical Applications of Moments</h2>
+
+<ul>
+
+<li>Opening doors.</li>
+
+<li>Using a wheelbarrow.</li>
+
+<li>Operating a bottle opener.</li>
+
+<li>Using pliers.</li>
+
+<li>Turning a steering wheel.</li>
+
+<li>Using a crowbar.</li>
+
+<li>Operating a spanner or wrench.</li>
+
+<li>Using scissors.</li>
+
+<li>Using a nutcracker.</li>
+
+<li>Using a beam balance.</li>
+
+</ul>
+
+<div class="note">
+
+Applying a force farther from the pivot increases the turning effect, making work easier.
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 45. CIRCULAR MOTION -->
+<!-- ================================================= -->
+
+<section class="card" id="circular">
+
+<h2>45. Circular Motion and Centripetal Force</h2>
+
+<p>
+
+Circular motion is the motion of an object along a circular path.
+
+</p>
+
+<p>
+
+For an object to move continuously in a circle, a force directed towards the centre of the circle is required.
+
+</p>
+
+<h3>Centripetal Force</h3>
+
+<p>
+
+Centripetal force is the inward force that keeps an object moving in a circular path.
+
+</p>
+
+<div class="formula">
+
+Fc = mv² / r
+
+</div>
+
+<p>
+
+Where:</p>
+
+<ul>
+
+<li><strong>Fc</strong> = Centripetal force (N)</li>
+
+<li><strong>m</strong> = Mass (kg)</li>
+
+<li><strong>v</strong> = Velocity (m/s)</li>
+
+<li><strong>r</strong> = Radius of the circular path (m)</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Artificial satellites orbiting the Earth.</li>
+
+<li>The Moon revolving around the Earth.</li>
+
+<li>A stone tied to a string and whirled in a circle.</li>
+
+<li>Vehicles negotiating bends.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 46. EVERYDAY APPLICATIONS OF FORCE -->
+<!-- ================================================= -->
+
+<section class="card" id="daily">
+
+<h2>46. Everyday Applications of Force</h2>
+
+<p>
+
+Forces are involved in almost every activity of daily life. Some important applications include:
+
+</p>
+
+<ul>
+
+<li>Walking and running.</li>
+
+<li>Driving vehicles.</li>
+
+<li>Launching rockets.</li>
+
+<li>Operating machines.</li>
+
+<li>Lifting loads using cranes.</li>
+
+<li>Playing football and other sports.</li>
+
+<li>Construction of buildings and bridges.</li>
+
+<li>Aircraft take-off and landing.</li>
+
+<li>Using elevators and escalators.</li>
+
+<li>Opening and closing doors.</li>
+
+</ul>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 47. KEY WAEC FACTS -->
+<!-- ================================================= -->
+
+<section class="card" id="summary">
+
+<h2>47. Important WAEC Facts to Remember</h2>
+
+<div class="note">
+
+<ul>
+
+<li>Force is a vector quantity.</li>
+
+<li>The SI unit of force is the newton (N).</li>
+
+<li>Balanced forces have zero resultant force.</li>
+
+<li>Unbalanced forces produce acceleration.</li>
+
+<li>Newton's First Law is also called the Law of Inertia.</li>
+
+<li>Newton's Second Law gives the relation F = ma.</li>
+
+<li>Newton's Third Law states that every action has an equal and opposite reaction.</li>
+
+<li>Momentum is the product of mass and velocity.</li>
+
+<li>Impulse equals the change in momentum.</li>
+
+<li>Weight is the gravitational force acting on a body.</li>
+
+<li>Friction always opposes relative motion.</li>
+
+<li>Upthrust equals the weight of fluid displaced.</li>
+
+<li>A low centre of gravity increases stability.</li>
+
+<li>The moment of a force equals force × perpendicular distance.</li>
+
+<li>In equilibrium, the resultant force and resultant moment are both zero.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ================================================= -->
+<!-- 48. RECOMMENDED VIDEO LESSONS -->
+<!-- ================================================= -->
+
+<section class="card" id="videos">
+
+<h2>48. Recommended Video Lessons</h2>
+
+<p>
+
+The following educational resources can help you reinforce your understanding of Force and related topics.
+
+</p>
+
+<a class="btn" href="https://www.khanacademy.org/science/physics/forces-newtons-laws" target="_blank">
+Forces and Newton's Laws (Khan Academy)
+</a>
+
+<a class="btn" href="https://www.youtube.com/results?search_query=force+physics+lesson" target="_blank">
+Force (YouTube)
+</a>
+
+<a class="btn" href="https://www.youtube.com/results?search_query=newton+laws+physics" target="_blank">
+Newton's Laws
+</a>
+
+<a class="btn" href="https://www.youtube.com/results?search_query=moment+of+a+force+physics" target="_blank">
+Moment of a Force
+</a>
+
+<a class="btn" href="https://www.youtube.com/results?search_query=archimedes+principle" target="_blank">
+Archimedes' Principle
+</a>
+
+<a class="btn" href="https://www.youtube.com/results?search_query=friction+physics" target="_blank">
+Friction
+</a>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>&copy; 2026 ACADEX Physics</p>
+
+<p>Developed by <strong>Debug Vigilant</strong></p>
+
+</footer>
+
+<script>  
+
+/* ==========================================
+   ACADEX Physics - Force Notes
+   Developed by Debug Vigilant
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    /* ===============================
+       Reading Progress Bar
+    =============================== */
+
+    const progressBar = document.getElementById("progressBar");
+
+    window.addEventListener("scroll", () => {
+
+        const scrollTop = document.documentElement.scrollTop;
+        const scrollHeight =
+            document.documentElement.scrollHeight -
+            document.documentElement.clientHeight;
+
+        const progress = (scrollTop / scrollHeight) * 100;
+
+        if (progressBar) {
+            progressBar.style.width = progress + "%";
+        }
+
+    });
+
+    /* ===============================
+       Search Notes
+    =============================== */
+
+    const searchInput = document.getElementById("searchInput");
+
+    if (searchInput) {
+
+        searchInput.addEventListener("keyup", function () {
+
+            const keyword = this.value.toLowerCase();
+
+            const cards = document.querySelectorAll(".card");
+
+            cards.forEach(card => {
+
+                const text = card.innerText.toLowerCase();
+
+                if (text.includes(keyword)) {
+
+                    card.style.display = "block";
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+        });
+
+    }
+
+    /* ===============================
+       Back To Top Button
+    =============================== */
+
+    const topBtn = document.createElement("button");
+
+    topBtn.innerHTML = "↑";
+
+    topBtn.id = "topBtn";
+
+    document.body.appendChild(topBtn);
+
+    Object.assign(topBtn.style, {
+
+        position: "fixed",
+        right: "20px",
+        bottom: "20px",
+        width: "50px",
+        height: "50px",
+        border: "none",
+        borderRadius: "50%",
+        background: "#1565C0",
+        color: "#fff",
+        fontSize: "22px",
+        cursor: "pointer",
+        display: "none",
+        zIndex: "9999",
+        boxShadow: "0 5px 12px rgba(0,0,0,.4)"
+
+    });
+
+    window.addEventListener("scroll", () => {
+
+        if (window.scrollY > 400) {
+
+            topBtn.style.display = "block";
+
+        } else {
+
+            topBtn.style.display = "none";
+
+        }
+
+    });
+
+    topBtn.onclick = () => {
+
+        window.scrollTo({
+
+            top: 0,
+            behavior: "smooth"
+
+        });
+
+    };
+
+    /* ===============================
+       Active Navigation Link
+    =============================== */
+
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav a");
+
+    window.addEventListener("scroll", () => {
+
+        let current = "";
+
+        sections.forEach(section => {
+
+            const sectionTop = section.offsetTop - 120;
+
+            if (window.pageYOffset >= sectionTop) {
+
+                current = section.getAttribute("id");
+
+            }
+
+        });
+
+        navLinks.forEach(link => {
+
+            link.classList.remove("active");
+
+            if (link.getAttribute("href") === "#" + current) {
+
+                link.classList.add("active");
+
+            }
+
+        });
+
+    });
+
+    /* ===============================
+       Copy Formula
+    =============================== */
+
+    const formulas = document.querySelectorAll(".formula");
+
+    formulas.forEach(box => {
+
+        const button = document.createElement("button");
+
+        button.textContent = "Copy";
+
+        button.style.marginTop = "10px";
+        button.style.padding = "8px 15px";
+        button.style.border = "none";
+        button.style.borderRadius = "6px";
+        button.style.cursor = "pointer";
+        button.style.background = "#0D47A1";
+        button.style.color = "#fff";
+
+        button.onclick = () => {
+
+            navigator.clipboard.writeText(box.innerText);
+
+            button.textContent = "Copied!";
+
+            setTimeout(() => {
+
+                button.textContent = "Copy";
+
+            }, 1500);
+
+        };
+
+        box.appendChild(document.createElement("br"));
+        box.appendChild(button);
+
+    });
+
+    /* ===============================
+       Reveal Cards While Scrolling
+    =============================== */
+
+    const cards = document.querySelectorAll(".card");
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+
+            }
+
+        });
+
+    }, {
+
+        threshold: 0.15
+
+    });
+
+    cards.forEach(card => {
+
+        observer.observe(card);
+
+    });
+
+    /* ===============================
+       Print Button
+    =============================== */
+
+    const printBtn = document.createElement("button");
+
+    printBtn.textContent = "🖨 Print Notes";
+
+    document.body.appendChild(printBtn);
+
+    Object.assign(printBtn.style, {
+
+        position: "fixed",
+        left: "20px",
+        bottom: "20px",
+        background: "#00897B",
+        color: "#fff",
+        border: "none",
+        padding: "12px 18px",
+        borderRadius: "8px",
+        cursor: "pointer",
+        zIndex: "9999"
+
+    });
+
+    printBtn.onclick = () => {
+
+        window.print();
+
+    };
+
+    /* ===============================
+       Current Year
+    =============================== */
+
+    const year = new Date().getFullYear();
+
+    const footer = document.querySelector("footer");
+
+    if (footer) {
+
+        footer.innerHTML = `
+        <p>&copy; ${year} ACADEX Physics</p>
+        <p>Developed by <strong>Debug Vigilant</strong></p>
+        `;
+
+    }
+
+});
+</script>
+
+</body>
+</html>

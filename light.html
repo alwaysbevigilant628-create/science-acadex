@@ -1,0 +1,3996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Light | ACADEX Physics</title>
+
+<link rel="stylesheet" href="light.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+  
+/*==================================================
+  ACADEX | LIGHT PAGE
+  PREMIUM CSS
+  Corrected & Clean Version
+==================================================*/
+
+/*==================================================
+  GOOGLE FONT
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/*==================================================
+  CSS VARIABLES
+==================================================*/
+
+:root{
+
+    --primary:#1565c0;
+    --primary-dark:#0d47a1;
+
+    --secondary:#ffb703;
+    --secondary-light:#ffd166;
+
+    --white:#ffffff;
+    --black:#000000;
+
+    --bg:#f4f8fc;
+    --card:#ffffff;
+
+    /* ALL NORMAL TEXT BLACK */
+    --text:#000000;
+    --text-light:#000000;
+
+    --success:#2e7d32;
+    --danger:#d32f2f;
+
+    --border:#e5e7eb;
+
+    --radius:18px;
+
+    --shadow:0 12px 35px rgba(0,0,0,.10);
+    --shadow-hover:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+
+/*==================================================
+  RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--bg);
+
+    color:#000000;
+
+    line-height:1.8;
+
+    overflow-x:hidden;
+
+}
+
+
+/*==================================================
+  GLOBAL TEXT — BLACK
+==================================================*/
+
+body,
+p,
+li,
+span,
+label,
+small,
+strong,
+em,
+td,
+th,
+figcaption,
+.card p,
+.card li,
+.card span,
+.card small,
+.highlight,
+.fact-box,
+.note-box{
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  HEADINGS
+==================================================*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:#000000;
+
+    line-height:1.3;
+
+}
+
+
+/*==================================================
+  SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e8eef6;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:var(--primary-dark);
+}
+
+
+/*==================================================
+  LINKS
+==================================================*/
+
+a{
+
+    text-decoration:none;
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  HERO SECTION
+==================================================*/
+
+.hero{
+
+    position:relative;
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:url(
+        "https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=1500&q=80"
+    )
+    center center/cover no-repeat;
+
+    overflow:hidden;
+
+}
+
+
+/*==================================================
+  HERO OVERLAY
+==================================================*/
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        rgba(0,0,0,.84),
+        rgba(13,71,161,.58)
+    );
+
+}
+
+
+/*==================================================
+  HERO CONTENT
+==================================================*/
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    width:90%;
+
+    max-width:900px;
+
+    color:#ffffff;
+
+    animation:fadeInUp 1.2s ease;
+
+}
+
+
+/*==================================================
+  HERO TEXT
+==================================================*/
+
+/*
+  Hero text remains white because it sits
+  directly on the dark image overlay.
+*/
+
+.hero h1{
+
+    color:#ffffff;
+
+    font-size:4rem;
+
+    font-weight:800;
+
+    margin-bottom:18px;
+
+    line-height:1.2;
+
+}
+
+.hero p{
+
+    color:#ffffff;
+
+    font-size:1.15rem;
+
+    max-width:760px;
+
+    margin:0 auto 35px;
+
+}
+
+
+/*==================================================
+  SUBJECT BADGE
+==================================================*/
+
+.subject-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    background:rgba(255,255,255,.12);
+
+    color:#ffffff;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    backdrop-filter:blur(10px);
+
+    -webkit-backdrop-filter:blur(10px);
+
+    font-size:.95rem;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+    border:1px solid rgba(255,255,255,.2);
+
+}
+
+
+/*==================================================
+  HERO BUTTONS
+==================================================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+}
+
+
+/*==================================================
+  PRIMARY BUTTON
+==================================================*/
+
+.btn-primary{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:15px 35px;
+
+    background:var(--secondary);
+
+    color:#000000;
+
+    font-weight:700;
+
+    border-radius:50px;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 8px 18px rgba(255,183,3,.35);
+
+}
+
+.btn-primary:hover{
+
+    background:var(--secondary-light);
+
+    color:#000000;
+
+    transform:translateY(-5px);
+
+}
+
+
+/*==================================================
+  SECONDARY BUTTON
+==================================================*/
+
+.btn-secondary{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:15px 35px;
+
+    border:2px solid #ffffff;
+
+    color:#ffffff;
+
+    font-weight:600;
+
+    border-radius:50px;
+
+    transition:.35s ease;
+
+}
+
+.btn-secondary:hover{
+
+    background:#ffffff;
+
+    color:#000000;
+
+    transform:translateY(-5px);
+
+}
+
+
+/*==================================================
+  NAVIGATION
+==================================================*/
+
+.topic-nav{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    padding:18px;
+
+    background:var(--primary);
+
+    box-shadow:
+        0 6px 20px rgba(0,0,0,.18);
+
+}
+
+.topic-nav a{
+
+    color:#ffffff;
+
+    padding:12px 20px;
+
+    border-radius:30px;
+
+    font-size:.95rem;
+
+    font-weight:500;
+
+    transition:.3s ease;
+
+    white-space:nowrap;
+
+}
+
+.topic-nav a:hover{
+
+    background:rgba(255,255,255,.18);
+
+    color:#ffffff;
+
+}
+
+.topic-nav a.active{
+
+    background:var(--secondary);
+
+    color:#000000;
+
+    font-weight:700;
+
+}
+
+
+/*==================================================
+  MAIN CONTENT
+==================================================*/
+
+main{
+
+    width:100%;
+
+    padding:60px 20px;
+
+}
+
+.notes{
+
+    width:100%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(340px,1fr));
+
+    gap:30px;
+
+    align-items:start;
+
+}
+
+
+/*==================================================
+  CARD
+==================================================*/
+
+.card{
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    padding:30px;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s ease;
+
+    border-top:5px solid var(--primary);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--secondary),
+            var(--primary)
+        );
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+
+/*==================================================
+  CARD HEADER
+==================================================*/
+
+.card-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+.card-header i{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#ffffff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    flex-shrink:0;
+
+}
+
+.card-header h2{
+
+    font-size:1.8rem;
+
+    color:#000000;
+
+    font-weight:700;
+
+}
+
+
+/*==================================================
+  CARD HEADINGS
+==================================================*/
+
+.card h3{
+
+    margin-top:25px;
+
+    margin-bottom:12px;
+
+    font-size:1.3rem;
+
+    color:#000000;
+
+    font-weight:700;
+
+}
+
+.card h4{
+
+    margin-top:18px;
+
+    margin-bottom:10px;
+
+    font-size:1.1rem;
+
+    color:#000000;
+
+    font-weight:600;
+
+}
+
+
+/*==================================================
+  CARD PARAGRAPHS
+==================================================*/
+
+.card p{
+
+    margin-bottom:18px;
+
+    text-align:justify;
+
+    font-size:1rem;
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  LISTS
+==================================================*/
+
+.card ul,
+.card ol{
+
+    padding-left:25px;
+
+    margin-bottom:20px;
+
+}
+
+.card li{
+
+    margin-bottom:10px;
+
+    line-height:1.8;
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  HORIZONTAL LINE
+==================================================*/
+
+.card hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#e5e5e5;
+
+    margin:30px 0;
+
+}
+
+
+/*==================================================
+  TABLE
+==================================================*/
+
+.comparison-table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:0;
+
+    margin-top:25px;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+    border:1px solid #e6e6e6;
+
+}
+
+.comparison-table th{
+
+    background:var(--primary);
+
+    color:#ffffff;
+
+    padding:15px;
+
+    font-size:16px;
+
+    text-align:left;
+
+    border:none;
+
+}
+
+.comparison-table td{
+
+    padding:14px;
+
+    border:1px solid #e6e6e6;
+
+    background:#ffffff;
+
+    color:#000000;
+
+}
+
+.comparison-table tr:nth-child(even) td{
+
+    background:#f8fbff;
+
+}
+
+.comparison-table tr:hover td{
+
+    background:#eef6ff;
+
+}
+
+
+/*==================================================
+  NOTE BOX
+==================================================*/
+
+.note-box{
+
+    margin-top:30px;
+
+    padding:22px;
+
+    background:#fff8e8;
+
+    border-left:6px solid var(--secondary);
+
+    border-radius:12px;
+
+}
+
+.note-box h3{
+
+    margin-top:0;
+
+    margin-bottom:15px;
+
+    color:#000000;
+
+}
+
+.note-box ul{
+
+    margin-bottom:0;
+
+}
+
+.note-box li{
+
+    font-weight:500;
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  FORMULA BOX
+==================================================*/
+
+.formula{
+
+    margin:20px 0;
+
+    padding:18px;
+
+    text-align:center;
+
+    background:#edf6ff;
+
+    border-left:5px solid var(--primary);
+
+    border-radius:10px;
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  VIDEO SECTION
+==================================================*/
+
+.video-links{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+    margin-top:25px;
+
+}
+
+.video-links a{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    padding:20px;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s ease;
+
+    color:#000000;
+
+    border-left:5px solid #ff0000;
+
+}
+
+.video-links a:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.video-links i{
+
+    font-size:40px;
+
+    color:#ff0000;
+
+    margin-top:5px;
+
+    flex-shrink:0;
+
+}
+
+.video-links h4{
+
+    margin:0 0 8px;
+
+    font-size:18px;
+
+    color:#000000;
+
+}
+
+.video-links p{
+
+    margin:0;
+
+    font-size:15px;
+
+    color:#000000;
+
+    line-height:1.6;
+
+}
+
+
+/*==================================================
+  REVISION BOX
+==================================================*/
+
+.revision-box{
+
+    margin-top:35px;
+
+    padding:28px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1565c0,
+            #0d47a1
+        );
+
+    color:#ffffff;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.revision-box h2{
+
+    margin-bottom:15px;
+
+    color:#ffffff;
+
+}
+
+.revision-box p,
+.revision-box li,
+.revision-box span{
+
+    color:#ffffff;
+
+}
+
+.revision-box ul{
+
+    padding-left:22px;
+
+}
+
+.revision-box li{
+
+    margin-bottom:12px;
+
+}
+
+
+/*==================================================
+  HIGHLIGHT BOX
+==================================================*/
+
+.highlight{
+
+    background:#e8f3ff;
+
+    padding:20px;
+
+    border-left:5px solid var(--primary);
+
+    border-radius:12px;
+
+    margin:25px 0;
+
+    color:#000000;
+
+}
+
+.highlight strong{
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  IMPORTANT FACT BOX
+==================================================*/
+
+.fact-box{
+
+    margin-top:25px;
+
+    padding:20px;
+
+    background:#fff7d6;
+
+    border-radius:12px;
+
+    border-left:5px solid var(--secondary);
+
+    color:#000000;
+
+}
+
+.fact-box h3{
+
+    margin-bottom:12px;
+
+    color:#000000;
+
+}
+
+
+/*==================================================
+  GENERAL BUTTON
+==================================================*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:14px 30px;
+
+    background:var(--primary);
+
+    color:#ffffff;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.3s ease;
+
+}
+
+.btn:hover{
+
+    background:var(--primary-dark);
+
+    color:#ffffff;
+
+    transform:translateY(-4px);
+
+}
+
+
+/*==================================================
+  SCROLL TO TOP
+==================================================*/
+
+#topBtn{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#ffffff;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    display:none;
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.25);
+
+    transition:.35s ease;
+
+    z-index:999;
+
+}
+
+#topBtn:hover{
+
+    background:var(--secondary);
+
+    color:#000000;
+
+    transform:scale(1.1);
+
+}
+
+
+/*==================================================
+  FOOTER
+==================================================*/
+
+footer{
+
+    margin-top:70px;
+
+    padding:40px 20px;
+
+    background:#0d47a1;
+
+    text-align:center;
+
+    color:#ffffff;
+
+}
+
+footer h3{
+
+    margin-bottom:10px;
+
+    color:#ffffff;
+
+}
+
+footer p{
+
+    color:#ffffff;
+
+    margin-bottom:10px;
+
+}
+
+footer a{
+
+    color:var(--secondary);
+
+    font-weight:600;
+
+}
+
+footer a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+/*==================================================
+  UTILITIES
+==================================================*/
+
+.text-center{
+    text-align:center;
+}
+
+.mt-20{
+    margin-top:20px;
+}
+
+.mt-
+</style>
+</head>
+
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+
+<header class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<span class="subject-badge">
+<i class="fas fa-graduation-cap"></i>
+ACADEX Physics
+</span>
+
+<h1>
+<i class="fas fa-lightbulb"></i>
+Light
+</h1>
+
+<p>
+Master everything about Light for SHS, WASSCE and WAEC with comprehensive notes, illustrations, diagrams, important facts, practical applications and video lessons.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#notes" class="btn-primary">
+Start Learning
+</a>
+
+<a href="#videos" class="btn-secondary">
+Watch Lessons
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav class="topic-nav">
+
+<a href="#intro">Introduction</a>
+
+<a href="#nature">Nature of Light</a>
+
+<a href="#sources">Sources</a>
+
+<a href="#materials">Materials</a>
+
+<a href="#propagation">Propagation</a>
+
+<a href="#reflection">Reflection</a>
+
+<a href="#refraction">Refraction</a>
+
+<a href="#dispersion">Dispersion</a>
+
+<a href="#mirrors">Mirrors</a>
+
+<a href="#lenses">Lenses</a>
+
+<a href="#eye">Human Eye</a>
+
+<a href="#defects">Eye Defects</a>
+
+<a href="#optical">Optical Instruments</a>
+
+<a href="#summary">Summary</a>
+
+<a href="#videos">Videos</a>
+
+</nav>
+
+<!-- ================= MAIN NOTES ================= -->
+
+<main id="notes" class="notes">
+  
+  <!-- ========================================= -->
+<!-- INTRODUCTION -->
+<!-- ========================================= -->
+
+<section class="card" id="intro">
+
+<div class="card-header">
+<i class="fas fa-lightbulb"></i>
+<h2>Introduction to Light</h2>
+</div>
+
+<p>
+Light is a form of energy that produces the sensation of vision. It enables humans and other living organisms to see objects around them. Whenever light falls on an object and is reflected into our eyes, the object becomes visible. Without light, the human eye cannot see anything.
+</p>
+
+<p>
+The branch of Physics that deals with the study of light is called <strong>Optics</strong>. Optics explains how light behaves, how images are formed, how lenses and mirrors work, and how optical instruments such as microscopes, telescopes and cameras function.
+</p>
+
+<p>
+Light is one of the fastest known forms of energy. In a vacuum, it travels at a speed of approximately <strong>3.0 × 10<sup>8</sup> metres per second (300,000 km/s)</strong>. However, its speed decreases when it passes through transparent materials such as water, glass or plastic.
+</p>
+
+<h3>Importance of Light</h3>
+
+<ul>
+
+<li>Enables us to see our surroundings.</li>
+
+<li>Provides energy from the Sun for life on Earth.</li>
+
+<li>Allows green plants to manufacture food through photosynthesis.</li>
+
+<li>Used in photography and videography.</li>
+
+<li>Used in fibre-optic communication.</li>
+
+<li>Used in medical diagnosis and laser surgery.</li>
+
+<li>Used in telescopes to study stars and planets.</li>
+
+<li>Used in microscopes to observe tiny organisms.</li>
+
+<li>Used in traffic signals and warning lights.</li>
+
+<li>Essential in scientific research and technology.</li>
+
+</ul>
+
+<h3>Characteristics of Light</h3>
+
+<ul>
+
+<li>Light is a form of electromagnetic energy.</li>
+
+<li>It travels in straight lines in a uniform medium.</li>
+
+<li>It can travel through a vacuum.</li>
+
+<li>It does not require a material medium for transmission.</li>
+
+<li>It can be reflected, refracted and dispersed.</li>
+
+<li>It can be absorbed, transmitted or scattered.</li>
+
+<li>It exhibits both wave-like and particle-like properties.</li>
+
+<li>Its speed in a vacuum is constant.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Note</h3>
+
+<p>
+For WAEC examinations, students should know the definition of light, its speed in a vacuum, its characteristics, importance, and be able to distinguish between luminous and non-luminous objects.
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- NATURE OF LIGHT -->
+<!-- ========================================= -->
+
+<section class="card" id="nature">
+
+<div class="card-header">
+<i class="fas fa-sun"></i>
+<h2>Nature of Light</h2>
+</div>
+
+<p>
+Scientists have studied light for centuries to understand its behaviour. Various experiments have shown that light behaves both as a wave and as a stream of tiny particles called photons. This means that light possesses a dual nature known as <strong>wave-particle duality</strong>.
+</p>
+
+<p>
+Light is an electromagnetic wave. Unlike sound waves, it does not require a material medium such as air, water or solids to travel. This explains why sunlight can travel through the empty space between the Sun and the Earth.
+</p>
+
+<h3>Wave Nature of Light</h3>
+
+<p>
+According to the wave theory, light travels in the form of transverse electromagnetic waves. This theory explains many phenomena such as reflection, refraction, diffraction, interference and polarization.
+</p>
+
+<ul>
+
+<li>Light travels in waves.</li>
+
+<li>It can be reflected by mirrors.</li>
+
+<li>It can be refracted when moving between different media.</li>
+
+<li>It can spread out after passing through a narrow opening (diffraction).</li>
+
+<li>It can produce interference patterns.</li>
+
+</ul>
+
+<h3>Particle Nature of Light</h3>
+
+<p>
+The particle theory states that light consists of tiny packets of energy called <strong>photons</strong>. Each photon carries a specific amount of energy depending on its frequency.
+</p>
+
+<p>
+The particle nature explains phenomena such as the photoelectric effect, where electrons are emitted from a metal surface when light shines on it.
+</p>
+
+<h3>Electromagnetic Nature of Light</h3>
+
+<p>
+Light belongs to the electromagnetic spectrum. It consists of oscillating electric and magnetic fields that are perpendicular to one another and also perpendicular to the direction of motion.
+</p>
+
+<h3>Properties of Light</h3>
+
+<ul>
+
+<li>Travels in straight lines in a uniform medium.</li>
+
+<li>Requires no material medium for propagation.</li>
+
+<li>Travels fastest in a vacuum.</li>
+
+<li>Can be reflected.</li>
+
+<li>Can be refracted.</li>
+
+<li>Can be dispersed into different colours.</li>
+
+<li>Can be transmitted, absorbed or scattered.</li>
+
+<li>Can form shadows when blocked by opaque objects.</li>
+
+<li>Has both wave and particle characteristics.</li>
+
+</ul>
+
+<h3>Evidence That Light Travels in Straight Lines</h3>
+
+<ul>
+
+<li>Formation of shadows.</li>
+
+<li>Solar and lunar eclipses.</li>
+
+<li>Image formation in a pinhole camera.</li>
+
+<li>Laser beams travelling in straight paths.</li>
+
+<li>Searchlights and torchlights produce straight beams.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-star"></i> WAEC Examination Tip</h3>
+
+<p>
+Students should be able to explain why light is classified as an electromagnetic wave, state its dual nature, list its properties, and describe evidence that light travels in straight lines. These concepts are frequently tested in WAEC theory and objective questions.
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- SOURCES OF LIGHT -->
+<!-- ========================================= -->
+
+<section class="card" id="sources">
+
+<div class="card-header">
+<i class="fas fa-sun"></i>
+<h2>Sources of Light</h2>
+</div>
+
+<p>
+A source of light is any object that produces and emits its own light. Without a source of light, the environment would be dark and objects would not be visible. Sources of light may occur naturally or may be made by humans.
+</p>
+
+<h3>Natural Sources of Light</h3>
+
+<p>
+Natural sources of light are objects found in nature that emit light without being manufactured by humans.
+</p>
+
+<ul>
+
+<li>The Sun</li>
+
+<li>Stars</li>
+
+<li>Lightning</li>
+
+<li>Fireflies (Glow-worms)</li>
+
+<li>Volcanic lava</li>
+
+</ul>
+
+<h3>Artificial Sources of Light</h3>
+
+<p>
+Artificial sources of light are produced by humans to provide illumination or serve special purposes.
+</p>
+
+<ul>
+
+<li>Electric bulbs</li>
+
+<li>LED lamps</li>
+
+<li>Fluorescent lamps</li>
+
+<li>Torchlights</li>
+
+<li>Candles</li>
+
+<li>Lanterns</li>
+
+<li>Laser lights</li>
+
+<li>Television and phone screens</li>
+
+</ul>
+
+<h3>Luminous Objects</h3>
+
+<p>
+Luminous objects are objects that produce their own light. They can be seen even in complete darkness because they emit light.
+</p>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>The Sun</li>
+
+<li>Stars</li>
+
+<li>Electric bulbs</li>
+
+<li>Candles</li>
+
+<li>Fire</li>
+
+<li>Lightning</li>
+
+<li>Fireflies</li>
+
+</ul>
+
+<h3>Non-Luminous Objects</h3>
+
+<p>
+Non-luminous objects do not produce their own light. They are seen only when light from a luminous source falls on them and is reflected into our eyes.
+</p>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>The Moon</li>
+
+<li>Books</li>
+
+<li>Trees</li>
+
+<li>Human beings</li>
+
+<li>Buildings</li>
+
+<li>Tables and chairs</li>
+
+<li>Vehicles</li>
+
+</ul>
+
+<h3>Comparison Between Luminous and Non-Luminous Objects</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Luminous Objects</th>
+<th>Non-Luminous Objects</th>
+</tr>
+
+<tr>
+<td>Produce their own light.</td>
+<td>Do not produce light.</td>
+</tr>
+
+<tr>
+<td>Can be seen in darkness.</td>
+<td>Need light to be seen.</td>
+</tr>
+
+<tr>
+<td>Examples: Sun, stars, bulb.</td>
+<td>Examples: Moon, book, chair.</td>
+</tr>
+
+</table>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Note</h3>
+
+<p>
+Students should be able to distinguish between natural and artificial sources of light and explain the difference between luminous and non-luminous objects with appropriate examples.
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- TRANSPARENT, TRANSLUCENT AND OPAQUE MATERIALS -->
+<!-- ========================================= -->
+
+<section class="card" id="materials">
+
+<div class="card-header">
+<i class="fas fa-layer-group"></i>
+<h2>Transparent, Translucent and Opaque Materials</h2>
+</div>
+
+<p>
+When light falls on a material, it may pass completely through it, pass partially through it, or fail to pass through it at all. Based on this behaviour, materials are classified as <strong>transparent</strong>, <strong>translucent</strong>, or <strong>opaque</strong>.
+</p>
+
+<h3>1. Transparent Materials</h3>
+
+<p>
+Transparent materials allow almost all the light falling on them to pass through. Objects viewed through transparent materials can be seen clearly because very little light is absorbed or scattered.
+</p>
+
+<p><strong>Examples include:</strong></p>
+
+<ul>
+<li>Clear glass</li>
+<li>Clean water</li>
+<li>Air</li>
+<li>Transparent plastic sheets</li>
+<li>Camera lenses</li>
+</ul>
+
+<h3>Characteristics of Transparent Materials</h3>
+
+<ul>
+<li>Transmit nearly all incident light.</li>
+<li>Produce clear images.</li>
+<li>Have little or no scattering of light.</li>
+<li>Commonly used in windows, spectacles and optical instruments.</li>
+</ul>
+
+<h3>2. Translucent Materials</h3>
+
+<p>
+Translucent materials allow only part of the light to pass through them. The transmitted light is scattered, making objects viewed through them appear blurred or unclear.
+</p>
+
+<p><strong>Examples include:</strong></p>
+
+<ul>
+<li>Frosted glass</li>
+<li>Tracing paper</li>
+<li>Wax paper</li>
+<li>Thin fabric</li>
+<li>Cloudy plastic</li>
+</ul>
+
+<h3>Characteristics of Translucent Materials</h3>
+
+<ul>
+<li>Transmit only some of the incident light.</li>
+<li>Scatter light in different directions.</li>
+<li>Produce blurred images.</li>
+<li>Provide privacy while allowing light to enter.</li>
+</ul>
+
+<h3>3. Opaque Materials</h3>
+
+<p>
+Opaque materials do not allow light to pass through them. Most of the light falling on them is either absorbed or reflected, making it impossible to see through them.
+</p>
+
+<p><strong>Examples include:</strong></p>
+
+<ul>
+<li>Wood</li>
+<li>Stone</li>
+<li>Metal</li>
+<li>Brick walls</li>
+<li>Books</li>
+<li>Human body</li>
+</ul>
+
+<h3>Characteristics of Opaque Materials</h3>
+
+<ul>
+<li>Do not transmit light.</li>
+<li>Cast shadows when illuminated.</li>
+<li>Cannot be seen through.</li>
+<li>Either absorb or reflect incident light.</li>
+</ul>
+
+<h3>Comparison of Materials</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Property</th>
+<th>Transparent</th>
+<th>Translucent</th>
+<th>Opaque</th>
+</tr>
+
+<tr>
+<td>Light Transmission</td>
+<td>Almost all light passes through.</td>
+<td>Some light passes through.</td>
+<td>No light passes through.</td>
+</tr>
+
+<tr>
+<td>Image Formation</td>
+<td>Clear image.</td>
+<td>Blurred image.</td>
+<td>No image.</td>
+</tr>
+
+<tr>
+<td>Examples</td>
+<td>Glass, water, air.</td>
+<td>Tracing paper, frosted glass.</td>
+<td>Wood, metal, brick.</td>
+</tr>
+
+</table>
+
+<h3>Applications</h3>
+
+<ul>
+<li>Transparent glass is used for windows, microscopes and telescopes.</li>
+<li>Translucent glass is used in bathrooms and office partitions for privacy.</li>
+<li>Opaque materials are used for walls, doors, roofs and protective coverings.</li>
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tip</h3>
+
+<p>
+You should be able to classify everyday objects as transparent, translucent or opaque, explain why each belongs to its group, and state practical applications. WAEC often tests this concept in multiple-choice and structured questions.
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- RECTILINEAR PROPAGATION OF LIGHT -->
+<!-- ========================================= -->
+
+<section class="card" id="propagation">
+
+<div class="card-header">
+<i class="fas fa-arrow-right"></i>
+<h2>Rectilinear Propagation of Light</h2>
+</div>
+
+<p>
+Rectilinear propagation of light is the principle that <strong>light travels in straight lines</strong> as long as it moves through a uniform transparent medium such as air, water or glass. This principle explains many natural phenomena, including the formation of shadows, eclipses and images produced by a pinhole camera.
+</p>
+
+<p>
+When light encounters an obstacle, it cannot bend around it under normal conditions. Instead, the object blocks the light, producing a shadow behind it.
+</p>
+
+<h3>Evidence that Light Travels in Straight Lines</h3>
+
+<ul>
+
+<li>Formation of shadows.</li>
+
+<li>Formation of solar and lunar eclipses.</li>
+
+<li>Images produced by a pinhole camera.</li>
+
+<li>Laser beams travel in straight paths.</li>
+
+<li>Torchlights and searchlights produce straight beams.</li>
+
+</ul>
+
+<h3>Shadow</h3>
+
+<p>
+A <strong>shadow</strong> is the dark region formed behind an opaque object when it blocks light from a source. The size and shape of the shadow depend on the size of the light source, the size of the object and the distance between the light source, the object and the screen.
+</p>
+
+<h3>Types of Shadows</h3>
+
+<h4>1. Umbra</h4>
+
+<p>
+The <strong>umbra</strong> is the completely dark part of a shadow where all the light from the source is blocked. An observer standing in the umbra cannot see the light source.
+</p>
+
+<h4>2. Penumbra</h4>
+
+<p>
+The <strong>penumbra</strong> is the partially shaded region surrounding the umbra. In this region, only part of the light source is blocked, so some light still reaches the observer.
+</p>
+
+<h3>Pinhole Camera</h3>
+
+<p>
+A pinhole camera is a simple optical device consisting of a light-proof box with a very small hole on one side and a screen on the opposite side. Light from the object passes through the tiny hole and forms an image on the screen.
+</p>
+
+<h3>Characteristics of the Image Formed</h3>
+
+<ul>
+
+<li>Real</li>
+
+<li>Inverted (upside down)</li>
+
+<li>Usually smaller than the object</li>
+
+<li>Can be projected onto a screen</li>
+
+</ul>
+
+<h3>Advantages of a Pinhole Camera</h3>
+
+<ul>
+
+<li>Simple construction.</li>
+
+<li>No lens is required.</li>
+
+<li>Produces sharp images when the hole is very small.</li>
+
+</ul>
+
+<h3>Disadvantages of a Pinhole Camera</h3>
+
+<ul>
+
+<li>Produces dim images.</li>
+
+<li>Long exposure time is needed.</li>
+
+<li>Cannot focus images.</li>
+
+</ul>
+
+<h3>Solar Eclipse</h3>
+
+<p>
+A <strong>solar eclipse</strong> occurs when the Moon passes between the Sun and the Earth, preventing sunlight from reaching some parts of the Earth. People standing in the Moon's umbra experience a total solar eclipse, while those in the penumbra experience a partial solar eclipse.
+</p>
+
+<h3>Lunar Eclipse</h3>
+
+<p>
+A <strong>lunar eclipse</strong> occurs when the Earth passes between the Sun and the Moon, causing the Earth's shadow to fall on the Moon. This event can only occur during a full moon.
+</p>
+
+<h3>Applications of Rectilinear Propagation of Light</h3>
+
+<ul>
+
+<li>Pinhole cameras.</li>
+
+<li>Formation of shadows.</li>
+
+<li>Surveying instruments.</li>
+
+<li>Laser alignment.</li>
+
+<li>Photography.</li>
+
+<li>Solar and lunar eclipse studies.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tip</h3>
+
+<p>
+Be able to explain why light travels in straight lines, distinguish between <strong>umbra</strong> and <strong>penumbra</strong>, describe the working principle of a pinhole camera, and explain how solar and lunar eclipses occur. These are frequently tested in WAEC practical and theory examinations.
+</p>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- REFLECTION OF LIGHT -->
+<!-- ========================================= -->
+
+<section class="card" id="reflection">
+
+<div class="card-header">
+<i class="fas fa-mirror"></i>
+<h2>Reflection of Light</h2>
+</div>
+
+<p>
+Reflection is the bouncing back of light into the same medium after it strikes the surface of an object. Reflection enables us to see non-luminous objects because light from a luminous source falls on the object and is reflected into our eyes.
+</p>
+
+<p>
+Reflection occurs on smooth surfaces such as mirrors and polished metals as well as rough surfaces such as walls and roads. However, the quality of the reflected light depends on the nature of the surface.
+</p>
+
+<h3>Conditions Necessary for Reflection</h3>
+
+<ul>
+
+<li>There must be a source of light.</li>
+
+<li>There must be a reflecting surface.</li>
+
+<li>Light must fall on the reflecting surface.</li>
+
+<li>An observer must be positioned to receive the reflected rays.</li>
+
+</ul>
+
+<h3>Important Terms</h3>
+
+<p><strong>Incident Ray:</strong> The ray of light that strikes a reflecting surface.</p>
+
+<p><strong>Reflected Ray:</strong> The ray that bounces away from the surface after reflection.</p>
+
+<p><strong>Normal:</strong> An imaginary line drawn perpendicular (90°) to the reflecting surface at the point where the incident ray strikes.</p>
+
+<p><strong>Angle of Incidence (i):</strong> The angle between the incident ray and the normal.</p>
+
+<p><strong>Angle of Reflection (r):</strong> The angle between the reflected ray and the normal.</p>
+
+<h3>Laws of Reflection</h3>
+
+<ol>
+
+<li>The incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane.</li>
+
+<li>The angle of incidence is equal to the angle of reflection (<strong>i = r</strong>).</li>
+
+</ol>
+
+<h3>Types of Reflection</h3>
+
+<h4>1. Regular Reflection</h4>
+
+<p>
+Regular reflection occurs when light falls on a smooth and polished surface such as a plane mirror. The reflected rays remain parallel, producing a clear and sharp image.
+</p>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>Plane mirror</li>
+
+<li>Calm water</li>
+
+<li>Polished metal</li>
+
+</ul>
+
+<h4>2. Diffuse (Irregular) Reflection</h4>
+
+<p>
+Diffuse reflection occurs when light falls on a rough surface. The reflected rays scatter in different directions, so no clear image is formed.
+</p>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+
+<li>Wall</li>
+
+<li>Road surface</li>
+
+<li>Paper</li>
+
+<li>Wood</li>
+
+</ul>
+
+<h3>Plane Mirror</h3>
+
+<p>
+A plane mirror is a mirror with a flat reflecting surface. It produces images that have unique characteristics.
+</p>
+
+<h3>Characteristics of the Image Formed by a Plane Mirror</h3>
+
+<ul>
+
+<li>Virtual.</li>
+
+<li>Erect (upright).</li>
+
+<li>Same size as the object.</li>
+
+<li>Laterally inverted (left and right are reversed).</li>
+
+<li>Same distance behind the mirror as the object is in front of it.</li>
+
+<li>Cannot be projected onto a screen.</li>
+
+</ul>
+
+<h3>Lateral Inversion</h3>
+
+<p>
+Lateral inversion is the sideways reversal of an image formed by a plane mirror. For example, your right hand appears as the left hand in the mirror.
+</p>
+
+<h3>Applications of Reflection</h3>
+
+<ul>
+
+<li>Dressing mirrors.</li>
+
+<li>Rear-view mirrors in vehicles.</li>
+
+<li>Periscopes.</li>
+
+<li>Kaleidoscopes.</li>
+
+<li>Reflecting telescopes.</li>
+
+<li>Solar cookers.</li>
+
+<li>Searchlights.</li>
+
+<li>Dentist's mirrors.</li>
+
+</ul>
+
+<h3>Advantages of Plane Mirrors</h3>
+
+<ul>
+
+<li>Produce clear images.</li>
+
+<li>Simple and inexpensive.</li>
+
+<li>Require little maintenance.</li>
+
+<li>Useful in homes, schools and laboratories.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-star"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>State the two laws of reflection correctly.</li>
+
+<li>Differentiate between regular and diffuse reflection.</li>
+
+<li>State at least five characteristics of images formed by a plane mirror.</li>
+
+<li>Define lateral inversion with an example.</li>
+
+<li>Draw and label a simple ray diagram showing the incident ray, reflected ray, normal, angle of incidence and angle of reflection.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- REFRACTION OF LIGHT -->
+<!-- ========================================= -->
+
+<section class="card" id="refraction">
+
+<div class="card-header">
+<i class="fas fa-water"></i>
+<h2>Refraction of Light</h2>
+</div>
+
+<p>
+Refraction is the change in the direction of light as it passes from one transparent medium into another medium of different optical density. This change in direction occurs because the speed of light changes when it enters a different medium.
+</p>
+
+<p>
+For example, when light travels from air into glass or water, it slows down and bends towards the normal. When it travels from glass or water into air, it speeds up and bends away from the normal.
+</p>
+
+<h3>Causes of Refraction</h3>
+
+<ul>
+
+<li>Change in the speed of light.</li>
+
+<li>Difference in the optical density of the two media.</li>
+
+<li>Light entering the second medium at an angle other than 90°.</li>
+
+</ul>
+
+<h3>Important Terms</h3>
+
+<p><strong>Incident Ray:</strong> The ray of light approaching the boundary.</p>
+
+<p><strong>Refracted Ray:</strong> The ray of light after entering the second medium.</p>
+
+<p><strong>Normal:</strong> An imaginary line drawn at 90° to the boundary.</p>
+
+<p><strong>Angle of Incidence (i):</strong> The angle between the incident ray and the normal.</p>
+
+<p><strong>Angle of Refraction (r):</strong> The angle between the refracted ray and the normal.</p>
+
+<h3>Laws of Refraction (Snell's Laws)</h3>
+
+<ol>
+
+<li>The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.</li>
+
+<li>For a given pair of media, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant.</li>
+
+</ol>
+
+<h3>Refractive Index</h3>
+
+<p>
+The refractive index of a medium is the ratio of the speed of light in a vacuum to its speed in that medium.
+</p>
+
+<p><strong>Formula:</strong></p>
+
+<p>
+n = Speed of light in vacuum ÷ Speed of light in the medium
+</p>
+
+<h3>Behaviour of Light During Refraction</h3>
+
+<ul>
+
+<li>From air to glass → bends towards the normal.</li>
+
+<li>From air to water → bends towards the normal.</li>
+
+<li>From glass to air → bends away from the normal.</li>
+
+<li>From water to air → bends away from the normal.</li>
+
+<li>Along the normal → no bending occurs.</li>
+
+</ul>
+
+<h3>Effects of Refraction</h3>
+
+<ul>
+
+<li>A stick partly immersed in water appears bent.</li>
+
+<li>The bottom of a swimming pool appears raised.</li>
+
+<li>A coin in water appears closer than it really is.</li>
+
+<li>Stars appear to twinkle.</li>
+
+<li>The Sun is seen before it actually rises and after it has set.</li>
+
+</ul>
+
+<h3>Applications of Refraction</h3>
+
+<ul>
+
+<li>Eyeglasses.</li>
+
+<li>Magnifying glasses.</li>
+
+<li>Microscopes.</li>
+
+<li>Telescopes.</li>
+
+<li>Cameras.</li>
+
+<li>Projectors.</li>
+
+<li>Binoculars.</li>
+
+</ul>
+
+<h3>Difference Between Reflection and Refraction</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Reflection</th>
+<th>Refraction</th>
+</tr>
+
+<tr>
+<td>Light bounces back into the same medium.</td>
+<td>Light passes into another medium.</td>
+</tr>
+
+<tr>
+<td>Speed remains the same.</td>
+<td>Speed changes.</td>
+</tr>
+
+<tr>
+<td>Occurs on reflecting surfaces.</td>
+<td>Occurs at the boundary of two transparent media.</td>
+</tr>
+
+<tr>
+<td>Produces reflected rays.</td>
+<td>Produces refracted rays.</td>
+</tr>
+
+</table>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Define refraction correctly.</li>
+
+<li>State the two laws of refraction.</li>
+
+<li>Explain why light bends towards or away from the normal.</li>
+
+<li>Define refractive index.</li>
+
+<li>State at least five practical applications of refraction.</li>
+
+<li>Differentiate between reflection and refraction.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- TOTAL INTERNAL REFLECTION -->
+<!-- ========================================= -->
+
+<section class="card" id="tir">
+
+<div class="card-header">
+<i class="fas fa-gem"></i>
+<h2>Total Internal Reflection</h2>
+</div>
+
+<p>
+<strong>Total Internal Reflection (TIR)</strong> is the complete reflection of light back into a denser medium when it reaches the boundary between two transparent media. Instead of passing into the second medium, all the light is reflected back into the first medium.
+</p>
+
+<p>
+Unlike ordinary reflection, which occurs at a reflecting surface such as a mirror, total internal reflection occurs naturally when light attempts to move from a denser medium to a less dense medium under suitable conditions.
+</p>
+
+<h3>Conditions Necessary for Total Internal Reflection</h3>
+
+<p>
+For total internal reflection to occur, the following two conditions must be satisfied:
+</p>
+
+<ol>
+
+<li>
+The light must travel from an <strong>optically denser medium</strong> (such as glass or water) into an <strong>optically less dense medium</strong> (such as air).
+</li>
+
+<li>
+The angle of incidence must be <strong>greater than the critical angle</strong>.
+</li>
+
+</ol>
+
+<p>
+If any of these conditions is not met, light will simply refract into the second medium instead of undergoing total internal reflection.
+</p>
+
+<h3>Critical Angle</h3>
+
+<p>
+The <strong>critical angle</strong> is the angle of incidence in the denser medium for which the angle of refraction is exactly <strong>90°</strong>. At this angle, the refracted ray travels along the boundary between the two media.
+</p>
+
+<p>
+When the angle of incidence becomes greater than the critical angle, refraction stops and total internal reflection begins.
+</p>
+
+0
+
+<h3>Behaviour of Light</h3>
+
+<ul>
+
+<li><strong>Angle of incidence less than the critical angle:</strong> Light is refracted into the second medium.</li>
+
+<li><strong>Angle of incidence equal to the critical angle:</strong> The refracted ray travels along the boundary.</li>
+
+<li><strong>Angle of incidence greater than the critical angle:</strong> Total internal reflection occurs.</li>
+
+</ul>
+
+<h3>Optical Fibres</h3>
+
+<p>
+An <strong>optical fibre</strong> is a very thin, flexible strand of glass or plastic that transmits light by repeated total internal reflection. The fibre consists of a central core surrounded by a cladding with a lower refractive index. As light travels through the core, it repeatedly undergoes total internal reflection, allowing it to travel long distances with very little loss of energy.
+</p>
+
+<h3>Applications of Optical Fibres</h3>
+
+<ul>
+
+<li>High-speed internet communication.</li>
+
+<li>Telephone and television signal transmission.</li>
+
+<li>Medical endoscopes for viewing internal organs.</li>
+
+<li>Industrial inspection of engines and pipes.</li>
+
+<li>Military and aerospace communication systems.</li>
+
+</ul>
+
+<h3>Mirage</h3>
+
+<p>
+A <strong>mirage</strong> is an optical illusion caused by total internal reflection in layers of air at different temperatures. On a hot day, the air close to the ground is much hotter than the air above it. Light rays from the sky bend continuously and may undergo total internal reflection before reaching the observer's eyes.
+</p>
+
+<p>
+As a result, the road appears to have water on its surface, even though no water is actually present. This explains why drivers sometimes see what looks like a pool of water on a distant road.
+</p>
+
+<h3>Practical Applications of Total Internal Reflection</h3>
+
+<ul>
+
+<li>Optical fibre communication.</li>
+
+<li>Medical endoscopes.</li>
+
+<li>Binoculars.</li>
+
+<li>Periscopes.</li>
+
+<li>Prisms used in cameras and telescopes.</li>
+
+<li>Laser technology.</li>
+
+<li>Decorative lighting systems.</li>
+
+<li>Scientific measuring instruments.</li>
+
+</ul>
+
+<h3>Advantages of Total Internal Reflection</h3>
+
+<ul>
+
+<li>Almost all the light is reflected, so very little energy is lost.</li>
+
+<li>Produces brighter images than ordinary mirrors.</li>
+
+<li>Allows transmission of light over very long distances.</li>
+
+<li>Not affected by rust or tarnishing like metallic mirrors.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Define total internal reflection.</li>
+
+<li>State the two conditions necessary for total internal reflection.</li>
+
+<li>Define the critical angle.</li>
+
+<li>Explain how optical fibres work using total internal reflection.</li>
+
+<li>Explain the formation of a mirage.</li>
+
+<li>State at least five practical applications of total internal reflection.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- DISPERSION OF LIGHT -->
+<!-- ========================================= -->
+
+<section class="card" id="dispersion">
+
+<div class="card-header">
+<i class="fas fa-rainbow"></i>
+<h2>Dispersion of Light</h2>
+</div>
+
+<p>
+Dispersion is the process by which white light is separated into its different colours when it passes through a transparent medium such as a glass prism. This occurs because each colour of light travels at a slightly different speed inside the prism and is therefore refracted by a different amount.
+</p>
+
+<p>
+White light is not a single colour. It is a combination of seven different colours known as the visible spectrum. During dispersion, these colours spread out to form a beautiful band called the spectrum.
+</p>
+
+<h3>The Seven Colours of White Light</h3>
+
+<p>
+The colours of the visible spectrum can be remembered using the acronym <strong>VIBGYOR</strong>.
+</p>
+
+<ul>
+
+<li><strong>V</strong> – Violet</li>
+
+<li><strong>I</strong> – Indigo</li>
+
+<li><strong>B</strong> – Blue</li>
+
+<li><strong>G</strong> – Green</li>
+
+<li><strong>Y</strong> – Yellow</li>
+
+<li><strong>O</strong> – Orange</li>
+
+<li><strong>R</strong> – Red</li>
+
+</ul>
+
+<h3>Why Does Dispersion Occur?</h3>
+
+<p>
+Different colours have different wavelengths. Since each colour has a different wavelength, each colour travels at a different speed inside the prism and bends through a different angle.
+</p>
+
+<ul>
+
+<li>Violet light has the shortest wavelength and is refracted the most.</li>
+
+<li>Red light has the longest wavelength and is refracted the least.</li>
+
+</ul>
+
+<h3>The Spectrum</h3>
+
+<p>
+A <strong>spectrum</strong> is the band of colours produced when white light is dispersed into its component colours.
+</p>
+
+<h3>Formation of a Rainbow</h3>
+
+<p>
+A rainbow is a natural example of the dispersion of light. It is formed when sunlight passes through tiny raindrops in the atmosphere.
+</p>
+
+<p>
+Inside each raindrop, sunlight undergoes:</p>
+
+<ol>
+
+<li>Refraction as it enters the raindrop.</li>
+
+<li>Internal reflection inside the raindrop.</li>
+
+<li>Refraction again as it leaves the raindrop.</li>
+
+</ol>
+
+<p>
+These processes separate white light into its seven colours, producing the rainbow.
+</p>
+
+<h3>Conditions Necessary for the Formation of a Rainbow</h3>
+
+<ul>
+
+<li>The Sun must be shining.</li>
+
+<li>There must be water droplets in the atmosphere.</li>
+
+<li>The observer should stand with the Sun behind them.</li>
+
+</ul>
+
+<h3>Applications of Dispersion</h3>
+
+<ul>
+
+<li>Production of rainbows.</li>
+
+<li>Spectroscopes used in laboratories.</li>
+
+<li>Study of stars and galaxies.</li>
+
+<li>Identification of chemical elements.</li>
+
+<li>Optical experiments in Physics laboratories.</li>
+
+</ul>
+
+<h3>Interesting Facts</h3>
+
+<ul>
+
+<li>Red light has the longest wavelength in the visible spectrum.</li>
+
+<li>Violet light has the shortest wavelength.</li>
+
+<li>White light is made up of seven visible colours.</li>
+
+<li>A prism separates white light by dispersion.</li>
+
+<li>A second prism can recombine the colours to form white light again.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Define dispersion of light.</li>
+
+<li>List the seven colours of the visible spectrum in the correct order.</li>
+
+<li>Explain why violet is refracted more than red.</li>
+
+<li>Describe how a rainbow is formed.</li>
+
+<li>State at least four applications of dispersion.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- MIRRORS -->
+<!-- ========================================= -->
+
+<section class="card" id="mirrors">
+
+<div class="card-header">
+<i class="fas fa-clone"></i>
+<h2>Mirrors</h2>
+</div>
+
+<p>
+A <strong>mirror</strong> is a smooth, highly polished surface that reflects almost all the light falling on it. Mirrors are made by coating one side of a glass sheet with a thin layer of silver or aluminium, which acts as the reflecting surface.
+</p>
+
+<p>
+Mirrors are widely used in homes, hospitals, laboratories, industries, vehicles and scientific instruments because they produce images by reflecting light.
+</p>
+
+<h3>Types of Mirrors</h3>
+
+<p>There are three main types of mirrors:</p>
+
+<ul>
+
+<li>Plane Mirror</li>
+
+<li>Concave Mirror (Converging Mirror)</li>
+
+<li>Convex Mirror (Diverging Mirror)</li>
+
+</ul>
+
+<hr>
+
+<h3>1. Plane Mirror</h3>
+
+<p>
+A plane mirror has a flat reflecting surface. It produces images that are upright and exactly the same size as the object.
+</p>
+
+<h4>Characteristics of Images Formed by a Plane Mirror</h4>
+
+<ul>
+
+<li>Virtual.</li>
+
+<li>Erect (upright).</li>
+
+<li>Same size as the object.</li>
+
+<li>Laterally inverted (left and right are reversed).</li>
+
+<li>Located the same distance behind the mirror as the object is in front.</li>
+
+<li>Cannot be formed on a screen.</li>
+
+</ul>
+
+<h4>Uses of Plane Mirrors</h4>
+
+<ul>
+
+<li>Dressing mirrors.</li>
+
+<li>Bathroom mirrors.</li>
+
+<li>Periscopes.</li>
+
+<li>Kaleidoscopes.</li>
+
+<li>Interior decoration.</li>
+
+</ul>
+
+<hr>
+
+<h3>2. Concave Mirror</h3>
+
+<p>
+A concave mirror is a curved mirror whose reflecting surface curves inward. It is also called a <strong>converging mirror</strong> because it brings parallel rays of light together at a point called the principal focus.
+</p>
+
+<h4>Characteristics</h4>
+
+<ul>
+
+<li>Converges parallel rays of light.</li>
+
+<li>Can produce real or virtual images.</li>
+
+<li>Can produce magnified or diminished images depending on the object's position.</li>
+
+</ul>
+
+<h4>Uses of Concave Mirrors</h4>
+
+<ul>
+
+<li>Shaving mirrors.</li>
+
+<li>Dentist's mirrors.</li>
+
+<li>Reflecting telescopes.</li>
+
+<li>Vehicle headlights.</li>
+
+<li>Solar cookers.</li>
+
+<li>Searchlights.</li>
+
+</ul>
+
+<hr>
+
+<h3>3. Convex Mirror</h3>
+
+<p>
+A convex mirror is a curved mirror whose reflecting surface bulges outward. It is also known as a <strong>diverging mirror</strong> because it causes parallel rays of light to spread out after reflection.
+</p>
+
+<h4>Characteristics</h4>
+
+<ul>
+
+<li>Always forms a virtual image.</li>
+
+<li>Image is erect.</li>
+
+<li>Image is diminished (smaller).</li>
+
+<li>Provides a wide field of view.</li>
+
+</ul>
+
+<h4>Uses of Convex Mirrors</h4>
+
+<ul>
+
+<li>Vehicle side mirrors.</li>
+
+<li>Security mirrors in supermarkets.</li>
+
+<li>Road junction mirrors.</li>
+
+<li>Parking areas.</li>
+
+<li>Surveillance systems.</li>
+
+</ul>
+
+<hr>
+
+<h3>Comparison of the Three Mirrors</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Property</th>
+<th>Plane Mirror</th>
+<th>Concave Mirror</th>
+<th>Convex Mirror</th>
+</tr>
+
+<tr>
+<td>Surface</td>
+<td>Flat</td>
+<td>Curves inward</td>
+<td>Bulges outward</td>
+</tr>
+
+<tr>
+<td>Image</td>
+<td>Virtual</td>
+<td>Real or Virtual</td>
+<td>Virtual</td>
+</tr>
+
+<tr>
+<td>Image Size</td>
+<td>Same size</td>
+<td>May be larger or smaller</td>
+<td>Always smaller</td>
+</tr>
+
+<tr>
+<td>Field of View</td>
+<td>Normal</td>
+<td>Small</td>
+<td>Very wide</td>
+</tr>
+
+<tr>
+<td>Main Uses</td>
+<td>Dressing mirrors</td>
+<td>Headlights, telescopes</td>
+<td>Vehicle side mirrors</td>
+</tr>
+
+</table>
+
+<h3>Advantages of Mirrors</h3>
+
+<ul>
+
+<li>Produce bright images.</li>
+
+<li>Easy to use.</li>
+
+<li>Require little maintenance.</li>
+
+<li>Useful in science, medicine and engineering.</li>
+
+<li>Improve safety in transportation.</li>
+
+</ul>
+
+<h3>Disadvantages of Mirrors</h3>
+
+<ul>
+
+<li>Glass mirrors can break easily.</li>
+
+<li>Images may be distorted in curved mirrors.</li>
+
+<li>Reflecting surfaces may become scratched or tarnished over time.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Differentiate between plane, concave and convex mirrors.</li>
+
+<li>State the characteristics of images formed by each type of mirror.</li>
+
+<li>Give at least five practical uses of concave and convex mirrors.</li>
+
+<li>Explain why convex mirrors are preferred for vehicle side mirrors.</li>
+
+<li>Know the differences between converging and diverging mirrors.</li>
+
+</ul>
+
+</div>
+
+</section><!-- ========================================= -->
+<!-- LENSES -->
+<!-- ========================================= -->
+
+<section class="card" id="lenses">
+
+<div class="card-header">
+<i class="fas fa-glasses"></i>
+<h2>Lenses</h2>
+</div>
+
+<p>
+A <strong>lens</strong> is a transparent optical device made of glass or plastic that refracts light. It has at least one curved surface and changes the direction of light rays passing through it. Lenses are widely used in spectacles, cameras, microscopes, telescopes, binoculars and projectors.
+</p>
+
+<p>
+The ability of a lens to bend light depends on its shape and the refractive index of the material from which it is made.
+</p>
+
+<h3>Parts of a Lens</h3>
+
+<ul>
+
+<li><strong>Optical Centre (O):</strong> The point through which a ray of light passes without changing direction.</li>
+
+<li><strong>Principal Axis:</strong> An imaginary straight line passing through the optical centre and the centres of curvature.</li>
+
+<li><strong>Principal Focus (F):</strong> The point where rays parallel to the principal axis meet (convex lens) or appear to diverge from (concave lens).</li>
+
+<li><strong>Focal Length (f):</strong> The distance between the optical centre and the principal focus.</li>
+
+</ul>
+
+<h3>Types of Lenses</h3>
+
+<ul>
+
+<li>Convex Lens (Converging Lens)</li>
+
+<li>Concave Lens (Diverging Lens)</li>
+
+</ul>
+
+<hr>
+
+<h3>1. Convex Lens (Converging Lens)</h3>
+
+<p>
+A convex lens is thicker at the centre than at the edges. It bends parallel rays of light towards the principal axis until they meet at the principal focus.
+</p>
+
+<h4>Characteristics</h4>
+
+<ul>
+
+<li>Thicker at the centre.</li>
+
+<li>Converges parallel rays of light.</li>
+
+<li>Has a real principal focus.</li>
+
+<li>Can produce real or virtual images depending on the object's position.</li>
+
+</ul>
+
+<h4>Uses of Convex Lenses</h4>
+
+<ul>
+
+<li>Magnifying glasses.</li>
+
+<li>Microscopes.</li>
+
+<li>Telescopes.</li>
+
+<li>Cameras.</li>
+
+<li>Projectors.</li>
+
+<li>Reading glasses for long-sighted people.</li>
+
+</ul>
+
+<hr>
+
+<h3>2. Concave Lens (Diverging Lens)</h3>
+
+<p>
+A concave lens is thinner at the centre and thicker at the edges. It causes parallel rays of light to spread out after passing through it.
+</p>
+
+<h4>Characteristics</h4>
+
+<ul>
+
+<li>Thinner at the centre.</li>
+
+<li>Diverges parallel rays.</li>
+
+<li>Has a virtual principal focus.</li>
+
+<li>Always forms a virtual, upright and diminished image.</li>
+
+</ul>
+
+<h4>Uses of Concave Lenses</h4>
+
+<ul>
+
+<li>Spectacles for correcting short-sightedness (myopia).</li>
+
+<li>Door viewers (peepholes).</li>
+
+<li>Binoculars.</li>
+
+<li>Optical instruments.</li>
+
+</ul>
+
+<hr>
+
+<h3>Image Formation by Lenses</h3>
+
+<p>
+The nature of the image formed by a lens depends on the position of the object relative to the principal focus.
+</p>
+
+<h4>Convex Lens</h4>
+
+<ul>
+
+<li>Object beyond 2F → Real, inverted and diminished image.</li>
+
+<li>Object at 2F → Real, inverted and same size.</li>
+
+<li>Object between F and 2F → Real, inverted and magnified.</li>
+
+<li>Object at F → Image formed at infinity.</li>
+
+<li>Object between F and the lens → Virtual, upright and magnified.</li>
+
+</ul>
+
+<h4>Concave Lens</h4>
+
+<ul>
+
+<li>Always forms a virtual, upright and diminished image irrespective of the object's position.</li>
+
+</ul>
+
+<h3>Lens Formula</h3>
+
+<p>
+For a thin lens:
+</p>
+
+<p style="text-align:center;font-size:22px;font-weight:bold;">
+1/f = 1/u + 1/v
+</p>
+
+<p>Where:</p>
+
+<ul>
+
+<li><strong>f</strong> = Focal length</li>
+
+<li><strong>u</strong> = Object distance</li>
+
+<li><strong>v</strong> = Image distance</li>
+
+</ul>
+
+<h3>Magnification</h3>
+
+<p>
+Magnification describes how much larger or smaller an image is compared to the object.
+</p>
+
+<p style="text-align:center;font-size:22px;font-weight:bold;">
+Magnification (M) = Image Height ÷ Object Height = v ÷ u
+</p>
+
+<h3>Applications of Lenses</h3>
+
+<ul>
+
+<li>Human eye.</li>
+
+<li>Microscopes.</li>
+
+<li>Telescopes.</li>
+
+<li>Binoculars.</li>
+
+<li>Cameras.</li>
+
+<li>Projectors.</li>
+
+<li>Spectacles.</li>
+
+<li>Magnifying glasses.</li>
+
+<li>Scientific instruments.</li>
+
+</ul>
+
+<h3>Differences Between Convex and Concave Lenses</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Convex Lens</th>
+<th>Concave Lens</th>
+</tr>
+
+<tr>
+<td>Thicker at the centre.</td>
+<td>Thinner at the centre.</td>
+</tr>
+
+<tr>
+<td>Converges light rays.</td>
+<td>Diverges light rays.</td>
+</tr>
+
+<tr>
+<td>Real principal focus.</td>
+<td>Virtual principal focus.</td>
+</tr>
+
+<tr>
+<td>Can form real or virtual images.</td>
+<td>Always forms virtual images.</td>
+</tr>
+
+<tr>
+<td>Used to correct long-sightedness.</td>
+<td>Used to correct short-sightedness.</td>
+</tr>
+
+</table>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Draw and label convex and concave lenses.</li>
+
+<li>Differentiate between converging and diverging lenses.</li>
+
+<li>State the lens formula and explain each symbol.</li>
+
+<li>Solve numerical problems involving focal length, object distance and image distance.</li>
+
+<li>State the uses of convex and concave lenses.</li>
+
+<li>Describe the images formed by each type of lens.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- THE HUMAN EYE -->
+<!-- ========================================= -->
+
+<section class="card" id="eye">
+
+<div class="card-header">
+<i class="fas fa-eye"></i>
+<h2>The Human Eye</h2>
+</div>
+
+<p>
+The <strong>human eye</strong> is a natural optical instrument responsible for vision. It detects light reflected from objects and forms images on the retina, allowing the brain to interpret what we see. The human eye works in a similar way to a camera, but it is far more complex because it can automatically adjust its focus and the amount of light entering it.
+</p>
+
+<p>
+The eye contains a convex lens that refracts light and focuses it onto the retina. The retina converts the light into electrical impulses, which are transmitted to the brain through the optic nerve.
+</p>
+
+<h3>Main Parts of the Human Eye</h3>
+
+<h4>1. Cornea</h4>
+
+<p>
+The cornea is the transparent curved front surface of the eye. It protects the eye and carries out most of the refraction of incoming light before it reaches the lens.
+</p>
+
+<h4>2. Aqueous Humour</h4>
+
+<p>
+The aqueous humour is a clear fluid found between the cornea and the lens. It nourishes the cornea and lens, maintains the shape of the eye, and assists in the refraction of light.
+</p>
+
+<h4>3. Iris</h4>
+
+<p>
+The iris is the coloured part of the eye. It controls the size of the pupil and therefore regulates the amount of light entering the eye.
+</p>
+
+<h4>4. Pupil</h4>
+
+<p>
+The pupil is the circular opening at the centre of the iris through which light enters the eye.
+</p>
+
+<ul>
+
+<li>In bright light, the pupil becomes smaller.</li>
+
+<li>In dim light, the pupil becomes larger.</li>
+
+</ul>
+
+<h4>5. Eye Lens</h4>
+
+<p>
+The eye lens is a transparent, flexible convex lens. It changes its thickness to focus light from objects at different distances onto the retina.
+</p>
+
+<h4>6. Ciliary Muscles</h4>
+
+<p>
+The ciliary muscles hold the lens in position and change its shape during accommodation. When these muscles contract or relax, the focal length of the lens changes.
+</p>
+
+<h4>7. Vitreous Humour</h4>
+
+<p>
+The vitreous humour is a transparent jelly-like substance behind the lens. It helps maintain the shape of the eyeball and supports the retina.
+</p>
+
+<h4>8. Retina</h4>
+
+<p>
+The retina is the light-sensitive layer at the back of the eye. It contains specialised cells called rods and cones that detect light and colour.
+</p>
+
+<ul>
+
+<li><strong>Rods:</strong> Detect dim light and enable night vision.</li>
+
+<li><strong>Cones:</strong> Detect colours and provide clear vision in bright light.</li>
+
+</ul>
+
+<h4>9. Yellow Spot (Fovea)</h4>
+
+<p>
+The yellow spot is the region of the retina where vision is sharpest because it contains the highest concentration of cone cells.
+</p>
+
+<h4>10. Blind Spot</h4>
+
+<p>
+The blind spot is the point where the optic nerve leaves the retina. It contains no light-sensitive cells; therefore, no image can be formed there.
+</p>
+
+<h4>11. Optic Nerve</h4>
+
+<p>
+The optic nerve carries electrical impulses from the retina to the brain, where they are interpreted as images.
+</p>
+
+<h3>Functions of the Human Eye</h3>
+
+<ul>
+
+<li>Allows us to see objects.</li>
+
+<li>Detects colours, shapes and movement.</li>
+
+<li>Adjusts automatically to bright and dim light.</li>
+
+<li>Focuses objects at different distances.</li>
+
+<li>Sends visual information to the brain.</li>
+
+</ul>
+
+<h3>Accommodation</h3>
+
+<p>
+<strong>Accommodation</strong> is the process by which the eye changes the shape of its lens to focus objects at different distances clearly on the retina.
+</p>
+
+<h4>Viewing a Near Object</h4>
+
+<ul>
+
+<li>Ciliary muscles contract.</li>
+
+<li>Suspensory ligaments become loose.</li>
+
+<li>The lens becomes thicker and more convex.</li>
+
+<li>The focal length becomes shorter.</li>
+
+</ul>
+
+<h4>Viewing a Distant Object</h4>
+
+<ul>
+
+<li>Ciliary muscles relax.</li>
+
+<li>Suspensory ligaments become tight.</li>
+
+<li>The lens becomes thinner.</li>
+
+<li>The focal length becomes longer.</li>
+
+</ul>
+
+<h3>Image Formed by the Human Eye</h3>
+
+<p>
+The image formed on the retina is:
+</p>
+
+<ul>
+
+<li>Real.</li>
+
+<li>Inverted (upside down).</li>
+
+<li>Diminished (smaller than the object).</li>
+
+</ul>
+
+<p>
+Although the image on the retina is inverted, the brain processes the information so that we perceive objects in their correct orientation.
+</p>
+
+<h3>Interesting Facts</h3>
+
+<ul>
+
+<li>The human eye can distinguish millions of different colours.</li>
+
+<li>The cornea performs most of the refraction of light entering the eye.</li>
+
+<li>The pupil changes size automatically depending on light intensity.</li>
+
+<li>The retina contains millions of rod and cone cells.</li>
+
+<li>The optic nerve connects the eye directly to the brain.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Draw and label the human eye.</li>
+
+<li>State the functions of each major part.</li>
+
+<li>Explain accommodation.</li>
+
+<li>Describe the image formed on the retina.</li>
+
+<li>Differentiate between rods and cones.</li>
+
+<li>Explain why the blind spot cannot detect light.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- DEFECTS OF VISION -->
+<!-- ========================================= -->
+
+<section class="card" id="defects">
+
+<div class="card-header">
+<i class="fas fa-glasses"></i>
+<h2>Defects of Vision and Their Correction</h2>
+</div>
+
+<p>
+A <strong>defect of vision</strong> is a condition in which the eye is unable to focus light correctly on the retina, causing blurred or unclear vision. These defects may result from the shape of the eyeball, changes in the eye lens, ageing, diseases, or hereditary factors.
+</p>
+
+<p>
+Many vision defects can be corrected using suitable lenses, while others require surgery or medical treatment.
+</p>
+
+<h3>Common Defects of Vision</h3>
+
+<hr>
+
+<h3>1. Myopia (Short-Sightedness)</h3>
+
+<p>
+Myopia is a condition in which a person can see nearby objects clearly but distant objects appear blurred.
+</p>
+
+<h4>Causes</h4>
+
+<ul>
+
+<li>The eyeball is too long.</li>
+
+<li>The eye lens is too powerful.</li>
+
+<li>Light focuses in front of the retina.</li>
+
+</ul>
+
+<h4>Symptoms</h4>
+
+<ul>
+
+<li>Difficulty seeing distant objects.</li>
+
+<li>Squinting while reading signs.</li>
+
+<li>Frequent headaches.</li>
+
+</ul>
+
+<h4>Correction</h4>
+
+<p>
+Myopia is corrected using a <strong>concave (diverging) lens</strong>. The lens spreads incoming light rays before they enter the eye, allowing the image to form on the retina.
+</p>
+
+<hr>
+
+<h3>2. Hypermetropia (Long-Sightedness)</h3>
+
+<p>
+Hypermetropia is a condition in which distant objects are seen clearly while nearby objects appear blurred.
+</p>
+
+<h4>Causes</h4>
+
+<ul>
+
+<li>The eyeball is too short.</li>
+
+<li>The eye lens is too weak.</li>
+
+<li>Light focuses behind the retina.</li>
+
+</ul>
+
+<h4>Symptoms</h4>
+
+<ul>
+
+<li>Difficulty reading books.</li>
+
+<li>Eye strain.</li>
+
+<li>Blurred vision when viewing nearby objects.</li>
+
+</ul>
+
+<h4>Correction</h4>
+
+<p>
+Hypermetropia is corrected using a <strong>convex (converging) lens</strong>. The lens converges light rays before they enter the eye so that the image forms on the retina.
+</p>
+
+<hr>
+
+<h3>3. Presbyopia</h3>
+
+<p>
+Presbyopia is an age-related eye defect that usually affects people above the age of forty. As people grow older, the eye lens gradually loses its flexibility, making it difficult to focus on nearby objects.
+</p>
+
+<h4>Symptoms</h4>
+
+<ul>
+
+<li>Difficulty reading small print.</li>
+
+<li>Need to hold books farther away.</li>
+
+<li>Eye fatigue after reading.</li>
+
+</ul>
+
+<h4>Correction</h4>
+
+<ul>
+
+<li>Reading glasses.</li>
+
+<li>Convex lenses.</li>
+
+<li>Bifocal or progressive lenses if necessary.</li>
+
+</ul>
+
+<hr>
+
+<h3>4. Astigmatism</h3>
+
+<p>
+Astigmatism occurs when the cornea or eye lens is irregularly curved. Light rays are not focused at a single point on the retina, resulting in distorted or blurred vision.
+</p>
+
+<h4>Symptoms</h4>
+
+<ul>
+
+<li>Blurred vision.</li>
+
+<li>Eye strain.</li>
+
+<li>Headaches.</li>
+
+<li>Difficulty seeing fine details.</li>
+
+</ul>
+
+<h4>Correction</h4>
+
+<p>
+Astigmatism is corrected using a <strong>cylindrical lens</strong> specially designed to compensate for the uneven curvature of the cornea.
+</p>
+
+<hr>
+
+<h3>5. Colour Blindness</h3>
+
+<p>
+Colour blindness is the inability to distinguish certain colours, especially red and green. It is usually inherited and results from defects in the cone cells of the retina.
+</p>
+
+<h4>Symptoms</h4>
+
+<ul>
+
+<li>Difficulty distinguishing certain colours.</li>
+
+<li>Confusing red with green or blue with yellow.</li>
+
+</ul>
+
+<h4>Correction</h4>
+
+<p>
+There is no permanent cure for inherited colour blindness, although specially designed tinted glasses may help some people distinguish colours better.
+</p>
+
+<hr>
+
+<h3>6. Cataract</h3>
+
+<p>
+A cataract is the clouding of the eye lens, preventing light from reaching the retina properly. It is common among elderly people but may also result from injury or disease.
+</p>
+
+<h4>Symptoms</h4>
+
+<ul>
+
+<li>Cloudy or blurred vision.</li>
+
+<li>Poor night vision.</li>
+
+<li>Sensitivity to bright light.</li>
+
+<li>Fading of colours.</li>
+
+</ul>
+
+<h4>Treatment</h4>
+
+<p>
+Cataracts are treated through surgery, during which the cloudy lens is removed and replaced with an artificial lens.
+</p>
+
+<hr>
+
+<h3>Comparison of Common Eye Defects</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Defect</th>
+<th>Cause</th>
+<th>Correction</th>
+</tr>
+
+<tr>
+<td>Myopia</td>
+<td>Image forms in front of the retina.</td>
+<td>Concave lens.</td>
+</tr>
+
+<tr>
+<td>Hypermetropia</td>
+<td>Image forms behind the retina.</td>
+<td>Convex lens.</td>
+</tr>
+
+<tr>
+<td>Presbyopia</td>
+<td>Loss of flexibility of the eye lens.</td>
+<td>Reading or bifocal glasses.</td>
+</tr>
+
+<tr>
+<td>Astigmatism</td>
+<td>Irregular curvature of the cornea.</td>
+<td>Cylindrical lens.</td>
+</tr>
+
+<tr>
+<td>Colour Blindness</td>
+<td>Defective cone cells.</td>
+<td>Special tinted lenses (limited help).</td>
+</tr>
+
+<tr>
+<td>Cataract</td>
+<td>Clouding of the eye lens.</td>
+<td>Surgical replacement of the lens.</td>
+</tr>
+
+</table>
+
+<h3>How to Care for the Eyes</h3>
+
+<ul>
+
+<li>Read under good lighting conditions.</li>
+
+<li>Avoid staring at bright light or the Sun.</li>
+
+<li>Wear protective goggles during laboratory work.</li>
+
+<li>Eat foods rich in Vitamin A.</li>
+
+<li>Limit excessive screen time and take regular breaks.</li>
+
+<li>Have regular eye examinations.</li>
+
+<li>Keep the eyes clean and avoid rubbing them with dirty hands.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-book-open"></i> WAEC Examination Tips</h3>
+
+<ul>
+
+<li>Differentiate between myopia and hypermetropia.</li>
+
+<li>State the lens used to correct each eye defect.</li>
+
+<li>Explain the causes of cataracts and astigmatism.</li>
+
+<li>Describe how presbyopia differs from hypermetropia.</li>
+
+<li>State practical ways of caring for the human eye.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- OPTICAL INSTRUMENTS -->
+<!-- ========================================= -->
+
+<section class="card" id="optical">
+
+<div class="card-header">
+<i class="fas fa-microscope"></i>
+<h2>Optical Instruments</h2>
+</div>
+
+<p>
+Optical instruments are devices that use lenses, mirrors or prisms to produce, magnify or project images. They work based on the principles of reflection, refraction or total internal reflection. Optical instruments are widely used in science, medicine, engineering, astronomy, photography and communication.
+</p>
+
+<h3>1. Magnifying Glass (Simple Microscope)</h3>
+
+<p>
+A magnifying glass is a simple optical instrument that consists of a single convex lens. It produces a magnified, upright and virtual image of an object placed between the lens and its principal focus.
+</p>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Reading small print.</li>
+
+<li>Examining insects and plants.</li>
+
+<li>Jewellery inspection.</li>
+
+<li>Laboratory observations.</li>
+
+</ul>
+
+<hr>
+
+<h3>2. Compound Microscope</h3>
+
+<p>
+A compound microscope uses two convex lenses: the objective lens and the eyepiece. It magnifies tiny objects that cannot be seen clearly with the naked eye.
+</p>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Studying cells and microorganisms.</li>
+
+<li>Medical laboratories.</li>
+
+<li>Biological research.</li>
+
+<li>Scientific investigations.</li>
+
+</ul>
+
+<hr>
+
+<h3>3. Telescope</h3>
+
+<p>
+A telescope is an optical instrument used to observe distant objects such as stars, planets and galaxies. It collects light from distant objects and magnifies the image.
+</p>
+
+<h4>Types of Telescopes</h4>
+
+<ul>
+
+<li>Refracting Telescope (uses lenses).</li>
+
+<li>Reflecting Telescope (uses mirrors).</li>
+
+<li>Radio Telescope.</li>
+
+<li>Space Telescope.</li>
+
+</ul>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Astronomy.</li>
+
+<li>Space exploration.</li>
+
+<li>Satellite observation.</li>
+
+<li>Scientific research.</li>
+
+</ul>
+
+<hr>
+
+<h3>4. Camera</h3>
+
+<p>
+A camera is an optical instrument that uses a convex lens to focus light onto a film or digital image sensor. The image formed is real, inverted and usually diminished.
+</p>
+
+<h4>Main Parts</h4>
+
+<ul>
+
+<li>Lens</li>
+
+<li>Aperture</li>
+
+<li>Shutter</li>
+
+<li>Image sensor or film</li>
+
+</ul>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Photography.</li>
+
+<li>Videography.</li>
+
+<li>Security surveillance.</li>
+
+<li>Scientific imaging.</li>
+
+</ul>
+
+<hr>
+
+<h3>5. Binoculars</h3>
+
+<p>
+Binoculars consist of two telescopes placed side by side, allowing both eyes to view distant objects. They contain lenses and prisms that magnify images and keep them upright.
+</p>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Bird watching.</li>
+
+<li>Sporting events.</li>
+
+<li>Military observation.</li>
+
+<li>Wildlife research.</li>
+
+</ul>
+
+<hr>
+
+<h3>6. Periscope</h3>
+
+<p>
+A periscope is an optical instrument that enables a person to see over or around obstacles. It works mainly by reflection using two plane mirrors or prisms placed at 45°.
+</p>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Submarines.</li>
+
+<li>Military observation.</li>
+
+<li>Looking over walls or obstacles.</li>
+
+</ul>
+
+<hr>
+
+<h3>7. Projector</h3>
+
+<p>
+A projector uses a powerful light source and a convex lens to project a magnified real image onto a screen.
+</p>
+
+<h4>Uses</h4>
+
+<ul>
+
+<li>Classroom teaching.</li>
+
+<li>Business presentations.</li>
+
+<li>Cinema projection.</li>
+
+<li>Conferences.</li>
+
+</ul>
+
+<hr>
+
+<h3>Comparison of Optical Instruments</h3>
+
+<table class="comparison-table">
+
+<tr>
+<th>Instrument</th>
+<th>Main Optical Component</th>
+<th>Main Use</th>
+</tr>
+
+<tr>
+<td>Magnifying Glass</td>
+<td>Convex Lens</td>
+<td>Magnifies nearby objects.</td>
+</tr>
+
+<tr>
+<td>Microscope</td>
+<td>Two Convex Lenses</td>
+<td>Views microscopic objects.</td>
+</tr>
+
+<tr>
+<td>Telescope</td>
+<td>Lenses or Mirrors</td>
+<td>Observes distant objects.</td>
+</tr>
+
+<tr>
+<td>Camera</td>
+<td>Convex Lens</td>
+<td>Records images.</td>
+</tr>
+
+<tr>
+<td>Binoculars</td>
+<td>Lenses and Prisms</td>
+<td>Magnifies distant objects.</td>
+</tr>
+
+<tr>
+<td>Periscope</td>
+<td>Plane Mirrors or Prisms</td>
+<td>Views over obstacles.</td>
+</tr>
+
+<tr>
+<td>Projector</td>
+<td>Convex Lens</td>
+<td>Projects enlarged images.</td>
+</tr>
+
+</table>
+
+<h3>Summary of the Topic</h3>
+
+<ul>
+
+<li>Light is a form of electromagnetic energy that enables vision.</li>
+
+<li>Light travels in straight lines in a uniform medium.</li>
+
+<li>Reflection is the bouncing back of light from a surface.</li>
+
+<li>Refraction occurs when light changes direction due to a change in speed.</li>
+
+<li>Total internal reflection occurs when light travels from a denser to a less dense medium at an angle greater than the critical angle.</li>
+
+<li>White light can be dispersed into seven colours using a prism.</li>
+
+<li>Mirrors produce images by reflection.</li>
+
+<li>Lenses produce images by refraction.</li>
+
+<li>The human eye is a natural optical instrument.</li>
+
+<li>Several eye defects can be corrected using suitable lenses.</li>
+
+<li>Optical instruments make use of mirrors, lenses and prisms to perform specialised functions.</li>
+
+</ul>
+
+<div class="note-box">
+
+<h3><i class="fas fa-award"></i> WAEC Final Revision Checklist</h3>
+
+<ul>
+
+<li>Know the definitions of reflection, refraction, dispersion and total internal reflection.</li>
+
+<li>State the laws of reflection and refraction.</li>
+
+<li>Explain the critical angle and conditions for total internal reflection.</li>
+
+<li>Differentiate between concave and convex mirrors and lenses.</li>
+
+<li>Draw and label ray diagrams for mirrors and lenses.</li>
+
+<li>Label the human eye and state the function of each part.</li>
+
+<li>State the causes and corrections of common eye defects.</li>
+
+<li>Know the uses of optical instruments.</li>
+
+<li>Solve simple numerical problems involving refractive index and the lens formula.</li>
+
+<li>Revise past WAEC practical and theory questions on Light.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ==========================
+     VIDEO LESSONS
+========================== -->
+
+<section class="card" id="videos">
+
+<div class="card-header">
+<i class="fas fa-play-circle"></i>
+<h2>Video Lessons</h2>
+</div>
+
+<p>
+Watch these carefully selected YouTube lessons to strengthen your understanding of Light for SHS and WAEC examinations.
+</p>
+
+<div class="video-links">
+
+<a href="https://www.youtube.com/results?search_query=introduction+to+light+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Introduction to Light</h4>
+<p>Nature, sources and properties of light.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=reflection+of+light+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Reflection of Light</h4>
+<p>Laws of reflection and ray diagrams.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=refraction+of+light+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Refraction of Light</h4>
+<p>Refraction, refractive index and Snell's law.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=total+internal+reflection+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Total Internal Reflection</h4>
+<p>Critical angle and optical fibres.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=dispersion+of+light+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Dispersion of Light</h4>
+<p>Prism, spectrum and rainbow formation.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=mirrors+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Mirrors</h4>
+<p>Plane, concave and convex mirrors.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=lenses+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>Lenses</h4>
+<p>Convex and concave lenses, image formation.</p>
+</div>
+</a>
+
+<a href="https://www.youtube.com/results?search_query=human+eye+physics" target="_blank">
+<i class="fab fa-youtube"></i>
+<div>
+<h4>The Human Eye</h4>
+<p>Structure, accommodation and vision defects.</p>
+</div>
+</a>
+
+</div>
+
+</section>
+</main>
+
+<button id="topBtn">
+<i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="light.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ACADEX | Biology Notes</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f8fc;
+}
+
+header{
+    background:linear-gradient(135deg,#00b894,#00cec9);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+.search{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    font-size:17px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    margin-bottom:30px;
+}
+
+.topic{
+    display:block;
+    text-decoration:none;
+    color:#222;
+    background:white;
+    padding:18px 20px;
+    margin-bottom:15px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+    transition:.3s;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.topic:hover{
+    background:#00cec9;
+    color:white;
+    transform:translateX(10px);
+}
+
+footer{
+    margin-top:50px;
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🧬 Biology Notes</h1>
+
+<p>Select a topic to start learning.</p>
+
+</header>
+
+<div class="container">
+
+<input
+type="text"
+id="search"
+class="search"
+placeholder="Search Biology topic...">
+
+<a class="topic" href="introduction.html">1. Introduction to Biology</a>
+
+<a class="topic" href="cell.html">2. Cell Structure and Organization</a>
+
+<a class="topic" href="classification.html">3. Classification of Living Organisms</a>
+
+<a class="topic" href="nutrition.html">4. Nutrition in Plants and Animals</a>
+
+<a class="topic" href="photosynthesis.html">5. Photosynthesis</a>
+
+<a class="topic" href="respiration.html">6. Respiration</a>
+
+<a class="topic" href="transport.html">7. Transport Systems</a>
+
+<a class="topic" href="excretion.html">8. Excretion</a>
+
+<a class="topic" href="reproduction.html">9. Reproduction</a>
+
+<a class="topic" href="growth.html">10. Growth and Development</a>
+
+<a class="topic" href="genetics.html">11. Genetics and Heredity</a>
+
+<a class="topic" href="evolution.html">12. Evolution</a>
+
+<a class="topic" href="ecology.html">13. Ecology</a>
+
+<a class="topic" href="adaptation.html">14. Adaptation</a>
+
+<a class="topic" href="microorganisms.html">15. Microorganisms</a>
+
+<a class="topic" href="conservation.html">16. Conservation of Natural Resources</a>
+
+<a class="topic" href="health.html">17. Health and Diseases</a>
+
+<a class="topic" href="practical.html">18. Practical Biology</a>
+
+</div>
+
+<footer>
+
+© 2026 ACADEX | Biology Department
+
+</footer>
+
+<script>
+
+const search=document.getElementById("search");
+
+const topics=document.querySelectorAll(".topic");
+
+search.addEventListener("keyup",function(){
+
+let value=search.value.toLowerCase();
+
+topics.forEach(function(topic){
+
+if(topic.textContent.toLowerCase().includes(value)){
+
+topic.style.display="block";
+
+}else{
+
+topic.style.display="none";
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,2411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pressure | ACADEX Physics</title>
+
+<link rel="stylesheet" href="pressure.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+  /* ================================
+   ACADEX PHYSICS - PRESSURE CSS
+================================ */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',Arial,sans-serif;
+background:#f4f7fb;
+color:#222;
+line-height:1.7;
+
+}
+
+
+/* ================================
+        HERO SECTION
+================================ */
+
+.hero{
+
+min-height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,0.65),
+rgba(0,0,0,0.65)
+),
+url("pressure-bg.jpg");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+display:flex;
+flex-direction:column;
+
+}
+
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 8%;
+
+}
+
+
+.logo{
+
+font-size:30px;
+font-weight:700;
+
+color:#00c6ff;
+
+}
+
+
+.logo i{
+
+margin-right:8px;
+
+}
+
+
+#menuBtn{
+
+background:none;
+border:none;
+
+font-size:28px;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+.hero-content{
+
+margin:auto;
+
+text-align:center;
+
+padding:20px;
+
+max-width:850px;
+
+}
+
+
+.hero-content h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+animation:slideDown 1s ease;
+
+}
+
+
+.hero-content p{
+
+font-size:18px;
+
+margin-bottom:35px;
+
+}
+
+
+
+.start-btn{
+
+display:inline-block;
+
+padding:14px 35px;
+
+background:#00c6ff;
+
+color:white;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+.start-btn:hover{
+
+background:#0072ff;
+
+transform:translateY(-5px);
+
+}
+
+
+
+/* ================================
+       TABLE OF CONTENTS
+================================ */
+
+
+.toc{
+
+background:white;
+
+margin:40px auto;
+
+padding:30px;
+
+width:90%;
+
+max-width:1000px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+
+.toc h2{
+
+text-align:center;
+
+color:#0072ff;
+
+margin-bottom:20px;
+
+}
+
+
+
+.toc ul{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:15px;
+
+list-style:none;
+
+}
+
+
+
+.toc li a{
+
+text-decoration:none;
+
+color:#333;
+
+background:#eef6ff;
+
+padding:12px;
+
+display:block;
+
+border-radius:10px;
+
+transition:.3s;
+
+}
+
+
+
+.toc li a:hover{
+
+background:#0072ff;
+
+color:white;
+
+transform:translateX(5px);
+
+}
+
+
+
+/* ================================
+       CONTENT CARDS
+================================ */
+
+
+main{
+
+width:90%;
+
+max-width:1100px;
+
+margin:auto;
+
+}
+
+
+
+.card{
+
+background:white;
+
+padding:35px;
+
+margin:35px 0;
+
+border-radius:20px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+animation:fadeUp .8s ease;
+
+}
+
+
+
+.card h2{
+
+color:#0072ff;
+
+font-size:30px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.card h3{
+
+color:#0056b3;
+
+margin-top:20px;
+
+}
+
+
+
+.card ul{
+
+margin:20px;
+
+}
+
+
+.card li{
+
+margin:10px 0;
+
+}
+
+
+/* ================================
+        FORMULA BOX
+================================ */
+
+
+.formula{
+
+background:#111827;
+
+color:#00e5ff;
+
+font-size:35px;
+
+font-weight:bold;
+
+text-align:center;
+
+padding:20px;
+
+border-radius:15px;
+
+margin:25px 0;
+
+letter-spacing:2px;
+
+}
+
+
+
+.definition-box,
+.note,
+.warning,
+.tip-box{
+
+padding:20px;
+
+border-radius:15px;
+
+margin:20px 0;
+
+}
+
+
+.definition-box{
+
+background:#e3f2fd;
+
+border-left:5px solid #0072ff;
+
+}
+
+
+.note{
+
+background:#e8fff1;
+
+border-left:5px solid #00c853;
+
+}
+
+
+.warning{
+
+background:#fff3cd;
+
+border-left:5px solid orange;
+
+}
+
+
+.tip-box{
+
+background:#f3e5f5;
+
+border-left:5px solid purple;
+
+}
+
+/* ================================
+        GRID SECTIONS
+================================ */
+
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+margin-top:25px;
+
+}
+
+
+
+.info-box{
+
+background:#f8fbff;
+
+padding:25px;
+
+border-radius:15px;
+
+border:1px solid #dbeafe;
+
+transition:.3s;
+
+}
+
+
+
+.info-box:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 10px 25px rgba(0,114,255,.15);
+
+}
+
+
+
+.info-box h3{
+
+color:#0072ff;
+
+margin-bottom:10px;
+
+}
+
+
+
+/* ================================
+        EXAMPLE BOXES
+================================ */
+
+
+.example{
+
+background:#f1f5f9;
+
+padding:25px;
+
+border-radius:15px;
+
+margin:25px 0;
+
+border-left:5px solid #0072ff;
+
+}
+
+
+
+.example h3{
+
+color:#0072ff;
+
+}
+
+
+
+
+/* ================================
+        VIDEO LESSON CARDS
+================================ */
+
+
+.video-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.video-card{
+
+background:#111827;
+
+color:white;
+
+padding:30px;
+
+border-radius:20px;
+
+text-decoration:none;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+
+
+.video-card i{
+
+font-size:45px;
+
+color:red;
+
+margin-bottom:15px;
+
+}
+
+
+
+.video-card h3{
+
+color:white;
+
+}
+
+
+
+.video-card p{
+
+color:#ddd;
+
+}
+
+
+
+.video-card:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+}
+
+
+
+/* ================================
+       PAGE NAVIGATION
+================================ */
+
+
+.page-navigation{
+
+display:flex;
+
+justify-content:space-between;
+
+gap:20px;
+
+margin:50px auto;
+
+width:90%;
+
+max-width:1100px;
+
+}
+
+
+
+.prev-btn,
+.next-btn{
+
+background:#0072ff;
+
+color:white;
+
+padding:14px 25px;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+
+.prev-btn:hover,
+.next-btn:hover{
+
+background:#00c6ff;
+
+transform:translateY(-5px);
+
+}
+
+
+
+/* ================================
+          TOP BUTTON
+================================ */
+
+
+#topBtn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:50px;
+
+height:50px;
+
+border:none;
+
+border-radius:50%;
+
+background:#0072ff;
+
+color:white;
+
+font-size:20px;
+
+cursor:pointer;
+
+display:none;
+
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+
+
+#topBtn:hover{
+
+background:#00c6ff;
+
+}
+
+
+
+/* ================================
+             FOOTER
+================================ */
+
+
+footer{
+
+background:#111827;
+
+color:white;
+
+text-align:center;
+
+padding:40px 20px;
+
+margin-top:50px;
+
+}
+
+
+
+footer h2{
+
+color:#00c6ff;
+
+margin-bottom:15px;
+
+}
+
+
+
+footer p{
+
+margin:10px;
+
+color:#ddd;
+
+}
+
+
+
+/* ================================
+          ANIMATIONS
+================================ */
+
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+@keyframes slideDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* ================================
+          DARK MODE
+================================ */
+
+
+body.dark{
+
+background:#0f172a;
+
+color:white;
+
+}
+
+
+
+body.dark .card,
+body.dark .toc{
+
+background:#1e293b;
+
+color:white;
+
+}
+
+
+
+body.dark .toc li a{
+
+background:#334155;
+
+color:white;
+
+}
+
+
+
+body.dark .info-box{
+
+background:#334155;
+
+border-color:#475569;
+
+}
+
+
+
+body.dark .example{
+
+background:#1e293b;
+
+}
+
+
+
+body.dark footer{
+
+background:#020617;
+
+}
+
+  /* ================================
+       RESPONSIVE DESIGN
+================================ */
+
+
+@media(max-width:768px){
+
+
+.hero-content h1{
+
+font-size:42px;
+
+}
+
+
+.hero-content p{
+
+font-size:16px;
+
+}
+
+
+.logo{
+
+font-size:24px;
+
+}
+
+
+.card{
+
+padding:25px;
+
+}
+
+
+.card h2{
+
+font-size:25px;
+
+}
+
+
+.formula{
+
+font-size:28px;
+
+}
+
+
+.page-navigation{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+
+.prev-btn,
+.next-btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+
+.toc{
+
+width:95%;
+
+}
+
+
+}
+
+
+
+/* SMALL PHONES */
+
+@media(max-width:480px){
+
+
+.hero-content h1{
+
+font-size:35px;
+
+}
+
+
+.hero-content{
+
+padding:15px;
+
+}
+
+
+.card{
+
+margin:20px 0;
+
+padding:20px;
+
+border-radius:15px;
+
+}
+
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+.video-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+.formula{
+
+font-size:24px;
+
+padding:15px;
+
+}
+
+
+#topBtn{
+
+width:45px;
+
+height:45px;
+
+right:15px;
+
+bottom:15px;
+
+}
+
+
+}
+
+
+
+/* ================================
+       MENU ANIMATION
+================================ */
+
+
+#menuBtn{
+
+transition:.3s;
+
+}
+
+
+
+#menuBtn:hover{
+
+transform:rotate(90deg);
+
+color:#00c6ff;
+
+}
+
+
+
+/* ================================
+       PHYSICS GLOW EFFECT
+================================ */
+
+
+.formula:hover{
+
+box-shadow:
+
+0 0 15px #00c6ff,
+0 0 30px #0072ff;
+
+transform:scale(1.03);
+
+transition:.3s;
+
+}
+
+
+
+/* ================================
+       SMOOTH CARD APPEARANCE
+================================ */
+
+
+.card{
+
+opacity:0;
+
+transform:translateY(30px);
+
+transition:.8s ease;
+
+}
+
+
+
+.card.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+
+/* ================================
+       SELECTION STYLE
+================================ */
+
+
+::selection{
+
+background:#0072ff;
+
+color:white;
+
+}
+
+
+
+/* ================================
+       SCROLL BAR DESIGN
+================================ */
+
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+background:#e5e7eb;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+background:#0072ff;
+
+border-radius:20px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#00c6ff;
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<header class="hero">
+
+<nav>
+
+<div class="logo">
+<i class="fas fa-atom"></i>
+ACADEX
+</div>
+
+<button id="menuBtn">
+<i class="fas fa-bars"></i>
+</button>
+
+</nav>
+
+<div class="hero-content">
+
+<h1>Pressure</h1>
+
+<p>
+Learn everything about pressure, its applications, atmospheric pressure, Pascal's principle, hydraulic machines and pressure in fluids.
+</p>
+
+<a href="#notes" class="start-btn">
+Start Learning
+</a>
+
+</div>
+
+</header>
+
+<!-- TABLE OF CONTENTS -->
+
+<section class="toc">
+
+<h2>Contents</h2>
+
+<ul>
+
+<li><a href="#intro">Introduction</a></li>
+
+<li><a href="#definition">Definition</a></li>
+
+<li><a href="#formula">Pressure Formula</a></li>
+
+<li><a href="#unit">SI Unit</a></li>
+
+<li><a href="#types">Types of Pressure</a></li>
+
+<li><a href="#factors">Factors Affecting Pressure</a></li>
+
+<li><a href="#solids">Pressure in Solids</a></li>
+
+<li><a href="#liquids">Pressure in Liquids</a></li>
+
+<li><a href="#gases">Pressure in Gases</a></li>
+
+<li><a href="#pascal">Pascal's Principle</a></li>
+
+<li><a href="#hydraulic">Hydraulic Machines</a></li>
+
+<li><a href="#barometer">Barometer</a></li>
+
+<li><a href="#manometer">Manometer</a></li>
+
+<li><a href="#applications">Applications</a></li>
+
+<li><a href="#summary">Summary</a></li>
+
+<li><a href="#videos">Video Lessons</a></li>
+
+</ul>
+
+</section>
+
+<!-- MAIN CONTENT -->
+
+<main id="notes">
+
+<!-- INTRODUCTION -->
+
+<section id="intro" class="card">
+
+<h2>Introduction</h2>
+
+<p>
+
+Pressure is one of the most important concepts in Physics. It explains why sharp objects cut easily, why heavy vehicles use wide tyres, why dams are thicker at the bottom, and how hydraulic machines lift extremely heavy loads.
+
+Pressure is experienced everywhere around us—in the atmosphere, in liquids, inside gases and even when we walk on the ground. Understanding pressure helps us explain many natural and technological phenomena.
+
+</p>
+
+</section>
+
+<!-- DEFINITION -->
+
+<section id="definition" class="card">
+
+<h2>Definition of Pressure</h2>
+
+<p>
+
+Pressure is defined as the perpendicular force acting on a unit area of a surface.
+
+The greater the force acting on a surface, the greater the pressure produced.
+
+Similarly, for the same force, reducing the area increases the pressure.
+
+</p>
+
+<div class="definition-box">
+
+<strong>Definition:</strong>
+
+Pressure is the normal force acting per unit area.
+
+</div>
+
+</section>
+
+<!-- FORMULA -->
+
+<section id="formula" class="card">
+
+<h2>Formula for Pressure</h2>
+
+<div class="formula">
+
+P = F / A
+
+</div>
+
+<ul>
+
+<li><strong>P</strong> = Pressure (Pa)</li>
+
+<li><strong>F</strong> = Force (N)</li>
+
+<li><strong>A</strong> = Area (m²)</li>
+
+</ul>
+
+<div class="note">
+
+A large force acting on a small area produces a high pressure.
+
+</div>
+
+</section>
+
+<!-- SI UNIT -->
+
+<section id="unit" class="card">
+
+<h2>SI Unit of Pressure</h2>
+
+<p>
+
+The SI unit of pressure is the Pascal (Pa).
+
+One Pascal is the pressure produced when a force of one Newton acts normally on an area of one square metre.
+
+</p>
+
+<div class="formula">
+
+1 Pa = 1 N/m²
+
+</div>
+
+</section>
+
+<!-- TYPES -->
+
+<section id="types" class="card">
+
+<h2>Types of Pressure</h2>
+
+<div class="grid">
+
+<div>
+
+<h3>Atmospheric Pressure</h3>
+
+<p>
+
+Pressure exerted by the atmosphere due to the weight of air.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Liquid Pressure</h3>
+
+<p>
+
+Pressure exerted by liquids. It increases with depth.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Gas Pressure</h3>
+
+<p>
+
+Pressure exerted by gas molecules when they collide with the walls of their container.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- FACTORS AFFECTING PRESSURE -->
+
+<section id="factors" class="card">
+
+<h2>Factors Affecting Pressure</h2>
+
+<p>
+From the formula
+<strong>P = F/A</strong>, it is clear that pressure depends on two main factors.
+</p>
+
+<div class="grid">
+
+<div class="info-box">
+
+<h3>1. Magnitude of Force</h3>
+
+<p>
+Pressure increases when the applied force increases, provided the area remains constant.
+</p>
+
+<p><strong>Example:</strong> A loaded truck exerts more pressure on the road than an empty truck.</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>2. Area of Contact</h3>
+
+<p>
+Pressure decreases when the contact area increases for the same force.
+</p>
+
+<p><strong>Example:</strong> Snow shoes have wide surfaces so they do not sink easily into snow.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRESSURE IN SOLIDS -->
+
+<section id="solids" class="card">
+
+<h2>Pressure in Solids</h2>
+
+<p>
+
+Pressure in solids depends on the force acting on the surface and the area over which the force acts.
+
+Sharp objects produce greater pressure because they have very small contact areas.
+
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Needles pierce clothes easily.</li>
+
+<li>Knives have sharp edges for cutting.</li>
+
+<li>Nails are pointed for easy penetration.</li>
+
+<li>High-heeled shoes sink into soft ground more than flat shoes.</li>
+
+<li>Bulldozers and tanks use wide tracks to reduce pressure.</li>
+
+</ul>
+
+<div class="note">
+
+<strong>Remember:</strong> Small area → High pressure. Large area → Low pressure.
+
+</div>
+
+</section>
+
+
+<!-- PRESSURE IN LIQUIDS -->
+
+<section id="liquids" class="card">
+
+<h2>Pressure in Liquids</h2>
+
+<p>
+
+Liquids exert pressure in all directions. Unlike solids, the pressure in a liquid acts sideways, upwards and downwards.
+
+The deeper you go into a liquid, the greater the pressure because there is more liquid above.
+
+</p>
+
+<h3>Pressure Depends On</h3>
+
+<ul>
+
+<li>Depth of the liquid.</li>
+
+<li>Density of the liquid.</li>
+
+<li>Acceleration due to gravity.</li>
+
+</ul>
+
+<div class="formula">
+
+Pressure = ρgh
+
+</div>
+
+<p>
+
+Where:
+
+</p>
+
+<ul>
+
+<li>ρ = Density of liquid (kg/m³)</li>
+
+<li>g = Gravitational acceleration (9.8 m/s² or approximately 10 m/s²)</li>
+
+<li>h = Depth of liquid (m)</li>
+
+</ul>
+
+<div class="warning">
+
+Pressure in a liquid does NOT depend on the shape of the container.
+
+</div>
+
+</section>
+
+
+<!-- PRESSURE IN GASES -->
+
+<section id="gases" class="card">
+
+<h2>Pressure in Gases</h2>
+
+<p>
+
+Gas pressure is produced when rapidly moving gas molecules collide with the walls of their container.
+
+These collisions produce force on the walls, creating pressure.
+
+</p>
+
+<h3>Gas Pressure Increases When</h3>
+
+<ul>
+
+<li>The temperature increases.</li>
+
+<li>The number of gas molecules increases.</li>
+
+<li>The volume decreases.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<ul>
+
+<li>Inflated footballs.</li>
+
+<li>Vehicle tyres.</li>
+
+<li>Gas cylinders.</li>
+
+<li>Balloons.</li>
+
+<li>Compressed air tanks.</li>
+
+</ul>
+
+</section>
+
+
+<!-- PRESSURE DUE TO LIQUIDS -->
+
+<section class="card">
+
+<h2>Pressure Due to Liquids</h2>
+
+<p>
+
+The pressure exerted by a liquid at any point is due to the weight of the liquid above that point.
+
+As depth increases, the weight of liquid above also increases, causing the pressure to become larger.
+
+</p>
+
+<h3>Evidence</h3>
+
+<ul>
+
+<li>Water gushes farther from holes nearer the bottom of a container.</li>
+
+<li>Dams are constructed thicker at the bottom than at the top.</li>
+
+<li>Deep-sea divers require special equipment because of the enormous water pressure.</li>
+
+</ul>
+
+</section>
+
+
+<!-- SAMPLE CALCULATIONS -->
+
+<section class="card">
+
+<h2>Sample Calculations</h2>
+
+<div class="example">
+
+<h3>Example 1</h3>
+
+<p>
+A force of 250 N acts on an area of 5 m². Calculate the pressure.
+</p>
+
+<p>
+
+P = F/A
+
+</p>
+
+<p>
+
+P = 250 ÷ 5
+
+</p>
+
+<p>
+
+<strong>P = 50 Pa</strong>
+
+</p>
+
+</div>
+
+<div class="example">
+
+<h3>Example 2</h3>
+
+<p>
+
+Calculate the pressure at a depth of 8 m in water.
+
+Take:
+
+ρ = 1000 kg/m³
+
+g = 10 m/s²
+
+</p>
+
+<p>
+
+P = ρgh
+
+</p>
+
+<p>
+
+P = 1000 × 10 × 8
+
+</p>
+
+<p>
+
+<strong>P = 80,000 Pa</strong>
+
+</p>
+
+</div>
+
+</section>
+
+<!-- PASCAL'S PRINCIPLE -->
+
+<section id="pascal" class="card">
+
+<h2>Pascal's Principle</h2>
+
+<p>
+
+Pascal's Principle states that when pressure is applied to a confined liquid, the pressure is transmitted equally and undiminished in all directions throughout the liquid.
+
+</p>
+
+<p>
+
+This principle was discovered by the French scientist <strong>Blaise Pascal</strong> and forms the basis for many hydraulic machines.
+
+</p>
+
+<div class="definition-box">
+
+<strong>Pascal's Principle:</strong>
+
+Pressure applied to an enclosed liquid is transmitted equally to every part of the liquid and to the walls of the container.
+
+</div>
+
+<h3>Mathematical Expression</h3>
+
+<div class="formula">
+
+P = F/A
+
+</div>
+
+<p>
+
+Since the pressure is the same throughout the liquid,
+
+</p>
+
+<div class="formula">
+
+F₁/A₁ = F₂/A₂
+
+</div>
+
+</section>
+
+
+<!-- HYDRAULIC MACHINES -->
+
+<section id="hydraulic" class="card">
+
+<h2>Hydraulic Machines</h2>
+
+<p>
+
+Hydraulic machines operate according to Pascal's Principle. They use an enclosed liquid, usually oil, to multiply force.
+
+</p>
+
+<p>
+
+A small force applied to a small piston produces a much larger force on a larger piston.
+
+</p>
+
+<h3>Examples of Hydraulic Machines</h3>
+
+<ul>
+
+<li>Hydraulic press</li>
+
+<li>Hydraulic jack</li>
+
+<li>Hydraulic lift</li>
+
+<li>Hydraulic crane</li>
+
+<li>Hydraulic braking system in vehicles</li>
+
+</ul>
+
+<h3>Advantages</h3>
+
+<ul>
+
+<li>Can lift very heavy loads with little effort.</li>
+
+<li>Efficient transmission of force.</li>
+
+<li>Smooth and reliable operation.</li>
+
+<li>Widely used in industries and automobile workshops.</li>
+
+</ul>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Vehicle repair garages.</li>
+
+<li>Car manufacturing industries.</li>
+
+<li>Construction equipment.</li>
+
+<li>Aircraft braking systems.</li>
+
+<li>Factories and warehouses.</li>
+
+</ul>
+
+</section>
+
+
+<!-- ATMOSPHERIC PRESSURE -->
+
+<section class="card">
+
+<h2>Atmospheric Pressure</h2>
+
+<p>
+
+Atmospheric pressure is the pressure exerted by the weight of air surrounding the Earth.
+
+</p>
+
+<p>
+
+Although air is invisible, it has mass and therefore exerts pressure on everything around us.
+
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Acts in all directions.</li>
+
+<li>Decreases with increase in altitude.</li>
+
+<li>Highest at sea level.</li>
+
+<li>Measured using a barometer.</li>
+
+</ul>
+
+<div class="note">
+
+Standard atmospheric pressure is approximately <strong>101,325 Pa</strong> or <strong>760 mmHg</strong>.
+
+</div>
+
+</section>
+
+
+<!-- BAROMETER -->
+
+<section id="barometer" class="card">
+
+<h2>Barometer</h2>
+
+<p>
+
+A barometer is an instrument used to measure atmospheric pressure.
+
+</p>
+
+<h3>Types of Barometers</h3>
+
+<div class="grid">
+
+<div class="info-box">
+
+<h3>Mercury Barometer</h3>
+
+<p>
+
+Uses a column of mercury in a glass tube. The height of the mercury column indicates atmospheric pressure.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>Aneroid Barometer</h3>
+
+<p>
+
+Uses a sealed metal capsule instead of mercury. It is portable and commonly used in weather stations.
+
+</p>
+
+</div>
+
+</div>
+
+<h3>Uses of a Barometer</h3>
+
+<ul>
+
+<li>Weather forecasting.</li>
+
+<li>Measuring atmospheric pressure.</li>
+
+<li>Determining altitude.</li>
+
+<li>Aviation and meteorology.</li>
+
+</ul>
+
+</section>
+
+
+<!-- MANOMETER -->
+
+<section id="manometer" class="card">
+
+<h2>Manometer</h2>
+
+<p>
+
+A manometer is an instrument used to measure the pressure of gases or liquids inside a closed container.
+
+</p>
+
+<h3>Applications</h3>
+
+<ul>
+
+<li>Gas cylinders.</li>
+
+<li>Laboratory experiments.</li>
+
+<li>Industrial pipelines.</li>
+
+<li>Boilers and pressure vessels.</li>
+
+</ul>
+
+<div class="warning">
+
+A barometer measures atmospheric pressure, whereas a manometer measures the pressure of confined fluids.
+
+</div>
+
+</section>
+
+
+<!-- APPLICATIONS OF PRESSURE -->
+
+<section id="applications" class="card">
+
+<h2>Applications of Pressure</h2>
+
+<div class="grid">
+
+<div class="info-box">
+
+<h3>Medicine</h3>
+
+<p>
+
+Syringes, drips and blood pressure monitors operate using pressure.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>Transportation</h3>
+
+<p>
+
+Hydraulic brakes enable vehicles to stop safely with little effort.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>Construction</h3>
+
+<p>
+
+Hydraulic cranes and lifts move heavy building materials.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>Agriculture</h3>
+
+<p>
+
+Sprayers use pressure to distribute pesticides and fertilizers evenly.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>Home</h3>
+
+<p>
+
+Pressure cookers increase pressure to raise the boiling point of water, cooking food faster.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>Industry</h3>
+
+<p>
+
+Hydraulic presses shape metals, compress materials and manufacture industrial products.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- ADVANTAGES OF PRESSURE -->
+
+<section class="card">
+
+<h2>Advantages of Pressure</h2>
+
+<ul>
+
+<li>Hydraulic lifts and jacks make lifting heavy vehicles easy.</li>
+
+<li>Pressure cookers reduce cooking time by increasing the boiling point of water.</li>
+
+<li>Water can be supplied to homes through pipes because of pressure differences.</li>
+
+<li>Syringes and droppers work by creating pressure differences.</li>
+
+<li>Hydraulic brakes provide efficient and safe braking in vehicles.</li>
+
+<li>Pressure is used in spraying perfumes, insecticides and paints.</li>
+
+</ul>
+
+</section>
+
+<!-- DISADVANTAGES -->
+
+<section class="card">
+
+<h2>Disadvantages of High Pressure</h2>
+
+<ul>
+
+<li>High water pressure may burst pipes.</li>
+
+<li>Excessive pressure in boilers can cause explosions.</li>
+
+<li>High atmospheric pressure differences may lead to ear discomfort during flights.</li>
+
+<li>Very high pressure in deep oceans can be dangerous to divers.</li>
+
+<li>Over-inflated tyres may burst due to excessive pressure.</li>
+
+</ul>
+
+</section>
+
+<!-- WAEC TIPS -->
+
+<section class="card">
+
+<h2>WAEC Examination Tips</h2>
+
+<div class="tip-box">
+
+<h3>Important Facts to Remember</h3>
+
+<ul>
+
+<li>Pressure is the normal force acting per unit area.</li>
+
+<li>The SI unit of pressure is the Pascal (Pa).</li>
+
+<li>1 Pascal = 1 Newton per square metre (N/m²).</li>
+
+<li>Pressure increases with force.</li>
+
+<li>Pressure decreases as the contact area increases.</li>
+
+<li>Liquid pressure increases with depth.</li>
+
+<li>Liquid pressure depends on density and gravitational acceleration.</li>
+
+<li>Liquid pressure does not depend on the shape of the container.</li>
+
+<li>Atmospheric pressure is measured using a barometer.</li>
+
+<li>Pressure in enclosed liquids is transmitted equally in all directions (Pascal's Principle).</li>
+
+<li>Hydraulic machines work based on Pascal's Principle.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- GLOSSARY -->
+
+<section class="card">
+
+<h2>Glossary</h2>
+
+<div class="grid">
+
+<div class="info-box">
+<h3>Pressure</h3>
+<p>Force acting normally on a unit area.</p>
+</div>
+
+<div class="info-box">
+<h3>Atmospheric Pressure</h3>
+<p>Pressure exerted by the surrounding air.</p>
+</div>
+
+<div class="info-box">
+<h3>Pascal</h3>
+<p>The SI unit of pressure.</p>
+</div>
+
+<div class="info-box">
+<h3>Barometer</h3>
+<p>An instrument used to measure atmospheric pressure.</p>
+</div>
+
+<div class="info-box">
+<h3>Manometer</h3>
+<p>An instrument used to measure the pressure of confined gases or liquids.</p>
+</div>
+
+<div class="info-box">
+<h3>Hydraulic Machine</h3>
+<p>A machine that uses liquid pressure to multiply force.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SUMMARY -->
+
+<section id="summary" class="card">
+
+<h2>Chapter Summary</h2>
+
+<p>
+
+Pressure is the perpendicular force acting on a unit area of a surface. It is measured in Pascals (Pa) and is calculated using the formula P = F/A. Pressure increases with force but decreases as the contact area increases. Liquids and gases also exert pressure, with liquid pressure increasing with depth and density. Atmospheric pressure is caused by the weight of air and is measured using a barometer. Pascal's Principle explains how pressure applied to a confined liquid is transmitted equally throughout the liquid, making hydraulic machines such as lifts, jacks and brakes possible.
+
+</p>
+
+</section>
+
+<!-- VIDEO LESSONS -->
+
+<section id="videos" class="card">
+
+<h2>Recommended Video Lessons</h2>
+
+<div class="video-grid">
+
+<a href="https://youtu.be/v9F6QJQ9dP8" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Introduction to Pressure</h3>
+<p>Pressure explained from the basics.</p>
+</a>
+
+<a href="https://youtu.be/Q8QkN5YQ9x0" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Pascal's Principle</h3>
+<p>Learn how hydraulic systems work.</p>
+</a>
+
+<a href="https://youtu.be/QLm6vVhHjZ8" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Atmospheric Pressure</h3>
+<p>Understanding air pressure and barometers.</p>
+</a>
+
+<a href="https://youtu.be/LzX8fMtwM_o" target="_blank" class="video-card">
+<i class="fab fa-youtube"></i>
+<h3>Pressure Calculations</h3>
+<p>Worked examples and WAEC-style questions.</p>
+</a>
+
+</div>
+
+</section>
+
+<!-- PAGE NAVIGATION -->
+
+<section class="page-navigation">
+
+<a href="work-energy-power.html" class="prev-btn">
+<i class="fas fa-arrow-left"></i>
+Previous Topic
+</a>
+
+<a href="machines.html" class="next-btn">
+Next Topic
+<i class="fas fa-arrow-right"></i>
+</a>
+
+</section>
+
+<!-- BACK TO TOP -->
+
+<button id="topBtn">
+<i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>ACADEX Physics</h2>
+
+<p>
+Making Physics simple, interactive and enjoyable for every SHS student.
+</p>
+
+<p>
+© 2026 ACADEX. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+  /* ================================
+      ACADEX PHYSICS - PRESSURE JS
+================================ */
+
+
+/* ================================
+      MOBILE MENU BUTTON
+================================ */
+
+
+const menuBtn = document.getElementById("menuBtn");
+
+const toc = document.querySelector(".toc");
+
+
+menuBtn.addEventListener("click",()=>{
+
+toc.classList.toggle("active");
+
+});
+
+
+
+/* ================================
+      SCROLL TO TOP BUTTON
+================================ */
+
+
+const topBtn = document.getElementById("topBtn");
+
+
+window.addEventListener("scroll",()=>{
+
+
+if(window.scrollY > 400){
+
+topBtn.style.display="block";
+
+}
+
+else{
+
+topBtn.style.display="none";
+
+}
+
+
+});
+
+
+
+topBtn.addEventListener("click",()=>{
+
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+
+});
+
+
+
+/* ================================
+      CARD SCROLL ANIMATION
+================================ */
+
+
+const cards = document.querySelectorAll(".card");
+
+
+const observer = new IntersectionObserver((entries)=>{
+
+
+entries.forEach(entry=>{
+
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+
+});
+
+
+},{
+
+
+threshold:0.15
+
+
+});
+
+
+
+cards.forEach(card=>{
+
+
+observer.observe(card);
+
+
+});
+
+
+
+/* ================================
+       DARK MODE
+================================ */
+
+
+const darkButton = document.createElement("button");
+
+
+darkButton.innerHTML="🌙";
+
+
+darkButton.className="dark-toggle";
+
+
+document.body.appendChild(darkButton);
+
+
+
+darkButton.style.position="fixed";
+
+darkButton.style.top="90px";
+
+darkButton.style.right="20px";
+
+darkButton.style.width="45px";
+
+darkButton.style.height="45px";
+
+darkButton.style.borderRadius="50%";
+
+darkButton.style.border="none";
+
+darkButton.style.cursor="pointer";
+
+darkButton.style.fontSize="20px";
+
+
+
+darkButton.addEventListener("click",()=>{
+
+
+document.body.classList.toggle("dark");
+
+
+
+if(document.body.classList.contains("dark")){
+
+
+darkButton.innerHTML="☀️";
+
+
+localStorage.setItem("pressureTheme","dark");
+
+
+}
+
+else{
+
+
+darkButton.innerHTML="🌙";
+
+
+localStorage.setItem("pressureTheme","light");
+
+
+}
+
+
+});
+
+
+
+/* ================================
+      SAVE THEME
+================================ */
+
+
+window.addEventListener("load",()=>{
+
+
+const savedTheme = localStorage.getItem("pressureTheme");
+
+
+if(savedTheme==="dark"){
+
+
+document.body.classList.add("dark");
+
+darkButton.innerHTML="☀️";
+
+
+}
+
+
+});
+
+
+
+/* ================================
+      ACTIVE CONTENT LINK
+================================ */
+
+
+const sections = document.querySelectorAll("section[id]");
+
+const links = document.querySelectorAll(".toc a");
+
+
+window.addEventListener("scroll",()=>{
+
+
+let current="";
+
+
+sections.forEach(section=>{
+
+
+const sectionTop = section.offsetTop - 120;
+
+
+if(scrollY >= sectionTop){
+
+current = section.getAttribute("id");
+
+}
+
+
+});
+
+
+
+links.forEach(link=>{
+
+
+link.style.fontWeight="normal";
+
+
+if(link.getAttribute("href")==="#"+current){
+
+link.style.fontWeight="700";
+
+}
+
+
+});
+
+
+});
+
+</script>
+
+</body>
+</html>
+
