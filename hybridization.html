@@ -1,0 +1,4309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hybridization</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    margin:20px;
+    line-height:1.8;
+}
+h1{
+    text-align:center;
+    color:#0d47a1;
+}
+h2{
+    color:#1565c0;
+    margin-top:30px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:left;
+}
+th{
+    background:#1565c0;
+    color:white;
+}
+/* ==========================================
+ACADEX | Hybridization.css
+PART 1
+========================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===============================
+RESET
+=============================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+font-size:16px;
+}
+
+body{
+
+background:#eef3ff;
+color:#222;
+line-height:1.8;
+
+}
+
+/* ===============================
+SCROLLBAR
+=============================== */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#dce7ff;
+}
+
+::-webkit-scrollbar-thumb{
+background:#1d4ed8;
+border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:#0f3ba8;
+}
+
+/* ===============================
+HERO SECTION
+=============================== */
+
+.hero{
+
+height:70vh;
+
+background:
+linear-gradient(rgba(0,0,0,.65),
+rgba(0,0,0,.65)),
+url("images/hybridization.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.overlay{
+
+max-width:850px;
+
+}
+
+.hero h1{
+
+font-size:3.3rem;
+
+font-weight:800;
+
+color:#fff;
+
+margin-bottom:15px;
+
+}
+
+.hero p{
+
+font-size:1.15rem;
+
+color:#f5f5f5;
+
+margin-bottom:35px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#1d4ed8;
+
+color:#fff;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.4s;
+
+box-shadow:0 10px 25px rgba(29,78,216,.35);
+
+}
+
+.btn:hover{
+
+background:#2563eb;
+
+transform:translateY(-4px);
+
+}
+
+/* ===============================
+MAIN CONTENT
+=============================== */
+
+#content{
+
+width:min(1150px,92%);
+
+margin:50px auto;
+
+}
+
+/* ===============================
+CARD
+=============================== */
+
+.card,
+.topic,
+.example,
+.summary,
+.note,
+.exam-tip,
+.references,
+.activity,
+.challenge,
+.conclusion{
+
+background:#fff;
+
+padding:30px;
+
+margin-bottom:35px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.card:hover,
+.topic:hover,
+.example:hover,
+.summary:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 18px 40px rgba(0,0,0,.12);
+
+}
+
+/* ===============================
+HEADINGS
+=============================== */
+
+h1,h2,h3{
+
+color:#0f172a;
+
+}
+
+h2{
+
+font-size:2rem;
+
+margin-bottom:18px;
+
+padding-left:15px;
+
+border-left:6px solid #2563eb;
+
+}
+
+h3{
+
+font-size:1.25rem;
+
+margin-top:20px;
+
+margin-bottom:10px;
+
+color:#2563eb;
+
+}
+
+p{
+
+margin-bottom:18px;
+
+font-size:1rem;
+
+}
+
+/* ===============================
+LISTS
+=============================== */
+
+ul,
+ol{
+
+margin-left:25px;
+
+margin-top:10px;
+
+}
+
+li{
+
+margin-bottom:10px;
+
+}
+
+/* ===============================
+TABLES
+=============================== */
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+overflow:hidden;
+
+border-radius:15px;
+
+}
+
+table th{
+
+background:#1d4ed8;
+
+color:#fff;
+
+padding:16px;
+
+text-align:left;
+
+font-weight:600;
+
+}
+
+table td{
+
+padding:15px;
+
+border-bottom:1px solid #ddd;
+
+}
+
+table tr:nth-child(even){
+
+background:#f7f9ff;
+
+}
+
+table tr:hover{
+
+background:#dbeafe;
+
+transition:.3s;
+
+}
+
+/* ===============================
+PRE BLOCKS
+=============================== */
+
+pre{
+
+background:#111827;
+
+color:#00ff99;
+
+padding:20px;
+
+border-radius:12px;
+
+overflow-x:auto;
+
+font-size:1rem;
+
+margin-top:15px;
+
+margin-bottom:20px;
+
+}
+
+/* ===============================
+FACT BOX
+=============================== */
+
+.fact-box{
+
+background:#eff6ff;
+
+border-left:8px solid #2563eb;
+
+padding:25px;
+
+border-radius:18px;
+
+margin-bottom:35px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/* ===============================
+QUOTE / NOTE
+=============================== */
+
+.note{
+
+background:#fff9db;
+
+border-left:8px solid #f59e0b;
+
+}
+
+.note h3{
+
+color:#b45309;
+
+}
+
+/* ===============================
+EXAMPLE BOX
+=============================== */
+
+.example{
+
+background:#ecfeff;
+
+border-left:8px solid #06b6d4;
+
+}
+
+.example h2{
+
+border:none;
+
+padding-left:0;
+
+color:#0891b2;
+
+}
+
+/* ===============================
+SUMMARY
+=============================== */
+
+.summary{
+
+background:#dcfce7;
+
+border-left:8px solid #16a34a;
+
+}
+
+/* ===============================
+EXAM TIP
+=============================== */
+
+.exam-tip{
+
+background:#fef2f2;
+
+border-left:8px solid #dc2626;
+
+}
+
+.exam-tip h2{
+
+color:#dc2626;
+
+border:none;
+
+padding-left:0;
+
+}
+
+/* ===============================
+FOOTER
+=============================== */
+
+footer{
+
+background:#0f172a;
+
+color:#fff;
+
+text-align:center;
+
+padding:35px;
+
+margin-top:60px;
+
+font-size:.95rem;
+
+}
+/* ==========================================
+ACADEX | Hybridization.css
+PART 2
+Buttons • Videos • FAQ • Quiz
+========================================== */
+
+/* ===============================
+QUIZ BUTTON
+=============================== */
+
+.quiz-btn{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:16px 35px;
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+color:#fff;
+
+font-weight:700;
+
+text-decoration:none;
+
+border-radius:50px;
+
+transition:.35s;
+
+box-shadow:0 10px 25px rgba(37,99,235,.35);
+
+}
+
+.quiz-btn:hover{
+
+transform:translateY(-5px);
+
+background:linear-gradient(135deg,#3b82f6,#2563eb);
+
+box-shadow:0 18px 35px rgba(37,99,235,.4);
+
+}
+
+/* ===============================
+BUTTONS
+=============================== */
+
+button{
+
+padding:14px 30px;
+
+background:#2563eb;
+
+color:#fff;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+font-size:1rem;
+
+font-weight:600;
+
+transition:.35s;
+
+}
+
+button:hover{
+
+background:#1d4ed8;
+
+transform:scale(1.05);
+
+}
+
+/* ===============================
+CHALLENGE BUTTON
+=============================== */
+
+.show-answer-btn{
+
+margin-top:20px;
+
+background:#16a34a;
+
+}
+
+.show-answer-btn:hover{
+
+background:#15803d;
+
+}
+
+/* ===============================
+VIDEO SECTION
+=============================== */
+
+.video-section{
+
+background:#ffffff;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+margin-bottom:35px;
+
+}
+
+.video-section h2{
+
+margin-bottom:20px;
+
+}
+
+.video-card{
+
+background:#f8fbff;
+
+padding:22px;
+
+margin-top:20px;
+
+border-radius:16px;
+
+border-left:6px solid #ef4444;
+
+transition:.35s;
+
+}
+
+.video-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+.video-card h3{
+
+color:#dc2626;
+
+margin-bottom:10px;
+
+}
+
+.video-card p{
+
+margin-bottom:15px;
+
+}
+
+.video-card a{
+
+display:inline-block;
+
+padding:12px 22px;
+
+background:#ef4444;
+
+color:#fff;
+
+text-decoration:none;
+
+border-radius:30px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.video-card a:hover{
+
+background:#dc2626;
+
+}
+
+/* ===============================
+FAQ
+=============================== */
+
+details{
+
+background:#fff;
+
+margin:18px 0;
+
+padding:18px;
+
+border-radius:15px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+details:hover{
+
+transform:translateY(-3px);
+
+}
+
+summary{
+
+cursor:pointer;
+
+font-weight:700;
+
+font-size:1.05rem;
+
+color:#2563eb;
+
+outline:none;
+
+}
+
+details p{
+
+margin-top:15px;
+
+}
+
+/* ===============================
+FACT BOXES
+=============================== */
+
+.fact{
+
+background:#eff6ff;
+
+border-left:6px solid #2563eb;
+
+padding:20px;
+
+border-radius:15px;
+
+margin:18px 0;
+
+}
+
+.fact h3{
+
+margin-bottom:10px;
+
+}
+
+/* ===============================
+ACTIVITY
+=============================== */
+
+.activity{
+
+background:#f0fdf4;
+
+border-left:8px solid #22c55e;
+
+}
+
+.activity table{
+
+margin-top:25px;
+
+}
+
+/* ===============================
+REFERENCES
+=============================== */
+
+.references{
+
+background:#f8fafc;
+
+border-left:8px solid #64748b;
+
+}
+
+.references li{
+
+margin-bottom:12px;
+
+}
+
+/* ===============================
+CONCLUSION
+=============================== */
+
+.conclusion{
+
+text-align:center;
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+color:#fff;
+
+}
+
+.conclusion h2{
+
+color:#fff;
+
+border:none;
+
+padding-left:0;
+
+}
+
+.conclusion p{
+
+color:#f8fafc;
+
+}
+
+/* ===============================
+LINKS
+=============================== */
+
+a{
+
+transition:.3s;
+
+}
+
+a:hover{
+
+opacity:.9;
+
+}
+
+/* ===============================
+RESPONSIVE TABLES
+=============================== */
+
+.table-wrapper{
+
+overflow-x:auto;
+
+}
+
+/* ===============================
+SMALL SCREENS
+=============================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:2.3rem;
+
+}
+
+.hero p{
+
+font-size:1rem;
+
+}
+
+h2{
+
+font-size:1.6rem;
+
+}
+
+.card,
+.topic,
+.example,
+.summary,
+.note,
+.exam-tip,
+.references,
+.activity,
+.challenge,
+.conclusion,
+.video-section{
+
+padding:22px;
+
+}
+
+.quiz-btn,
+button{
+
+width:100%;
+
+text-align:center;
+
+}
+
+table{
+
+font-size:.9rem;
+
+}
+
+}
+/* ==========================================
+ACADEX | Hybridization.css
+PART 3
+Molecule Diagrams • Animations • Dark Mode
+========================================== */
+
+/* ===============================
+MOLECULE CARDS
+=============================== */
+
+.molecule-card{
+
+background:#fff;
+
+padding:30px;
+
+margin:35px 0;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+text-align:center;
+
+}
+
+.molecule-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.molecule{
+
+position:relative;
+
+width:280px;
+
+height:220px;
+
+margin:30px auto;
+
+}
+
+/* ===============================
+ATOMS
+=============================== */
+
+.atom{
+
+position:absolute;
+
+width:28px;
+
+height:28px;
+
+border-radius:50%;
+
+box-shadow:0 0 12px rgba(0,0,0,.2);
+
+animation:pulse 2s infinite;
+
+}
+
+/* Central Atom */
+
+.center{
+
+background:#2563eb;
+
+left:50%;
+
+top:50%;
+
+transform:translate(-50%,-50%);
+
+}
+
+/* Outer Atoms */
+
+.outer,
+.top,
+.bottom,
+.left,
+.right,
+.front,
+.back{
+
+background:#22c55e;
+
+}
+
+/* ===============================
+ATOM POSITIONS
+=============================== */
+
+.top{
+
+top:10px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+}
+
+.bottom{
+
+bottom:10px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+}
+
+.left{
+
+left:20px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+}
+
+.right{
+
+right:20px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+}
+
+.front{
+
+left:70px;
+
+bottom:35px;
+
+}
+
+.back{
+
+right:70px;
+
+bottom:35px;
+
+}
+
+.outer:first-child{
+
+left:15px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+}
+
+.outer:last-child{
+
+right:15px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+}
+
+/* ===============================
+BONDS
+=============================== */
+
+.bond{
+
+position:absolute;
+
+background:#555;
+
+border-radius:20px;
+
+}
+
+/* Horizontal */
+
+.horizontal{
+
+width:80px;
+
+height:4px;
+
+top:50%;
+
+}
+
+.horizontal:first-of-type{
+
+left:42px;
+
+}
+
+.horizontal:last-of-type{
+
+right:42px;
+
+}
+
+/* Vertical */
+
+.top-bond{
+
+width:4px;
+
+height:70px;
+
+left:50%;
+
+top:30px;
+
+transform:translateX(-50%);
+
+}
+
+.bottom-bond{
+
+width:4px;
+
+height:70px;
+
+left:50%;
+
+bottom:30px;
+
+transform:translateX(-50%);
+
+}
+
+/* Diagonal */
+
+.left-bond{
+
+width:70px;
+
+height:4px;
+
+left:55px;
+
+top:115px;
+
+transform:rotate(-30deg);
+
+}
+
+.right-bond{
+
+width:70px;
+
+height:4px;
+
+right:55px;
+
+top:115px;
+
+transform:rotate(30deg);
+
+}
+
+/* ===============================
+LONE PAIRS
+=============================== */
+
+.lonepair{
+
+position:absolute;
+
+width:12px;
+
+height:12px;
+
+background:#facc15;
+
+border-radius:50%;
+
+box-shadow:0 0 8px rgba(250,204,21,.8);
+
+}
+
+.lp1{
+
+left:90px;
+
+top:20px;
+
+}
+
+.lp2{
+
+right:90px;
+
+top:20px;
+
+}
+
+/* ===============================
+PROGRESS BAR
+=============================== */
+
+.progress-container{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:6px;
+
+background:#dbeafe;
+
+z-index:999;
+
+}
+
+.progress-bar{
+
+height:100%;
+
+width:0%;
+
+background:#2563eb;
+
+transition:.2s;
+
+}
+
+/* ===============================
+FLOATING BUTTON
+=============================== */
+
+.floating-btn{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+width:60px;
+
+height:60px;
+
+background:#2563eb;
+
+color:#fff;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:24px;
+
+text-decoration:none;
+
+box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+transition:.35s;
+
+z-index:999;
+
+}
+
+.floating-btn:hover{
+
+transform:scale(1.12);
+
+background:#1d4ed8;
+
+}
+
+/* ===============================
+ANIMATIONS
+=============================== */
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.topic,
+.molecule-card,
+.video-card,
+.note,
+.example,
+.summary{
+
+animation:fadeUp .8s ease;
+
+}
+
+/* ===============================
+SCROLL TO TOP
+=============================== */
+
+#topBtn{
+
+display:none;
+
+position:fixed;
+
+bottom:100px;
+
+right:25px;
+
+background:#16a34a;
+
+color:#fff;
+
+padding:15px 18px;
+
+border-radius:50%;
+
+font-size:20px;
+
+cursor:pointer;
+
+box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+#topBtn:hover{
+
+background:#15803d;
+
+transform:translateY(-4px);
+
+}
+
+/* ===============================
+DARK MODE
+=============================== */
+
+body.dark{
+
+background:#0f172a;
+
+color:#e2e8f0;
+
+}
+
+body.dark .topic,
+body.dark .example,
+body.dark .summary,
+body.dark .note,
+body.dark .activity,
+body.dark .challenge,
+body.dark .references,
+body.dark .video-section,
+body.dark .molecule-card{
+
+background:#1e293b;
+
+color:#e2e8f0;
+
+}
+
+body.dark table th{
+
+background:#2563eb;
+
+}
+
+body.dark table td{
+
+background:#1e293b;
+
+color:#e2e8f0;
+
+border-color:#334155;
+
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3{
+
+color:#f8fafc;
+
+}
+
+body.dark pre{
+
+background:#020617;
+
+}
+
+/* ===============================
+RESPONSIVE
+=============================== */
+
+@media(max-width:768px){
+
+.molecule{
+
+width:220px;
+
+height:180px;
+
+}
+
+.atom{
+
+width:22px;
+
+height:22px;
+
+}
+
+.hero{
+
+height:55vh;
+
+}
+
+.floating-btn{
+
+width:52px;
+
+height:52px;
+
+font-size:20px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.molecule{
+
+transform:scale(.85);
+
+}
+
+table{
+
+display:block;
+
+overflow-x:auto;
+
+white-space:nowrap;
+
+}
+
+.hero h1{
+
+font-size:2rem;
+
+}
+
+.hero p{
+
+font-size:.95rem;
+
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<h1>HYBRIDIZATION</h1>
+
+<div class="card">
+
+<h2>Definition</h2>
+<!-- ==========================================
+HYBRIDIZATION
+PART 1
+ACADEX Chemistry
+=========================================== -->
+
+<section class="topic">
+
+<h2>Introduction to Hybridization</h2>
+
+<p>
+Chemical bonding explains how atoms combine to form molecules and compounds.
+One of the most important concepts used to explain the shapes of molecules is
+<strong>hybridization</strong>. Before the idea of hybridization was introduced,
+scientists found it difficult to explain why certain molecules had identical
+bonds and definite geometrical shapes. The concept of hybridization solved this
+problem by showing that atomic orbitals can mix together before bonding occurs.
+</p>
+
+<p>
+Hybridization is widely used in chemistry to explain molecular geometry,
+bond angles, bond strengths and the arrangement of atoms around a central atom.
+Understanding hybridization also helps students predict the shape and
+properties of many covalent compounds.
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Learning Objectives</h2>
+
+<p>After studying this lesson, you should be able to:</p>
+
+<ul>
+
+<li>Define hybridization.</li>
+
+<li>Explain why hybridization occurs.</li>
+
+<li>Identify the different types of hybridization.</li>
+
+<li>Predict molecular shapes using hybridization.</li>
+
+<li>Distinguish between sigma and pi bonds.</li>
+
+<li>Determine the hybridization of common molecules.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>What is Hybridization?</h2>
+
+<p>
+Hybridization is the process in which atomic orbitals of nearly equal energy
+combine or mix together to produce a new set of equivalent orbitals known as
+<strong>hybrid orbitals</strong>. These hybrid orbitals have equal energy and
+are arranged in space to reduce repulsion between electron pairs.
+</p>
+
+<p>
+Hybrid orbitals are more effective in forming strong covalent bonds than
+ordinary atomic orbitals because they overlap better with orbitals from
+neighbouring atoms.
+</p>
+
+<div class="note">
+
+<h3>Important Definition</h3>
+
+<p>
+<b>Hybridization</b> is the mixing of atomic orbitals of nearly equal energy
+to produce the same number of equivalent hybrid orbitals for bond formation.
+</p>
+
+</div>
+
+</section>
+
+<section class="topic">
+
+<h2>Why Does Hybridization Occur?</h2>
+
+<p>
+Atoms naturally seek the most stable arrangement of electrons. During bond
+formation, ordinary atomic orbitals may not produce the strongest possible
+bonds or the correct molecular shape. Hybridization occurs so that atoms can
+form stronger bonds while arranging themselves in the most stable geometry.
+</p>
+
+<p>
+The following are the major reasons why hybridization occurs:
+</p>
+
+<ul>
+
+<li>To produce stronger covalent bonds.</li>
+
+<li>To explain identical bond lengths.</li>
+
+<li>To explain identical bond energies.</li>
+
+<li>To minimize electron pair repulsion.</li>
+
+<li>To produce stable molecular shapes.</li>
+
+<li>To maximize orbital overlap during bonding.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Atomic Orbitals Involved in Hybridization</h2>
+
+<p>
+Hybridization involves the mixing of atomic orbitals from the same atom.
+These orbitals include:
+</p>
+
+<h3>1. s Orbital</h3>
+
+<p>
+The s orbital is spherical in shape. Every energy level has one s orbital,
+which can hold a maximum of two electrons.
+</p>
+
+<h3>2. p Orbitals</h3>
+
+<p>
+The p orbitals are dumbbell-shaped. There are three p orbitals named
+px, py and pz. Together they can hold six electrons.
+</p>
+
+<h3>3. d Orbitals</h3>
+
+<p>
+The d orbitals are more complex in shape and become important in compounds
+formed by elements in Period 3 and beyond. They participate in
+sp³d and sp³d² hybridization.
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Characteristics of Hybrid Orbitals</h2>
+
+<ul>
+
+<li>They are formed by mixing atomic orbitals.</li>
+
+<li>All hybrid orbitals have equal energy.</li>
+
+<li>They are stronger than ordinary atomic orbitals.</li>
+
+<li>They form sigma (σ) bonds.</li>
+
+<li>They point in specific directions to reduce repulsion.</li>
+
+<li>Their arrangement determines molecular shape.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Conditions Necessary for Hybridization</h2>
+
+<p>
+Hybridization occurs only when the following conditions are satisfied:
+</p>
+
+<ol>
+
+<li>The orbitals belong to the same atom.</li>
+
+<li>The orbitals have nearly equal energy.</li>
+
+<li>The orbitals are available for mixing.</li>
+
+<li>The atom is preparing to form covalent bonds.</li>
+
+</ol>
+
+</section>
+
+<section class="topic">
+
+<h2>Importance of Hybridization</h2>
+
+<ul>
+
+<li>Explains molecular geometry.</li>
+
+<li>Explains bond angles.</li>
+
+<li>Explains bond strength.</li>
+
+<li>Explains identical bonds in molecules.</li>
+
+<li>Predicts the arrangement of atoms.</li>
+
+<li>Helps chemists understand chemical reactions.</li>
+
+<li>Useful in organic chemistry, medicine and materials science.</li>
+
+</ul>
+
+</section>
+
+<section class="fact-box">
+
+<h2>Quick Facts</h2>
+
+<ul>
+
+<li>Hybridization occurs before covalent bonds are formed.</li>
+
+<li>Hybrid orbitals form sigma (σ) bonds.</li>
+
+<li>Unhybridized p orbitals form pi (π) bonds.</li>
+
+<li>The number of hybrid orbitals formed equals the number of orbitals mixed.</li>
+
+<li>Hybridization is mainly observed in covalent compounds.</li>
+
+</ul>
+
+</section>
+<!-- ==========================================
+PART 2
+sp AND sp² HYBRIDIZATION
+========================================== -->
+
+<section class="topic">
+
+<h2>How to Determine Hybridization</h2>
+
+<p>
+One of the easiest ways to determine the hybridization of the central atom is by
+finding its <strong>steric number</strong>. The steric number is the total number
+of electron regions around the central atom. Electron regions include bonding
+pairs and lone pairs of electrons.
+</p>
+
+<table>
+
+<tr>
+<th>Steric Number</th>
+<th>Hybridization</th>
+<th>Shape</th>
+<th>Bond Angle</th>
+</tr>
+
+<tr>
+<td>2</td>
+<td>sp</td>
+<td>Linear</td>
+<td>180°</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>sp²</td>
+<td>Trigonal Planar</td>
+<td>120°</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>sp³</td>
+<td>Tetrahedral</td>
+<td>109.5°</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>sp³d</td>
+<td>Trigonal Bipyramidal</td>
+<td>90° & 120°</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>sp³d²</td>
+<td>Octahedral</td>
+<td>90°</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="topic">
+
+<h2>sp Hybridization</h2>
+
+<p>
+In <strong>sp hybridization</strong>, one s orbital mixes with one p orbital to
+produce two identical sp hybrid orbitals. Since two orbitals are formed, they
+arrange themselves as far apart as possible, giving a <strong>linear shape</strong>.
+</p>
+
+<h3>Formation</h3>
+
+<p>
+1 s orbital + 1 p orbital → 2 sp hybrid orbitals
+</p>
+
+<h3>Characteristics of sp Hybridization</h3>
+
+<ul>
+
+<li>Two hybrid orbitals are produced.</li>
+
+<li>Two unhybridized p orbitals remain.</li>
+
+<li>Molecular shape is linear.</li>
+
+<li>Bond angle is 180°.</li>
+
+<li>Forms very strong sigma bonds.</li>
+
+<li>Usually associated with triple bonds or two double bonds.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Examples of sp Hybridization</h2>
+
+<h3>1. Beryllium Chloride (BeCl₂)</h3>
+
+<p>
+The beryllium atom forms two bonding pairs and has no lone pair.
+Its steric number is 2, therefore it undergoes sp hybridization.
+The molecule is linear with a bond angle of 180°.
+</p>
+
+<h3>2. Carbon Dioxide (CO₂)</h3>
+
+<p>
+The carbon atom forms two double bonds with oxygen atoms.
+Although there are four shared electron pairs,
+there are only two regions of electron density around carbon.
+Therefore carbon is sp hybridized.
+</p>
+
+<h3>3. Ethyne (C₂H₂)</h3>
+
+<p>
+Each carbon atom is sp hybridized.
+Each carbon forms one sigma bond with hydrogen,
+one sigma bond with the other carbon,
+and two pi bonds forming the carbon-carbon triple bond.
+</p>
+
+</section>
+
+<section class="example">
+
+<h2>Worked Example 1</h2>
+
+<p><strong>Determine the hybridization of carbon in CO₂.</strong></p>
+
+<p>
+
+Step 1: Draw the Lewis structure.<br>
+
+O = C = O
+
+</p>
+
+<p>
+
+Step 2: Count electron regions around carbon.
+
+There are only two regions.
+
+</p>
+
+<p>
+
+Step 3: Steric Number = 2
+
+</p>
+
+<p>
+
+Step 4: Hybridization = <strong>sp</strong>
+
+</p>
+
+<p>
+
+Step 5: Shape = Linear
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>sp² Hybridization</h2>
+
+<p>
+In sp² hybridization, one s orbital combines with two p orbitals to produce
+three identical sp² hybrid orbitals. These orbitals spread out in one plane
+forming a trigonal planar arrangement.
+</p>
+
+<h3>Formation</h3>
+
+<p>
+1 s orbital + 2 p orbitals → 3 sp² hybrid orbitals
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Three hybrid orbitals are formed.</li>
+
+<li>One p orbital remains unhybridized.</li>
+
+<li>Shape is trigonal planar.</li>
+
+<li>Bond angle is 120°.</li>
+
+<li>Common in molecules containing double bonds.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Examples of sp² Hybridization</h2>
+
+<h3>Boron Trifluoride (BF₃)</h3>
+
+<p>
+The boron atom forms three single covalent bonds and has no lone pair.
+Its steric number is 3, therefore boron is sp² hybridized.
+The molecule has a trigonal planar geometry with bond angles of 120°.
+</p>
+
+<h3>Ethene (C₂H₄)</h3>
+
+<p>
+Each carbon atom is sp² hybridized.
+Each carbon forms three sigma bonds using sp² orbitals,
+while the remaining p orbital forms one pi bond,
+giving rise to the carbon-carbon double bond.
+</p>
+
+<h3>Sulfur Trioxide (SO₃)</h3>
+
+<p>
+The sulfur atom is surrounded by three regions of electron density.
+Therefore sulfur exhibits sp² hybridization and has a trigonal planar shape.
+</p>
+
+</section>
+
+<section class="example">
+
+<h2>Worked Example 2</h2>
+
+<p><strong>Determine the hybridization of boron in BF₃.</strong></p>
+
+<p>
+
+Step 1: Draw the Lewis structure.
+
+</p>
+
+<p>
+
+Step 2: Count the electron regions around boron.
+
+There are three bonding regions.
+
+</p>
+
+<p>
+
+Step 3: Steric Number = 3
+
+</p>
+
+<p>
+
+Step 4: Hybridization = <strong>sp²</strong>
+
+</p>
+
+<p>
+
+Step 5: Shape = Trigonal Planar
+
+</p>
+
+</section>
+
+<section class="summary">
+
+<h2>Comparison Between sp and sp² Hybridization</h2>
+
+<table>
+
+<tr>
+
+<th>Property</th>
+
+<th>sp</th>
+
+<th>sp²</th>
+
+</tr>
+
+<tr>
+
+<td>Orbitals Mixed</td>
+
+<td>1 s + 1 p</td>
+
+<td>1 s + 2 p</td>
+
+</tr>
+
+<tr>
+
+<td>Hybrid Orbitals</td>
+
+<td>2</td>
+
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>Shape</td>
+
+<td>Linear</td>
+
+<td>Trigonal Planar</td>
+
+</tr>
+
+<tr>
+
+<td>Bond Angle</td>
+
+<td>180°</td>
+
+<td>120°</td>
+
+</tr>
+
+<tr>
+
+<td>Unhybridized p Orbitals</td>
+
+<td>2</td>
+
+<td>1</td>
+
+</tr>
+
+<tr>
+
+<td>Examples</td>
+
+<td>CO₂, BeCl₂, C₂H₂</td>
+
+<td>BF₃, SO₃, C₂H₄</td>
+
+</tr>
+
+</table>
+
+</section>
+<!-- ==========================================
+PART 3
+sp³, sp³d AND sp³d² HYBRIDIZATION
+ACADEX Chemistry
+========================================== -->
+
+<section class="topic">
+
+<h2>sp³ Hybridization</h2>
+
+<p>
+In <strong>sp³ hybridization</strong>, one s orbital combines with three p
+orbitals to form four identical sp³ hybrid orbitals. These orbitals are
+directed toward the corners of a tetrahedron, giving maximum separation
+between electron pairs and reducing repulsion.
+</p>
+
+<h3>Formation</h3>
+
+<p>
+1 s orbital + 3 p orbitals → 4 sp³ hybrid orbitals
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Four equivalent hybrid orbitals are produced.</li>
+
+<li>No unhybridized p orbital remains.</li>
+
+<li>Basic geometry is tetrahedral.</li>
+
+<li>Ideal bond angle is 109.5°.</li>
+
+<li>Forms four strong sigma (σ) bonds.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Examples of sp³ Hybridization</h2>
+
+<h3>1. Methane (CH₄)</h3>
+
+<p>
+Carbon has four valence electrons. During bonding, one 2s orbital mixes with
+three 2p orbitals to produce four equivalent sp³ hybrid orbitals. Each hybrid
+orbital overlaps with the 1s orbital of a hydrogen atom to form a sigma bond.
+Methane therefore has four identical C–H bonds and a tetrahedral shape.
+</p>
+
+<h3>Shape:</h3>
+
+<p>Tetrahedral</p>
+
+<h3>Bond Angle:</h3>
+
+<p>109.5°</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Ammonia (NH₃)</h2>
+
+<p>
+Nitrogen is also sp³ hybridized. It has four electron regions around the
+central atom: three bonding pairs and one lone pair.
+</p>
+
+<p>
+The lone pair occupies more space than bonding pairs and pushes the hydrogen
+atoms slightly closer together.
+</p>
+
+<h3>Shape:</h3>
+
+<p>Trigonal Pyramidal</p>
+
+<h3>Bond Angle:</h3>
+
+<p>107°</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Water (H₂O)</h2>
+
+<p>
+Oxygen is sp³ hybridized. It has four electron regions consisting of two
+bonding pairs and two lone pairs.
+</p>
+
+<p>
+The two lone pairs exert greater repulsion, reducing the H–O–H bond angle.
+</p>
+
+<h3>Shape:</h3>
+
+<p>Bent (V-shaped)</p>
+
+<h3>Bond Angle:</h3>
+
+<p>104.5°</p>
+
+</section>
+
+<section class="example">
+
+<h2>Worked Example 3</h2>
+
+<p><strong>Determine the hybridization of carbon in methane (CH₄).</strong></p>
+
+<p>
+
+Step 1: Draw the Lewis structure.
+
+</p>
+
+<p>
+
+Step 2: Count electron regions around carbon.
+
+There are four bonding regions.
+
+</p>
+
+<p>
+
+Step 3: Steric Number = 4
+
+</p>
+
+<p>
+
+Step 4: Hybridization = <strong>sp³</strong>
+
+</p>
+
+<p>
+
+Step 5: Shape = Tetrahedral
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>sp³d Hybridization</h2>
+
+<p>
+In sp³d hybridization, one s orbital, three p orbitals and one d orbital
+combine to produce five identical hybrid orbitals.
+</p>
+
+<p>
+The five orbitals arrange themselves in a trigonal bipyramidal geometry to
+reduce electron repulsion.
+</p>
+
+<h3>Formation</h3>
+
+<p>
+1 s + 3 p + 1 d → 5 sp³d hybrid orbitals
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Five hybrid orbitals.</li>
+
+<li>Trigonal bipyramidal geometry.</li>
+
+<li>Bond angles of 90° and 120°.</li>
+
+<li>Occurs mainly in Period 3 elements and beyond.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Example: Phosphorus Pentachloride (PCl₅)</h2>
+
+<p>
+Phosphorus has five regions of electron density around the central atom.
+It therefore undergoes sp³d hybridization.
+</p>
+
+<p>
+Three chlorine atoms occupy equatorial positions while two occupy axial
+positions, giving the molecule a trigonal bipyramidal shape.
+</p>
+
+</section>
+
+<section class="example">
+
+<h2>Worked Example 4</h2>
+
+<p><strong>Determine the hybridization of phosphorus in PCl₅.</strong></p>
+
+<ol>
+
+<li>Central atom = Phosphorus.</li>
+
+<li>Electron regions = 5.</li>
+
+<li>Steric Number = 5.</li>
+
+<li>Hybridization = sp³d.</li>
+
+<li>Shape = Trigonal Bipyramidal.</li>
+
+</ol>
+
+</section>
+
+<section class="topic">
+
+<h2>sp³d² Hybridization</h2>
+
+<p>
+In sp³d² hybridization, one s orbital, three p orbitals and two d orbitals
+mix together to produce six equivalent hybrid orbitals.
+</p>
+
+<p>
+These six orbitals point toward the corners of an octahedron.
+</p>
+
+<h3>Formation</h3>
+
+<p>
+1 s + 3 p + 2 d → 6 sp³d² hybrid orbitals
+</p>
+
+<h3>Characteristics</h3>
+
+<ul>
+
+<li>Six hybrid orbitals.</li>
+
+<li>Octahedral geometry.</li>
+
+<li>Bond angle of 90°.</li>
+
+<li>Common in expanded-octet compounds.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Example: Sulfur Hexafluoride (SF₆)</h2>
+
+<p>
+Sulfur forms six S–F sigma bonds. Since there are six bonding regions around
+the sulfur atom, it undergoes sp³d² hybridization.
+</p>
+
+<p>
+All six fluorine atoms are equally spaced around sulfur, producing an
+octahedral molecule with bond angles of 90°.
+</p>
+
+</section>
+
+<section class="example">
+
+<h2>Worked Example 5</h2>
+
+<p><strong>Determine the hybridization of sulfur in SF₆.</strong></p>
+
+<ol>
+
+<li>Central atom = Sulfur.</li>
+
+<li>Electron regions = 6.</li>
+
+<li>Steric Number = 6.</li>
+
+<li>Hybridization = sp³d².</li>
+
+<li>Shape = Octahedral.</li>
+
+</ol>
+
+</section>
+
+<section class="summary">
+
+<h2>Comparison of All Hybridizations</h2>
+
+<table>
+
+<tr>
+
+<th>Hybridization</th>
+
+<th>Orbitals Mixed</th>
+
+<th>Shape</th>
+
+<th>Bond Angle</th>
+
+<th>Examples</th>
+
+</tr>
+
+<tr>
+
+<td>sp</td>
+
+<td>1s + 1p</td>
+
+<td>Linear</td>
+
+<td>180°</td>
+
+<td>CO₂, BeCl₂, C₂H₂</td>
+
+</tr>
+
+<tr>
+
+<td>sp²</td>
+
+<td>1s + 2p</td>
+
+<td>Trigonal Planar</td>
+
+<td>120°</td>
+
+<td>BF₃, SO₃, C₂H₄</td>
+
+</tr>
+
+<tr>
+
+<td>sp³</td>
+
+<td>1s + 3p</td>
+
+<td>Tetrahedral</td>
+
+<td>109.5°</td>
+
+<td>CH₄, NH₃, H₂O</td>
+
+</tr>
+
+<tr>
+
+<td>sp³d</td>
+
+<td>1s + 3p + 1d</td>
+
+<td>Trigonal Bipyramidal</td>
+
+<td>90°, 120°</td>
+
+<td>PCl₅</td>
+
+</tr>
+
+<tr>
+
+<td>sp³d²</td>
+
+<td>1s + 3p + 2d</td>
+
+<td>Octahedral</td>
+
+<td>90°</td>
+
+<td>SF₆</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="exam-tip">
+
+<h2>WAEC Examination Tips</h2>
+
+<ul>
+
+<li>Always identify the <strong>central atom</strong> first.</li>
+
+<li>Count the total number of electron regions (bonding pairs + lone pairs).</li>
+
+<li>Use the steric number to determine the hybridization.</li>
+
+<li>Remember the corresponding molecular shape and bond angle.</li>
+
+<li>Be able to explain why lone pairs reduce bond angles in molecules like NH₃ and H₂O.</li>
+
+</ul>
+
+</section>
+<!-- ==========================================
+PART 4
+SIGMA (σ) AND PI (π) BONDS
+========================================== -->
+
+<section class="topic">
+
+<h2>Sigma (σ) and Pi (π) Bonds</h2>
+
+<p>
+Covalent bonds are classified into two major types based on the way atomic
+orbitals overlap. These are the <strong>sigma (σ) bond</strong> and the
+<strong>pi (π) bond</strong>. Every single covalent bond contains one sigma
+bond, while double and triple bonds contain one sigma bond together with one
+or two pi bonds.
+</p>
+
+<p>
+Understanding sigma and pi bonds is important because they help explain the
+strength, length, and rotation of chemical bonds in molecules.
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Sigma (σ) Bond</h2>
+
+<p>
+A sigma bond is formed when two atomic orbitals overlap directly along the
+internuclear axis (the straight line joining the nuclei of two bonded atoms).
+This direct or head-on overlap produces the strongest type of covalent bond.
+</p>
+
+<h3>Characteristics of Sigma Bonds</h3>
+
+<ul>
+
+<li>Formed by head-on overlap of orbitals.</li>
+
+<li>It is the first bond formed between two atoms.</li>
+
+<li>It is stronger than a pi bond.</li>
+
+<li>Allows free rotation of bonded atoms.</li>
+
+<li>Present in all single, double and triple bonds.</li>
+
+<li>Can be formed by s–s, s–p, p–p or hybrid orbital overlap.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Pi (π) Bond</h2>
+
+<p>
+A pi bond is formed by the sideways overlap of two parallel unhybridized
+p orbitals. Since the overlap is not direct, a pi bond is weaker than a sigma
+bond.
+</p>
+
+<p>
+Pi bonds are found only in double and triple bonds. They prevent free rotation
+around the bond because rotating the atoms would destroy the sideways overlap.
+</p>
+
+<h3>Characteristics of Pi Bonds</h3>
+
+<ul>
+
+<li>Formed by sideways overlap of p orbitals.</li>
+
+<li>Always formed after a sigma bond.</li>
+
+<li>Weaker than sigma bonds.</li>
+
+<li>Restricts rotation about the bond.</li>
+
+<li>Responsible for double and triple bonds.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Comparison Between Sigma and Pi Bonds</h2>
+
+<table>
+
+<tr>
+
+<th>Property</th>
+
+<th>Sigma (σ)</th>
+
+<th>Pi (π)</th>
+
+</tr>
+
+<tr>
+
+<td>Method of Overlap</td>
+
+<td>Head-on overlap</td>
+
+<td>Sideways overlap</td>
+
+</tr>
+
+<tr>
+
+<td>Strength</td>
+
+<td>Stronger</td>
+
+<td>Weaker</td>
+
+</tr>
+
+<tr>
+
+<td>Rotation</td>
+
+<td>Allows rotation</td>
+
+<td>Prevents rotation</td>
+
+</tr>
+
+<tr>
+
+<td>Formation</td>
+
+<td>First bond formed</td>
+
+<td>Second or third bond formed</td>
+
+</tr>
+
+<tr>
+
+<td>Occurrence</td>
+
+<td>Single, double and triple bonds</td>
+
+<td>Double and triple bonds only</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="topic">
+
+<h2>Relationship Between Hybridization and Bonding</h2>
+
+<p>
+Hybrid orbitals participate in the formation of sigma bonds, while
+unhybridized p orbitals form pi bonds.
+</p>
+
+<table>
+
+<tr>
+
+<th>Molecule</th>
+
+<th>Hybridization</th>
+
+<th>Sigma Bonds</th>
+
+<th>Pi Bonds</th>
+
+</tr>
+
+<tr>
+
+<td>CH₄</td>
+
+<td>sp³</td>
+
+<td>4</td>
+
+<td>0</td>
+
+</tr>
+
+<tr>
+
+<td>BF₃</td>
+
+<td>sp²</td>
+
+<td>3</td>
+
+<td>0</td>
+
+</tr>
+
+<tr>
+
+<td>C₂H₄</td>
+
+<td>sp²</td>
+
+<td>5</td>
+
+<td>1</td>
+
+</tr>
+
+<tr>
+
+<td>C₂H₂</td>
+
+<td>sp</td>
+
+<td>3</td>
+
+<td>2</td>
+
+</tr>
+
+<tr>
+
+<td>CO₂</td>
+
+<td>sp</td>
+
+<td>2</td>
+
+<td>2</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="topic">
+
+<h2>Applications of Hybridization</h2>
+
+<p>
+The concept of hybridization is useful in many branches of science and
+technology. It helps chemists understand how atoms combine to form substances
+with different shapes and properties.
+</p>
+
+<ul>
+
+<li>Explains the structure of organic compounds.</li>
+
+<li>Used in drug discovery and pharmaceutical chemistry.</li>
+
+<li>Helps design plastics and synthetic materials.</li>
+
+<li>Important in nanotechnology and materials science.</li>
+
+<li>Used to predict molecular shapes and bond angles.</li>
+
+<li>Helps explain chemical reactivity.</li>
+
+<li>Useful in biochemistry for studying proteins and DNA.</li>
+
+</ul>
+
+</section>
+
+<section class="exam-tip">
+
+<h2>WAEC Examination Tips</h2>
+
+<ul>
+
+<li>Every single bond contains only one sigma bond.</li>
+
+<li>A double bond contains one sigma and one pi bond.</li>
+
+<li>A triple bond contains one sigma and two pi bonds.</li>
+
+<li>Hybrid orbitals form sigma bonds.</li>
+
+<li>Unhybridized p orbitals form pi bonds.</li>
+
+<li>Always determine the steric number before deciding the hybridization.</li>
+
+</ul>
+
+</section>
+<!-- ==========================================
+PART 5
+REVISION, WAEC QUESTIONS & VIDEO LESSONS
+ACADEX Chemistry
+========================================== -->
+
+<section class="topic">
+
+<h2>Common Examination Mistakes</h2>
+
+<p>
+Students often lose marks on hybridization because of simple mistakes.
+Avoid the following:
+</p>
+
+<ul>
+
+<li>Confusing molecular shape with electron geometry.</li>
+
+<li>Ignoring lone pairs when calculating steric number.</li>
+
+<li>Assuming every double bond means sp² hybridization.</li>
+
+<li>Forgetting that every single bond contains one sigma bond.</li>
+
+<li>Confusing sigma bonds with pi bonds.</li>
+
+<li>Drawing incorrect Lewis structures before determining hybridization.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Memory Tips</h2>
+
+<div class="note">
+
+<h3>Remember This Order</h3>
+
+<p>
+
+2 electron regions → <strong>sp</strong><br>
+
+3 electron regions → <strong>sp²</strong><br>
+
+4 electron regions → <strong>sp³</strong><br>
+
+5 electron regions → <strong>sp³d</strong><br>
+
+6 electron regions → <strong>sp³d²</strong>
+
+</p>
+
+</div>
+
+<div class="note">
+
+<h3>Bond Reminder</h3>
+
+<p>
+
+Single bond = 1 σ
+
+</p>
+
+<p>
+
+Double bond = 1 σ + 1 π
+
+</p>
+
+<p>
+
+Triple bond = 1 σ + 2 π
+
+</p>
+
+</div>
+
+</section>
+
+<section class="topic">
+
+<h2>Quick Revision Summary</h2>
+
+<ul>
+
+<li>Hybridization is the mixing of atomic orbitals.</li>
+
+<li>Hybrid orbitals form sigma bonds.</li>
+
+<li>Pi bonds are formed by unhybridized p orbitals.</li>
+
+<li>Hybridization determines molecular shape.</li>
+
+<li>sp gives a linear shape (180°).</li>
+
+<li>sp² gives a trigonal planar shape (120°).</li>
+
+<li>sp³ gives a tetrahedral shape (109.5°).</li>
+
+<li>sp³d gives a trigonal bipyramidal shape.</li>
+
+<li>sp³d² gives an octahedral shape.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>WAEC Objective Questions</h2>
+
+<ol>
+
+<li>Hybridization is the mixing of ________.</li>
+
+<li>Which hybridization gives a linear molecule?</li>
+
+<li>The bond angle in methane is ________.</li>
+
+<li>BF₃ has what type of hybridization?</li>
+
+<li>CH₄ is ________ hybridized.</li>
+
+<li>How many sigma bonds are in CH₄?</li>
+
+<li>A triple bond contains how many pi bonds?</li>
+
+<li>CO₂ has what molecular shape?</li>
+
+<li>PCl₅ is an example of ________ hybridization.</li>
+
+<li>SF₆ has what geometry?</li>
+
+</ol>
+
+<h3>Answers</h3>
+
+<ol>
+
+<li>Atomic orbitals</li>
+
+<li>sp</li>
+
+<li>109.5°</li>
+
+<li>sp²</li>
+
+<li>sp³</li>
+
+<li>4</li>
+
+<li>2</li>
+
+<li>Linear</li>
+
+<li>sp³d</li>
+
+<li>Octahedral</li>
+
+</ol>
+
+</section>
+
+<section class="topic">
+
+<h2>WAEC Theory Questions</h2>
+
+<ol>
+
+<li>Define hybridization.</li>
+
+<li>Explain why hybridization occurs.</li>
+
+<li>State four characteristics of hybrid orbitals.</li>
+
+<li>Differentiate between sigma and pi bonds.</li>
+
+<li>Describe the hybridization in methane.</li>
+
+<li>Explain why NH₃ has a smaller bond angle than CH₄.</li>
+
+<li>State the hybridization of CO₂ and explain your answer.</li>
+
+<li>Differentiate between sp and sp² hybridization.</li>
+
+<li>Describe the geometry of PCl₅.</li>
+
+<li>State three applications of hybridization.</li>
+
+</ol>
+
+</section>
+
+<section class="topic">
+
+<h2>Solved Theory Example</h2>
+
+<h3>Question</h3>
+
+<p>
+Explain the hybridization of methane (CH₄).
+</p>
+
+<h3>Answer</h3>
+
+<p>
+Carbon has four valence electrons. During bond formation, one s orbital mixes
+with three p orbitals to form four equivalent sp³ hybrid orbitals. Each hybrid
+orbital overlaps with the 1s orbital of a hydrogen atom to form a sigma bond.
+The molecule therefore has four identical C–H bonds arranged tetrahedrally
+with a bond angle of approximately 109.5°.
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Watch & Learn (YouTube)</h2>
+
+<p>Recommended video lessons:</p>
+
+<ul>
+
+<li>
+The Organic Chemistry Tutor –
+https://www.youtube.com/results?search_query=The+Organic+Chemistry+Tutor+Hybridization
+</li>
+
+<li>
+Khan Academy –
+https://www.youtube.com/results?search_query=Khan+Academy+Hybridization
+</li>
+
+<li>
+Tyler DeWitt –
+https://www.youtube.com/results?search_query=Tyler+DeWitt+Hybridization
+</li>
+
+<li>
+FuseSchool –
+https://www.youtube.com/results?search_query=FuseSchool+Hybridization
+</li>
+
+<li>
+Crash Course Chemistry –
+https://www.youtube.com/results?search_query=Crash+Course+Chemistry+Chemical+Bonding
+</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>Summary</h2>
+
+<p>
+Hybridization explains how atomic orbitals combine to form new hybrid orbitals
+that produce strong covalent bonds and predictable molecular shapes. By counting
+the number of electron regions around the central atom, the hybridization,
+shape, and bond angle of a molecule can be determined. Understanding
+hybridization also helps explain sigma bonds, pi bonds, molecular geometry, and
+the behaviour of many inorganic and organic compounds.
+</p>
+
+</section>
+
+<section class="quiz-section">
+
+<h2>Test Your Understanding</h2>
+
+<p>
+You have completed the Hybridization lesson. Strengthen your understanding by
+attempting the ACADEX quiz on this topic.
+</p>
+
+<a href="quiz.html" class="quiz-btn">
+🧠 Take Hybridization Quiz
+</a>
+
+</section>
+
+<section class="references">
+
+<h2>Further Reading</h2>
+
+<ul>
+
+<li>Senior High School Chemistry textbooks approved for the Ghana curriculum.</li>
+
+<li>WAEC Chief Examiners' Reports for Chemistry.</li>
+
+<li>Open educational chemistry resources and university introductory chemistry materials.</li>
+
+</ul>
+
+</section>
+<!-- ==========================================
+PART 6
+INTERACTIVE LEARNING
+ACADEX Chemistry
+========================================== -->
+
+<section class="topic">
+
+<h2>Frequently Asked Questions (FAQs)</h2>
+
+<details>
+
+<summary>Why does hybridization occur?</summary>
+
+<p>
+Hybridization occurs to produce stronger covalent bonds and to give molecules
+their correct shapes by reducing electron pair repulsion.
+</p>
+
+</details>
+
+<details>
+
+<summary>Can hybrid orbitals form pi bonds?</summary>
+
+<p>
+No. Hybrid orbitals form sigma (σ) bonds only. Pi (π) bonds are formed by
+unhybridized p orbitals.
+</p>
+
+</details>
+
+<details>
+
+<summary>Does every molecule undergo hybridization?</summary>
+
+<p>
+No. Hybridization mainly explains the bonding and geometry of covalent
+molecules. It is not generally applied to ionic compounds.
+</p>
+
+</details>
+
+<details>
+
+<summary>Why is CH₄ tetrahedral?</summary>
+
+<p>
+Carbon in methane is sp³ hybridized, producing four equivalent hybrid orbitals
+that point toward the corners of a tetrahedron. This arrangement minimizes
+electron pair repulsion.
+</p>
+
+</details>
+
+</section>
+
+<section class="topic">
+
+<h2>Did You Know?</h2>
+
+<div class="fact">
+
+<h3>Interesting Fact 1</h3>
+
+<p>
+Diamond is extremely hard because every carbon atom is sp³ hybridized and forms
+four strong sigma bonds in a giant three-dimensional network.
+</p>
+
+</div>
+
+<div class="fact">
+
+<h3>Interesting Fact 2</h3>
+
+<p>
+Graphite is soft because each carbon atom is sp² hybridized, leaving one
+electron to form delocalized pi bonds between layers.
+</p>
+
+</div>
+
+<div class="fact">
+
+<h3>Interesting Fact 3</h3>
+
+<p>
+Hybridization helps scientists design medicines, plastics, semiconductors and
+many modern materials.
+</p>
+
+</div>
+
+</section>
+
+<section class="topic">
+
+<h2>Key Takeaways</h2>
+
+<ul>
+
+<li>Hybridization is the mixing of atomic orbitals.</li>
+
+<li>Hybrid orbitals are equivalent in energy.</li>
+
+<li>Hybridization determines molecular shape.</li>
+
+<li>Hybrid orbitals form sigma bonds.</li>
+
+<li>Unhybridized p orbitals form pi bonds.</li>
+
+<li>Lone pairs affect bond angles and molecular shape.</li>
+
+<li>Always determine the steric number before identifying hybridization.</li>
+
+</ul>
+
+</section>
+
+<section class="challenge">
+
+<h2>Challenge Yourself</h2>
+
+<p>
+Determine the hybridization, molecular shape and bond angle of the following molecules without looking at your notes:
+</p>
+
+<ol>
+
+<li>CH₄</li>
+<li>NH₃</li>
+<li>H₂O</li>
+<li>CO₂</li>
+<li>BF₃</li>
+<li>C₂H₄</li>
+<li>C₂H₂</li>
+<li>PCl₅</li>
+<li>SF₆</li>
+
+</ol>
+
+<button class="show-answer-btn" onclick="toggleAnswers()">
+Show Answers
+</button>
+
+<div id="answers" style="display:none; margin-top:20px;">
+
+<table>
+
+<tr>
+
+<th>Molecule</th>
+
+<th>Hybridization</th>
+
+<th>Shape</th>
+
+</tr>
+
+<tr>
+
+<td>CH₄</td>
+
+<td>sp³</td>
+
+<td>Tetrahedral</td>
+
+</tr>
+
+<tr>
+
+<td>NH₃</td>
+
+<td>sp³</td>
+
+<td>Trigonal Pyramidal</td>
+
+</tr>
+
+<tr>
+
+<td>H₂O</td>
+
+<td>sp³</td>
+
+<td>Bent</td>
+
+</tr>
+
+<tr>
+
+<td>CO₂</td>
+
+<td>sp</td>
+
+<td>Linear</td>
+
+</tr>
+
+<tr>
+
+<td>BF₃</td>
+
+<td>sp²</td>
+
+<td>Trigonal Planar</td>
+
+</tr>
+
+<tr>
+
+<td>C₂H₄</td>
+
+<td>sp²</td>
+
+<td>Trigonal Planar (around each carbon)</td>
+
+</tr>
+
+<tr>
+
+<td>C₂H₂</td>
+
+<td>sp</td>
+
+<td>Linear</td>
+
+</tr>
+
+<tr>
+
+<td>PCl₅</td>
+
+<td>sp³d</td>
+
+<td>Trigonal Bipyramidal</td>
+
+</tr>
+
+<tr>
+
+<td>SF₆</td>
+
+<td>sp³d²</td>
+
+<td>Octahedral</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</section>
+<!-- ==========================================
+PART 7
+SHAPES OF MOLECULES (VISUAL GUIDE)
+ACADEX Chemistry
+========================================== -->
+
+<section class="topic">
+
+<h2>Molecular Shapes and Hybridization</h2>
+
+<p>
+The arrangement of atoms around a central atom is called the
+<strong>molecular shape</strong> or <strong>molecular geometry</strong>.
+The shape depends on the number of bonding pairs and lone pairs around
+the central atom. Hybridization provides a simple way of predicting
+these shapes.
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>1. Linear Geometry (sp)</h2>
+
+<pre>
+
+X ───── A ───── X
+
+</pre>
+
+<p>
+
+Hybridization: <strong>sp</strong>
+
+</p>
+
+<p>
+
+Bond Angle: <strong>180°</strong>
+
+</p>
+
+<p>
+
+Examples:
+
+CO₂, BeCl₂, C₂H₂
+
+</p>
+
+<p>
+
+The two bonding regions arrange themselves directly opposite each other,
+giving maximum separation.
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>2. Trigonal Planar Geometry (sp²)</h2>
+
+<pre>
+
+        X
+
+       /
+
+A ───── X
+
+       \
+
+        X
+
+</pre>
+
+<p>
+
+Hybridization:
+<strong>sp²</strong>
+
+</p>
+
+<p>
+
+Bond Angle:
+<strong>120°</strong>
+
+</p>
+
+<p>
+
+Examples:
+
+BF₃, SO₃, C₂H₄
+
+</p>
+
+<p>
+
+Three bonding regions spread out evenly in one plane.
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>3. Tetrahedral Geometry (sp³)</h2>
+
+<pre>
+
+          X
+
+          |
+
+     X — A — X
+
+         /
+
+        X
+
+</pre>
+
+<p>
+
+Hybridization:
+<strong>sp³</strong>
+
+</p>
+
+<p>
+
+Bond Angle:
+<strong>109.5°</strong>
+
+</p>
+
+<p>
+
+Example:
+
+CH₄
+
+</p>
+
+<p>
+
+The four hybrid orbitals point toward the corners of a tetrahedron.
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>4. Trigonal Pyramidal Shape</h2>
+
+<pre>
+
+         :
+
+         A
+
+      /  |  \
+
+     X   X   X
+
+</pre>
+
+<p>
+
+Hybridization:
+<strong>sp³</strong>
+
+</p>
+
+<p>
+
+Bond Angle:
+<strong>107°</strong>
+
+</p>
+
+<p>
+
+Example:
+
+NH₃
+
+</p>
+
+<p>
+
+The lone pair pushes the bonding pairs downward,
+making the bond angle slightly smaller than 109.5°.
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>5. Bent (V-shaped)</h2>
+
+<pre>
+
+      X
+
+       \
+
+        A
+
+       /
+
+      X
+
+</pre>
+
+<p>
+
+Hybridization:
+<strong>sp³</strong>
+
+</p>
+
+<p>
+
+Bond Angle:
+<strong>104.5°</strong>
+
+</p>
+
+<p>
+
+Example:
+
+H₂O
+
+</p>
+
+<p>
+
+Two lone pairs occupy more space,
+reducing the bond angle.
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>6. Trigonal Bipyramidal Geometry (sp³d)</h2>
+
+<p>
+
+Five atoms surround the central atom.
+
+</p>
+
+<p>
+
+Hybridization:
+<strong>sp³d</strong>
+
+</p>
+
+<p>
+
+Bond Angles:
+<strong>90° and 120°</strong>
+
+</p>
+
+<p>
+
+Example:
+
+PCl₅
+
+</p>
+
+<ul>
+
+<li>Three atoms occupy equatorial positions.</li>
+
+<li>Two atoms occupy axial positions.</li>
+
+</ul>
+
+</section>
+
+<section class="topic">
+
+<h2>7. Octahedral Geometry (sp³d²)</h2>
+
+<p>
+
+Six atoms surround the central atom equally.
+
+</p>
+
+<p>
+
+Hybridization:
+<strong>sp³d²</strong>
+
+</p>
+
+<p>
+
+Bond Angle:
+<strong>90°</strong>
+
+</p>
+
+<p>
+
+Example:
+
+SF₆
+
+</p>
+
+<p>
+
+All six bonds are identical and point toward
+the corners of an octahedron.
+
+</p>
+
+</section>
+
+<section class="topic">
+
+<h2>Complete Summary Table</h2>
+
+<table>
+
+<tr>
+
+<th>Electron Regions</th>
+
+<th>Hybridization</th>
+
+<th>Shape</th>
+
+<th>Bond Angle</th>
+
+<th>Examples</th>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>sp</td>
+
+<td>Linear</td>
+
+<td>180°</td>
+
+<td>CO₂, BeCl₂</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>sp²</td>
+
+<td>Trigonal Planar</td>
+
+<td>120°</td>
+
+<td>BF₃</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>sp³</td>
+
+<td>Tetrahedral</td>
+
+<td>109.5°</td>
+
+<td>CH₄</td>
+
+</tr>
+
+<tr>
+
+<td>4 (1 lone pair)</td>
+
+<td>sp³</td>
+
+<td>Trigonal Pyramidal</td>
+
+<td>107°</td>
+
+<td>NH₃</td>
+
+</tr>
+
+<tr>
+
+<td>4 (2 lone pairs)</td>
+
+<td>sp³</td>
+
+<td>Bent</td>
+
+<td>104.5°</td>
+
+<td>H₂O</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>sp³d</td>
+
+<td>Trigonal Bipyramidal</td>
+
+<td>90°,120°</td>
+
+<td>PCl₅</td>
+
+</tr>
+
+<tr>
+
+<td>6</td>
+
+<td>sp³d²</td>
+
+<td>Octahedral</td>
+
+<td>90°</td>
+
+<td>SF₆</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="exam-tip">
+
+<h2>Important WAEC Facts</h2>
+
+<ul>
+
+<li>Hybridization determines molecular geometry.</li>
+
+<li>Lone pairs decrease bond angles.</li>
+
+<li>More lone pairs mean greater electron repulsion.</li>
+
+<li>Always draw the Lewis structure first before determining the shape.</li>
+
+<li>The steric number equals the number of electron regions around the central atom.</li>
+
+</ul>
+
+</section>
+<!-- ==========================================
+PART 8
+MOLECULAR DIAGRAM GALLERY
+ACADEX Chemistry
+========================================== -->
+
+<section class="topic">
+
+<h2>Molecular Diagram Gallery</h2>
+
+<p>
+The diagrams below show the arrangement of atoms around the central atom.
+The coloured circles represent atoms while the connecting lines represent
+covalent bonds.
+</p>
+
+</section>
+
+<!-- ================= Linear ================= -->
+
+<section class="molecule-card">
+
+<h2>Linear (sp)</h2>
+
+<div class="molecule linear">
+
+<div class="atom outer"></div>
+
+<div class="bond horizontal"></div>
+
+<div class="atom center"></div>
+
+<div class="bond horizontal"></div>
+
+<div class="atom outer"></div>
+
+</div>
+
+<p><strong>Examples:</strong> CO₂, BeCl₂</p>
+
+<p><strong>Bond Angle:</strong> 180°</p>
+
+</section>
+
+<!-- =============== Trigonal Planar =============== -->
+
+<section class="molecule-card">
+
+<h2>Trigonal Planar (sp²)</h2>
+
+<div class="molecule trigonal">
+
+<div class="atom center"></div>
+
+<div class="atom top"></div>
+
+<div class="atom left"></div>
+
+<div class="atom right"></div>
+
+<div class="bond top-bond"></div>
+
+<div class="bond left-bond"></div>
+
+<div class="bond right-bond"></div>
+
+</div>
+
+<p><strong>Example:</strong> BF₃</p>
+
+<p><strong>Bond Angle:</strong> 120°</p>
+
+</section>
+
+<!-- =============== Tetrahedral =============== -->
+
+<section class="molecule-card">
+
+<h2>Tetrahedral (sp³)</h2>
+
+<div class="molecule tetrahedral">
+
+<div class="atom center"></div>
+
+<div class="atom top"></div>
+
+<div class="atom left"></div>
+
+<div class="atom right"></div>
+
+<div class="atom bottom"></div>
+
+<div class="bond top-bond"></div>
+
+<div class="bond left-bond"></div>
+
+<div class="bond right-bond"></div>
+
+<div class="bond bottom-bond"></div>
+
+</div>
+
+<p><strong>Example:</strong> CH₄</p>
+
+<p><strong>Bond Angle:</strong> 109.5°</p>
+
+</section>
+
+<!-- =============== Trigonal Pyramidal =============== -->
+
+<section class="molecule-card">
+
+<h2>Trigonal Pyramidal</h2>
+
+<div class="molecule pyramid">
+
+<div class="lonepair"></div>
+
+<div class="atom center"></div>
+
+<div class="atom left"></div>
+
+<div class="atom right"></div>
+
+<div class="atom bottom"></div>
+
+<div class="bond left-bond"></div>
+
+<div class="bond right-bond"></div>
+
+<div class="bond bottom-bond"></div>
+
+</div>
+
+<p><strong>Example:</strong> NH₃</p>
+
+<p><strong>Bond Angle:</strong> 107°</p>
+
+</section>
+
+<!-- ================= Bent ================= -->
+
+<section class="molecule-card">
+
+<h2>Bent (V-Shaped)</h2>
+
+<div class="molecule bent">
+
+<div class="lonepair lp1"></div>
+
+<div class="lonepair lp2"></div>
+
+<div class="atom center"></div>
+
+<div class="atom left"></div>
+
+<div class="atom right"></div>
+
+<div class="bond left-bond"></div>
+
+<div class="bond right-bond"></div>
+
+</div>
+
+<p><strong>Example:</strong> H₂O</p>
+
+<p><strong>Bond Angle:</strong> 104.5°</p>
+
+</section>
+
+<!-- ================= Trigonal Bipyramidal ================= -->
+
+<section class="molecule-card">
+
+<h2>Trigonal Bipyramidal (sp³d)</h2>
+
+<div class="molecule bipyramid">
+
+<div class="atom center"></div>
+
+<div class="atom top"></div>
+
+<div class="atom bottom"></div>
+
+<div class="atom left"></div>
+
+<div class="atom right"></div>
+
+<div class="atom front"></div>
+
+</div>
+
+<p><strong>Example:</strong> PCl₅</p>
+
+</section>
+
+<!-- ================= Octahedral ================= -->
+
+<section class="molecule-card">
+
+<h2>Octahedral (sp³d²)</h2>
+
+<div class="molecule octahedral">
+
+<div class="atom center"></div>
+
+<div class="atom top"></div>
+
+<div class="atom bottom"></div>
+
+<div class="atom left"></div>
+
+<div class="atom right"></div>
+
+<div class="atom front"></div>
+
+<div class="atom back"></div>
+
+</div>
+
+<p><strong>Example:</strong> SF₆</p>
+
+</section>
+
+<section class="note">
+
+<h2>Colour Guide</h2>
+
+<ul>
+
+<li>🔵 Blue circle = Central atom</li>
+
+<li>🟢 Green circles = Surrounding atoms</li>
+
+<li>⚪ Small white dots = Lone pairs</li>
+
+<li>━ Lines = Sigma bonds</li>
+
+</ul>
+
+</section>
+
+<section class="activity">
+
+<h2>Practice Activity</h2>
+
+<p>
+Using your notebook, draw the Lewis structures of the following molecules and determine:
+</p>
+
+<ol>
+
+<li>The steric number.</li>
+
+<li>The hybridization.</li>
+
+<li>The molecular shape.</li>
+
+<li>The bond angle.</li>
+
+</ol>
+
+<table>
+
+<tr>
+
+<th>Molecule</th>
+
+<th>Your Answer</th>
+
+</tr>
+
+<tr>
+
+<td>CH₄</td>
+
+<td>__________</td>
+
+</tr>
+
+<tr>
+
+<td>NH₃</td>
+
+<td>__________</td>
+
+</tr>
+
+<tr>
+
+<td>H₂O</td>
+
+<td>__________</td>
+
+</tr>
+
+<tr>
+
+<td>CO₂</td>
+
+<td>__________</td>
+
+</tr>
+
+<tr>
+
+<td>BF₃</td>
+
+<td>__________</td>
+
+</tr>
+
+<tr>
+
+<td>PCl₅</td>
+
+<td>__________</td>
+
+</tr>
+
+<tr>
+
+<td>SF₆</td>
+
+<td>__________</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="conclusion">
+
+<h2>End of Lesson</h2>
+
+<p>
+Congratulations! You have completed the topic on <strong>Hybridization</strong>.
+You should now be able to determine the hybridization of common molecules,
+predict their shapes, identify sigma and pi bonds, and explain how molecular
+geometry affects the properties of compounds.
+</p>
+
+<p>
+Continue to the next ACADEX Chemistry topic to build on your understanding of
+chemical bonding and molecular structure.
+</p>
+
+</section>
+<!-- ==========================================
+VIDEO LESSONS
+========================================== -->
+
+<section class="video-section">
+
+<h2>🎥 Video Lessons</h2>
+
+<p>
+Watch these recommended videos to strengthen your understanding of
+hybridization and molecular geometry.
+</p>
+
+<div class="video-card">
+
+<h3>1. Introduction to Hybridization (Khan Academy)</h3>
+
+<p>
+This lesson explains why hybridization occurs and introduces the basic
+concepts before moving to molecular shapes.
+</p>
+
+<a href="https://www.khanacademy.org/science/up-class-11-chemistry/xa8e73391a9c6d31a%3Achemical-bonding-and-molecular-structure/xa8e73391a9c6d31a%3Ahybridisation-of-atoms/v/introduction-to-hybridisation"
+target="_blank">
+▶ Watch Video
+</a>
+
+</div>
+
+<div class="video-card">
+
+<h3>2. sp³ Hybridization and Sigma Bonds</h3>
+
+<p>
+Learn how carbon forms four equivalent hybrid orbitals in methane and how
+sigma bonds are formed.
+</p>
+
+<a href="https://www.khanacademy.org/science/chemistry/organic-chemistry/gen-chem-review/gen-chem-review/hybrid-orbitals-jay/v/sp3-hybridized-orbitals-and-sigma-bonds"
+target="_blank">
+▶ Watch Video
+</a>
+
+</div>
+
+<div class="video-card">
+
+<h3>3. sp² Hybridization</h3>
+
+<p>
+Understand trigonal planar geometry and the formation of pi bonds in
+double-bonded molecules.
+</p>
+
+<a href="https://www.khanacademy.org/science/organic-chemistry-essentials/x1918b84b5bb1f2e6%3Achemical-bonding-hybridization/x1918b84b5bb1f2e6%3Ahybridization/v/sp2-hybridization-jay-final"
+target="_blank">
+▶ Watch Video
+</a>
+
+</div>
+
+<div class="video-card">
+
+<h3>4. sp Hybridization</h3>
+
+<p>
+Learn why molecules such as CO₂ and C₂H₂ are linear and how sp hybridization
+works.
+</p>
+
+<a href="https://www.khanacademy.org/test-prep/mcat/chemical-processes/covalent-bonds/v/sp-hybridization-jay-final"
+target="_blank">
+▶ Watch Video
+</a>
+
+</div>
+
+<div class="video-card">
+
+<h3>5. Complete Hybridization Playlist</h3>
+
+<p>
+Study the complete sequence of hybridization lessons, worked examples,
+steric number, and molecular geometry.
+</p>
+
+<a href="https://www.khanacademy.org/science/organic-chemistry"
+target="_blank">
+▶ Open Playlist
+</a>
+
+</div>
+
+</section>
+
+<script>
+
+function toggleAnswers(){
+
+const ans = document.getElementById("answers");
+
+if(ans.style.display==="none"){
+
+ans.style.display="block";
+
+}else{
+
+ans.style.display="none";
+
+}
+
+}
+
+</script>
