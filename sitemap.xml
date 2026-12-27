@@ -3,7 +3,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url><loc>https://scienceacadex.netlify.app/</loc></url>
-  <url><loc>https://scienceacadex.netlify.app/index.html</loc></url>
 
   <url><loc>https://scienceacadex.netlify.app/biology.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/chemistry.html</loc></url>
@@ -24,6 +23,7 @@
   <url><loc>https://scienceacadex.netlify.app/classification.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/conservation.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/ecology.html</loc></url>
+  <url><loc>https://scienceacadex.netlify.app/electricity.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/electrolysis.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/electronics.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/energy.html</loc></url>
@@ -69,10 +69,7 @@
   <url><loc>https://scienceacadex.netlify.app/respiration.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/transport.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/waves.html</loc></url>
-  <url><loc>https://scienceacadex.netlify.app/electricity.html</loc></url>
 
   <url><loc>https://scienceacadex.netlify.app/contact.html</loc></url>
-  <url><loc>https://scienceacadex.netlify.app/symform.html</loc></url>
-  <url><loc>https://scienceacadex.netlify.app/hotel.html</loc></url>
 
 </urlset>
