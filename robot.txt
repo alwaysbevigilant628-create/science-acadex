@@ -1,6 +1,0 @@
-
-
-User-agent: *
-Allow: /
-
-Sitemap: https://scienceacadex.netlify.app/sitemap.xml
