@@ -1,16 +1,13 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url><loc>https://scienceacadex.netlify.app/</loc></url>
-
   <url><loc>https://scienceacadex.netlify.app/biology.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/chemistry.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/physics.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/maths.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/addmaths.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/social.html</loc></url>
-
   <url><loc>https://scienceacadex.netlify.app/acid.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/adaptation.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/aircombustion.html</loc></url>
@@ -69,7 +66,6 @@
   <url><loc>https://scienceacadex.netlify.app/respiration.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/transport.html</loc></url>
   <url><loc>https://scienceacadex.netlify.app/waves.html</loc></url>
-
   <url><loc>https://scienceacadex.netlify.app/contact.html</loc></url>
 
 </urlset>
